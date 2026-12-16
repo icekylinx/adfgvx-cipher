@@ -2,7 +2,7 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source restoration and verification: icekylinx and GPT-6 Astra Pro.**
+**Source restoration and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The [complete case](../../pages/151.md#edition-cases-radio-nov9-operations-map-sheets) gives
 the four reading layers, exact coordinate changes and the coupled numerical

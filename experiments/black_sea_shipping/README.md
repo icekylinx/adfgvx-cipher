@@ -1,6 +1,6 @@
 # Black Sea shipping and supply traffic, 15 November 1918
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 This edition provides exact source readings for two separate multipart messages from Childs pp199–200:
 a three-part report in the Feigenhaus/Herkules supply correspondence, and a

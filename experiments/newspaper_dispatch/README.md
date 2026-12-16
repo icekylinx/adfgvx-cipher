@@ -1,6 +1,6 @@
 # Berlin newspapers via Orsova
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The [readable case](../../pages/171.md#edition-cases-radio-newspaper-dispatch) source-reviews
 p171 B1–B2: Berlin newspaper sacks have arrived via Orsova, and Breslau's

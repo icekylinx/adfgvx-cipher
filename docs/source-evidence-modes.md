@@ -1,6 +1,6 @@
 # Source-evidence verification modes
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 The [40 published source crops](../sources/reviewed-crops.md) now accompany the earlier PDF-reference editions. Run `python data/reviews/verify_source_image_publication.py` to check every delivered file and RGB digest, or add `--pdf` to compare the original scan. The publication manifest binds these assets to the existing edition references.
 

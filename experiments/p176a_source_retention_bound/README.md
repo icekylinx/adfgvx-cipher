@@ -1,6 +1,6 @@
 # p176a: exact source-retention bound
 
-**icekylinx and GPT-6 Astra Pro.** This supplement fixes Norbert's earlier
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra.** This supplement fixes Norbert's earlier
 112-position body, including `BEEURTEILT`, solely to price its compatibility
 with the literal 214-slot source and unchanged Nov10–12 key.
 

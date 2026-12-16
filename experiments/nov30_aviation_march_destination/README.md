@@ -1,6 +1,6 @@
 # 30 November: aviation march destinations
 
-Research and source edition: **icekylinx and GPT-6 Astra Pro**.
+Research and source edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the full source edition](../../pages/228.md#edition-cases-military-nov30-aviation-march-destination).
 

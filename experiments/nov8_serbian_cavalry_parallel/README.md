@@ -1,6 +1,6 @@
 # 8 November: a separate Serbian-cavalry report witness
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the source edition](../../pages/158.md#edition-cases-military-nov8-serbian-cavalry-parallel).
 

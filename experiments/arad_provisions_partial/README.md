@@ -1,6 +1,6 @@
 # Arad provisions and strength report: conditional partial recovery
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the complete source edition](../../pages/159.md#edition-cases-military-arad-provisions-partial).
 

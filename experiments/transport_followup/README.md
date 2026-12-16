@@ -1,6 +1,6 @@
 # ADFGVX Cipher: new transport parallels on pages 197–198
 
-**Source review and certificates: icekylinx and GPT-6 Astra Pro (2026).**
+**Source review and certificates: icekylinx with AI assistance from OpenAI's GPT6.3 Astra (2026).**
 The cipher key is the previously published **Nov13–15b** key; its historical and modern attribution is retained in the certificate. This review adds source linkage, literal transcription, explicit geometry hypotheses, and an independently checked account of every uncertainty.
 
 Two pairs of printed messages support useful new contextual readings. **They do not solve the separate p198 section D / `CHI-170` target.**

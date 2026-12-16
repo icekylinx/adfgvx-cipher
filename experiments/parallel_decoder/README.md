@@ -1,6 +1,6 @@
 # Exact decoding from two damaged witnesses
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro · 2026**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
 
 ## Exact joint decoding of p109 B and D
 

@@ -1,6 +1,6 @@
 # Armistice acknowledgments, personnel and Warsaw radio inquiries
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Seven native source records cover an armistice-receipt query, nightly radio listening, an inquiry for Captain von Borries, the location of the Warsaw general government, and radio equipment and personnel. Two previously OCR-damaged short messages become clear when their actually printed final groups are restored. All unresolved fields and missing-letter spellings remain explicit.
 

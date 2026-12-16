@@ -16,6 +16,7 @@ language guess would remain conjectural.
 
 | Reconstruction | Evidence package |
 | --- | --- |
+| November reference numbers, the Szeged evening report and the Kerch closing field | [Candidate square, readings and exhaustive checks](november_readings/README.md) |
 | Arad provisions: eleven lost coordinates and the received 80,000 figure | [Two-way source maps and one completed stream](danube_arad_witnesses/README.md) |
 | A 135-position silk-resale continuation | [Two receptions and their separate damage](nov6_resale_and_air_reconnaissance/README.md) |
 | 14 November radio traffic with an 85-coordinate missing prefix | [Retransmission comparison](nov14_retransmissions/README.md) |
@@ -119,4 +120,4 @@ Each package supplies its focused command. The [CI workflow](../.github/workflow
 runs the maintained suite. [Source-evidence modes](../docs/source-evidence-modes.md)
 distinguish a stored image check from replay against the original PDF.
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

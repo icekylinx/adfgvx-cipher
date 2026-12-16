@@ -1,6 +1,6 @@
 # Childs p188: conditional armistice request and native provisions fragments
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. Published Nov13–15b partial key: Lasry, Niebel, Kopal and Wacker. Earlier machine candidates and bounded prior-body checks are retained in `prior_candidates.json`.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Published Nov13–15b partial key: Lasry, Niebel, Kopal and Wacker. Earlier machine candidates and bounded prior-body checks are retained in `prior_candidates.json`.
 
 The complete readable edition is [armistice_provisions_requests.md](../../pages/188.md#edition-cases-military-armistice-provisions-requests).
 

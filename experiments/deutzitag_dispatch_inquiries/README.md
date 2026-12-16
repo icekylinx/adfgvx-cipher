@@ -1,6 +1,6 @@
 # DEUTZITAG dispatch inquiries and an adjacent Tiflis order
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Childs p80 A and p81 A/C preserve three versions of a commercial inquiry asking whether purchases had already been dispatched, when and where future dispatches would occur, and how onward transport was planned. The two short versions are **identical across all 274 source coordinates**. The longer version has a 32-character addressee before the same 137-character inquiry, with one local source error explicitly repaired by the two other witnesses.
 

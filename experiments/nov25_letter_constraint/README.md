@@ -1,6 +1,6 @@
 # One conditional letter constraint for the Nov25–28 square
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The unchanged coordinate pair `VD` has the published label `9` in the
 Nov25–28 key. Two source-reviewed words, `MA9OR` in p224 C1 and `9EDE` in

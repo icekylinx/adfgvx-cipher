@@ -15,7 +15,7 @@ marked `ROEM1`, has already been ordered as the replacement. Both unit numerals
 suspension of manganese-ore purchases, a Tiflis unit-location response, and
 acknowledgment of a travel telegram.
 
-Source review and certificates: **icekylinx and GPT-6 Astra Pro**. The earlier
+Source review and certificates: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The earlier
 key is credited to **J. Rives Childs**, **George Lasry**, and the
 **Lasry–Niebel–Kopal–Wacker** research, as recorded in [inputs.json](inputs.json).
 This is a source edition under a known key, with no first historical

@@ -7,7 +7,7 @@ possibly re-encrypted source texts through an optimal substitution assignment.
 The fresh controls show why none of the resulting language-ranked strings is
 promoted to a reading.
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. The positive source editions
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The positive source editions
 recovered alongside this work are in the
 [October Caucasus package](../october_caucasus/README.md) and the
 [October staffing package](../october_staffing/README.md), with further

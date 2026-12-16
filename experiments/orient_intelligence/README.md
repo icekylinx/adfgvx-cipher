@@ -1,6 +1,6 @@
 # Six-part Orient intelligence report
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This edition recovers **p92 B1, p93 A2–A4 and p94 A5–A6**, a six-part
 report received on 1 November 1918. Its matching headers read

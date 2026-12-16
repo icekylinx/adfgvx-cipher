@@ -1,6 +1,6 @@
 # Headquarters and award-class readings in the 13–15 November key
 
-**Research and edition: icekylinx and GPT-6 Astra Pro.**
+**Research and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Two independent contextual constraints supply **XX=Q** and **VG=2** in the
 published Nov13–15b partial square. Together they fix **six further labels

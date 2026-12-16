@@ -1,6 +1,6 @@
 # Source-reviewed corpus readings
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 This directory turns selected readable hits from the 788-block OCR retrieval
 corpus into image-checked messages, exact coordinate certificates and annotated

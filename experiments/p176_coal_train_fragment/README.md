@@ -1,6 +1,6 @@
 # p176 A6: contextual coal-train fragment
 
-**Partial proposal and source audit: icekylinx and GPT-6 Astra Pro.**
+**Partial proposal and source audit: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This source-retaining edition proposes `KOHLENZUEGENUEBERKLAUSENBURG`
 at positions 0–27 and `GERECHNETWERDEN` at 41–55. The preceding A5 part
@@ -57,4 +57,4 @@ Crop metadata uses external PDF references; no new image file is packaged.
 The period key remains credited to Lasry, Niebel, Kopal and Wacker, and
 Lasry's 2017 list. Earlier part-4 work by Norbert and Max Baertl keeps its
 separate credit. The source review and contextual partial proposal are by
-**icekylinx and GPT-6 Astra Pro**.
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

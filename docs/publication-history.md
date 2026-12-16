@@ -1,6 +1,6 @@
 # Publication history
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 ## Initial extended edition: 3 November 2026
 

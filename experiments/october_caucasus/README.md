@@ -1,6 +1,6 @@
 # October Caucasus source recovery
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 [Read the seven exchanges and their status limits](../../pages/068.md#edition-cases-caucasus-october-caucasus).
 
@@ -40,4 +40,4 @@ Python's standard library suffices. An arithmetic witness may fill an otherwise 
 
 ## Attribution and relevance
 
-The key retains the original Childs / George Lasry / Lasry, Niebel, Kopal and Wacker references from `data/keys.json`. The new reading and source-repair work is by **icekylinx and GPT-6 Astra Pro**. The Kress traffic is useful historical context, but it does not recover the separate open p73 ciphertext or resolve that message's inconsistent dates.
+The key retains the original Childs / George Lasry / Lasry, Niebel, Kopal and Wacker references from `data/keys.json`. The new reading and source-repair work is by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The Kress traffic is useful historical context, but it does not recover the separate open p73 ciphertext or resolve that message's inconsistent dates.

@@ -1,6 +1,6 @@
 # Radio-control, internment and cipher-service source editions
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Fourteen source-checked ciphertext records contain **2,873 printed slots**, of which **2,852** are valid ADFGVX coordinates. One additional record is a cleartext service notice. The package publishes three readable source editions:
 

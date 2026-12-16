@@ -1,6 +1,6 @@
 # November radio service and document destruction
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. This source package contains
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This source package contains
 [three p132 records](../../pages/132.md#edition-cases-radio-p132-radio-service) and the separate
 [p177 A destruction order](../../pages/177.md#edition-cases-radio-document-destruction).
 

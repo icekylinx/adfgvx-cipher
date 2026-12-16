@@ -1,6 +1,6 @@
 """Generate historical subject exploration and verify reading links.
 
-ADFGVX Cipher -- icekylinx and GPT-6 Astra Pro. Apache-2.0.
+ADFGVX Cipher -- icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
 The reading catalogue remains authoritative for status, credit and evidence.
 """
 from __future__ import annotations

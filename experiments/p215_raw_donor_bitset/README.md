@@ -1,6 +1,6 @@
 # Exact raw-domain copy scope for p215 B3
 
-Prepared by **icekylinx and GPT-6 Astra Pro**, 4 November 2026.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, 4 November 2026.
 
 This research checkpoint closes a previously capped donor scope. All **62
 literal-label windows and 62 widened-label windows are infeasible**, with

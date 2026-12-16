@@ -1,6 +1,6 @@
 # Siegfried assignment cancellation: conditional surplus coordinate
 
-Source edition and verification by **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 The [p135 A edition](../../pages/135.md#edition-cases-people-siegfried-assignment-cancellation)
 preserves **401 source slots**, including **397 observed coordinates** and

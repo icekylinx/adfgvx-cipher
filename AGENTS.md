@@ -2,9 +2,9 @@
 
 ## Presentation and attribution
 
-Repository content is in English. Credit the current research and editorial
-work to **icekylinx and GPT-6 Astra Pro**, while preserving earlier authors'
-specific contributions. The project uses Apache-2.0.
+Repository content is in English. Credit **icekylinx** for the research and editorial
+work and **OpenAI's GPT6.3 Astra** for AI assistance. Preserve earlier
+authors' specific contributions and the provenance of frozen records. The project uses Apache-2.0.
 
 The public edition has two reading routes:
 
@@ -31,6 +31,9 @@ are not destinations for new public links.
 state, attribution and edition association. `data/topic_exploration.json`
 contains the curated topic sections, summaries and `source_ids`. Summaries
 select and explain sources; they do not replace their complete editions.
+
+Use `data/reading_notes.json` to attach a later interpretation and its evidence
+to a source ID without rewriting the earlier witness.
 
 Edit the canonical archive text and refresh its SHA-256 hash when changing
 an edition. Preserve existing identifiers and anchors. Regenerate the public

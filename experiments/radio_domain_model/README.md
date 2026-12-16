@@ -6,7 +6,7 @@ the source-derived training snapshots, exact model construction and matched
 controls needed to distinguish those results. No open-challenge candidate
 trains the model, and no candidate from it is an accepted historical reading.
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. Source texts retain the prior
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Source texts retain the prior
 body and key credits in their original edition packages. Training material
 includes explicitly costed editorial readings; it is not a collection of
 independently proved transmitted plaintexts.

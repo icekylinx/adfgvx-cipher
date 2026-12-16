@@ -1,6 +1,6 @@
 # p89 A2: conditional completion of the ship-routing clause
 
-**Source and arithmetic work: icekylinx and GPT-6 Astra Pro.**
+**Source and arithmetic work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 The earlier body reading is credited to **Ayush Agarwal**, with review by
 **D. Bourdeau**. This package prices a phrase already proposed in the reading
 case; it does not claim first discovery of the ship-routing interpretation.

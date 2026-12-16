@@ -1,6 +1,6 @@
 # Bounded diagnostics of three unaccepted odd-length fragments
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 **Result: no accepted complete plaintext.** This package preserves finite
 diagnostic work on p159 A, p162 C1 and the unlabelled p163 fragment. It adds

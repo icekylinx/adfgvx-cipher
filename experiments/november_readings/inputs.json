@@ -1,0 +1,953 @@
+{
+  "upstream": "https://github.com/icekylinx/adfgvx-cipher/tree/7062aa9b57a66ce3d652941f5ab117a1d9a1de13",
+  "childs": {
+    "title": "General Solution of the ADFGVX Cipher System",
+    "author": "J. Rives Childs",
+    "url": "https://drive.google.com/file/d/1_JiNMck7eUvdrOTrH7fsj1Yh44t-VSC6/view",
+    "pdf_bytes": 156848258,
+    "pdf_sha256": "157e41a12374c6c1f464f52f587fbf6be6e0e08706ac35f7f4b0d66dc798ad06"
+  },
+  "source_sha256": {
+    "data/certificates/p164.json": "df950ae39d00275f96872cb856c055ee44f6b7abfc8271734c7955916ce4603e",
+    "data/keys.json": "8902ab53ea0005370f5578a36e74cb8ef04d667cf5f714f93acfa7cd535e0dc1",
+    "data/messages.json": "1e4013252eb54065435ae1591abea729df8e40e482a6fe57165b512a9ba9c373",
+    "data/reading_catalog.json": "603b8a62d6f1045f25fcc3ccf12ec93249a1e20481494796dcef025248285bb4",
+    "data/source_editions.json": "beb96e9b65eafc7925eae15354a07765e100623237b9fa2a74e3cbc71e274e57",
+    "experiments/hermannstadt_cash_transport/inputs.json": "cb4d7105f4880ede6f36bc7c39087f999b86ab09b57dbb81387007fb94f2ba31",
+    "experiments/hermannstadt_radio_report/inputs.json": "b7e8e5efd3422594b562c961f609f9a53c0e0550fc5afbc0229b68957b8aa87f",
+    "experiments/hungarian_armistice_instructions/inputs.json": "f96b5d2f58c14fe55fe4d27722535b6663fbc497c64e4cb963b3f30daf68a10a",
+    "experiments/late_november_calendar_and_units/inputs.json": "dedac55058a5189db17fbd1a515e7b6047967a49a7a7c29676fb9886d65f64dc",
+    "experiments/medical_return_transports/inputs.json": "a9fede5ad239134891857ccd9596e5ae466c359bb56daa967c17ac7f47aaff95",
+    "experiments/nov1_contact_mail_and_sava/inputs.json": "2ba67aee9dc30af400f19fa21b54369b21daf0df3cf5e6517d6ed00f9c447076",
+    "experiments/nov22_reverse_keys_and_date_correction/inputs.json": "86a6c325b71ebb5466c32ee00a9a03b1711be1e828d94a38820370fd3c56105a",
+    "experiments/nov24_budapest_report/inputs.json": "11e75bc47a2d1a59ef08a808e507d89092ddc547f4c13f9e290a351bf7a88fbf",
+    "experiments/nov24_train_report/inputs.json": "d17dbae4c0d6fa23216031d405838e28703ba06db12c912e4d3dbc36c1664050",
+    "experiments/nov3_evening_and_nov4_radio/inputs.json": "cf3311207f5593cbce7a5728b797339cc94242b8aa24ce26561ca15a938e18b6",
+    "experiments/nov4_flying_unit_inquiry/inputs.json": "bf5ae586cd710ee01fc00926e168d7f447fa5510c64aa917699945c0193b620e",
+    "experiments/nov6_evening_and_embassy_records/inputs.json": "2b7264d35ebdc8bad2b27d46cb1faaf00fa8407e60cdd6886f3b298f8b20b8b1",
+    "experiments/nov7_danube_and_message_reports/inputs.json": "6386a64220ade15bfb9b25155142958256b31dee6d217861cd0b73b70b99c1c2",
+    "experiments/nov8_radio_keys_and_reports/inputs.json": "52f9f0aecb9710f9b46b89f6115a98991699e6139af37efbe40b0eac9d1012d8",
+    "experiments/open_target_contact_diagnosis/inputs.json": "fbcd54be88271fb56345050b63d0d4b1bd9b06468d81ffbdabb8c5bb60f8c6df",
+    "experiments/open_targets_continuation/inputs.json": "3e725d540949ed1b654d15d5e9282e49acf6ba2029443fbead7e606ffed9a1d8",
+    "experiments/operational_recovery/inputs.json": "32d9098d4c9f3451fce6b380754525d4cfb850f41afafa462d679fac8f12acfe",
+    "experiments/p164_acknowledgment/inputs.json": "fae2fb8a3cd157574fc1fe836fb64505d1105db5cfab9384456fe44c18f8b97e",
+    "experiments/p164_occupation_fragment/inputs.json": "27b9e86b13c780b3cfc3c358356b0168ca0b97512cd5fa8dede7eb2c4d92ac2b",
+    "experiments/p212_medical_fragment/inputs.json": "4f8035fcc31e3952e625cba728f3375beec72096700cb6950ba5da379f907ae2",
+    "experiments/p215_breslau_dispatch/inputs.json": "272ae97270a7e28a87165f5cd435ffdb7c11a94e88f2d61c381df03499302c4d",
+    "experiments/p215_hungarian_y/inputs.json": "800c2a79e3467931e3ecf5af9c1c396ef871c8a18336861b9fb4a5b1b824bf6e",
+    "experiments/p215_third_positions_fragment/inputs.json": "c91e92f7950ab95b269250218c727350c3bb5b2ae16f09166dd8de002ad7038c",
+    "experiments/p215_train_departure_fragment/inputs.json": "12267d9002e60a791deeee9dbb3bee829b10b03f94a7c2e080ddb52e0fde2506",
+    "experiments/p228_demobilization_fragment/inputs.json": "a9f989a288c2708bbf184821e08d0cb2d3adc95da0bfbd31e20acb25f5f80caa",
+    "experiments/radio_traffic_transfer_fragment/inputs.json": "8fddaf17b09eab1c1bd3d055f57061b0519cf1a9db33891ad991741d38874064",
+    "experiments/reval_steamer_notice/inputs.json": "333f93305384c7727e40b39884c85999fcb1ebf475db81fe9b4f1c00b65d6c0a",
+    "experiments/southern_hungary_positions_part2/inputs.json": "dbea40c6013e086f71e061178c2ffdd572d5cf4ec9a89838172b1f62ddae4cd6"
+  },
+  "keys": {
+    "Nov1-3": {
+      "ranks": [
+        3,
+        16,
+        4,
+        15,
+        7,
+        12,
+        18,
+        6,
+        17,
+        8,
+        19,
+        1,
+        13,
+        10,
+        2,
+        14,
+        11,
+        9,
+        5
+      ],
+      "baseline": "UILOF9RCZVSX02G7QTD8WNB5JMHEKPY41A36"
+    },
+    "Nov4-6": {
+      "ranks": [
+        7,
+        10,
+        8,
+        14,
+        3,
+        11,
+        16,
+        1,
+        6,
+        13,
+        4,
+        9,
+        15,
+        5,
+        12,
+        17,
+        2
+      ],
+      "baseline": "17WHFLJ5D2UPEXKVZ9O0Q3Y6R8ABGITCMS4N"
+    },
+    "Nov7-9": {
+      "ranks": [
+        6,
+        12,
+        7,
+        15,
+        1,
+        11,
+        16,
+        5,
+        8,
+        14,
+        3,
+        18,
+        9,
+        13,
+        2,
+        17,
+        20,
+        10,
+        19,
+        4
+      ],
+      "baseline": "PRMYUW3LZGES8C71QOV29ITB40?KXH?AJNDF",
+      "reading": "PRMYUW3LZGES8C71QOV29ITB406KXH5AJNDF"
+    },
+    "Nov22-24": {
+      "ranks": [
+        6,
+        12,
+        16,
+        7,
+        14,
+        22,
+        11,
+        18,
+        1,
+        15,
+        8,
+        10,
+        20,
+        2,
+        13,
+        21,
+        3,
+        17,
+        19,
+        5,
+        9,
+        4
+      ],
+      "baseline": "QNZ72XS4C0IJY3RBEKL9FD6GMTHUVWA5O8P1",
+      "reading": "7NZ46XSYC9I215RBEKLJFDQGMTHUVWA8O3P0"
+    },
+    "Nov28-Dec1": {
+      "ranks": [
+        9,
+        3,
+        14,
+        10,
+        2,
+        8,
+        15,
+        4,
+        16,
+        11,
+        5,
+        13,
+        6,
+        12,
+        1,
+        7
+      ],
+      "baseline": "782GPY5OQHF91UDNI364TLVXEAR0JZBKMCSW",
+      "reading": "Y63GPX9OQHF4JUDNI508TLV1EAR72ZBKMCSW"
+    }
+  },
+  "frames": {
+    "p212_A1": {
+      "id": "p212_A1",
+      "key": "Nov22-24",
+      "path": "experiments/medical_return_transports/inputs.json",
+      "source": "VAVXXDFFFFFFXDGFAFDAAFAAXVVXVGDXVFXFXXGGVXVAADXFDADFAAGVAFDGXAAFVFFDFVVADDDFDGFDAFVVGVFGVGFFXGADXVVAVADVADFDDFDDAAFFAGFAVAGVGAGVFXVVVGDVVVGAAAADDFVDGVXFDAVVVGGVVGFFFAVFFAXGAGXDFDDXVVVDAXXAVXAXFDXXFFFDXDDGXADFVVFFFFAFDAFVVVVFVGAVGVVVVAFDDFDAFAXFVXDXYFFAFGGFFDDFAFADDAAGGFGXFVVDDXXFAGVXFVGVAVVAGXADXADXGDDFVVVAVDFADFADFXFAFFFVVAAVAFDFVXGGXVF",
+      "operations": [
+        [
+          "gap",
+          105,
+          5
+        ]
+      ],
+      "baseline_decode": "FUERM?LITAHRMISZIONKONSTANTENO?ELXXSTA0SARZTBEIMOSANOFFMILMIYZHATQUSODESSAFOLGENDESANDEUTSCHENGOUVERNEURNIKOLA9EWGERICHTHTQURBEKANNTG?BEANVONTUE?KEIDURCHGE?ENDETRANSP?RTEXX"
+    },
+    "p212_A3": {
+      "id": "p212_A3",
+      "key": "Nov22-24",
+      "path": "experiments/medical_return_transports/inputs.json",
+      "source": "XDFXGGVFFADDFVVFAVAVGVFVDVFAFVVDXAAFVFAAAADFVAVVDXXDFXDDVXVDVVFVDFDFFVDFFAXVFDAAGGVFVGVDXXDXFXAFFFDDAGFDGVXFGDFAFVFAFVFADVGFVVADFFXGVGGAAFVGVVGAAFFGAGVFXFGAAVVDFDAGAAVXAAFDVDXVGXAVFVVXGVVXFDFXAFVAVDFVDVXFVGDDAVVFGGAAXDVXFDVG",
+      "operations": [],
+      "baseline_decode": "OELKARTELLVIFLISXNUMM3R2XDRAHTETWANNWOHINWOLCHEADRESSEMITWELCHEMSCHCFFUNSEREPARTIENVONPOTIVERLADENSINDXXDEUTKAUF"
+    },
+    "p212_A4": {
+      "id": "p212_A4",
+      "key": "Nov22-24",
+      "path": "experiments/p212_medical_fragment/inputs.json",
+      "source": "DVAAAXAXGFFAVXAAAVAGGVXFAFVVDDFXVDGAFAXXFFADFAAFDXVDAGDADADVFFAFFGXVDXDAGADVVXFFFFFVADGFADVXDXDFVGGVAXAVAFDAVGVVFXFVDAXFDVFVFAAGADVXDVXAAFVFAVXGAVFAGVVAFFDVVFFVXVXVFFFVVDVXDVVDFAAAVDXFAFGAGDFAVADAG",
+      "operations": [
+        [
+          "gap",
+          0,
+          105
+        ]
+      ],
+      "baseline_decode": "??ZA???T?????ST???E?????HI???K?????UG???N?????AN???E?????BE???E?????3X???9?????RA???O?????YA???M?????ER???S?????ME?I?A?????NZ?T?I?????SS?N?N?????DE?Z?G"
+    },
+    "p212_A5": {
+      "id": "p212_A5",
+      "key": "Nov22-24",
+      "path": "experiments/medical_return_transports/inputs.json",
+      "source": "AFDFDFFFVGFVDVVVFFGVFVGDXDXFXAFVAFAFFVFVVVXFVAGGFAVDXXDVGXADVFFFAAFAVFDGVFGVDFFVXVADGAFDVDFFDGFAVXFDDGVFFADFVVGXXAAVXFAFDAAFVAFFVFFGGVFVVFAVVDDVVFGVFXFAVVVXVFDFAFFAAAVFVAAXVAFFXFDFVFVVVVFGVDVDAFGDAFXVGXFVFVADVGDFXFVGVVVVFFGDVAAVDFACFAFGGXAVVDFVFVGFVFVVGVDFXADXVVDVVFXDVVGDXFGDVFAV",
+      "operations": [],
+      "baseline_decode": "EINENMITOEFENVERSEHENVNREVIEVWA?ENFUERKRANKEEINRICHTENX2XXFELDKUECHEODEREINDEBAUTENHERGMITNEHMENXAUFDEMDAUERNDWARMERTEEVORRAETIGZUHALTENISTX"
+    },
+    "p213_A1": {
+      "id": "p213_A1",
+      "key": "Nov22-24",
+      "path": "experiments/reval_steamer_notice/inputs.json",
+      "source": "AAVXFXDXFVVFVVVADAXXFFFAFADXVFFGVXVVAVDFDDDDVFFVVVAXFAAVVGVVGDDVFGFVVVXAVAFAGVVAFDFGVAGVAXVXFFGVFVXFFGAXGDFADDVAGGXXVXGVDFDFXAXAXDXAFFAXVXDFFFGAXDAFVVVDVDAAVFGDFGXFGVAFAVAAFFFFXXDVVXVDGFVAAFAFAVVFVFXD",
+      "operations": [],
+      "baseline_decode": "RPHAXREVALXBISENDENOVEMBERWERDENZWEIDAMPFERFUERTRUPPENUNDPROVIANTVONZUSAMMENXY5111XTONNENINREVALSEIN"
+    },
+    "p213_A2": {
+      "id": "p213_A2",
+      "key": "Nov22-24",
+      "path": "experiments/reval_steamer_notice/inputs.json",
+      "source": "FXVVFVAXAAVXVFAXVXDXFAVGFAAFDAFADVFGFDAVFVDFXAVXGFAGFGGDVXVFAFXXVAFGGXVFVFVAGFXAFXFDFAFFDVVFGVGDDVXFVFAXAGFDXFADDVVFGFXVFGDFGVXFFVFXVFDDFDDFDXFGDXDVAGVGAGDDXVXDGDFAAFGVAFDAXFFDVGAXFCFGXADGADDFFGVDVGVVXFVVGDVF",
+      "operations": [],
+      "baseline_decode": "WEITERETANNAGEFOL?TBALDIGSTFERNERROHSTOFFTRANSPHRTABGINGHE8TEXPETERXBENVITXFOLGTMORGENXB9VERNUNDBAC4LONX"
+    },
+    "p213_A3": {
+      "id": "p213_A3",
+      "key": "Nov22-24",
+      "path": "experiments/reval_steamer_notice/inputs.json",
+      "source": "FXFXXGFFAXAAVXVADXAAAFFFXFAAVXFAXFXGGXGADGAGAVDXVAFVGAVGFFFFFAFFXGADFAVAFVVFADAAFGAXXVADVFFVGAFFDGAVGXVVAVFAGAVVFVFFFDXDAAXDDFDDFXAXXDFXG---DGGXGXAFVVVXXAVVFXAFXF",
+      "operations": [],
+      "baseline_decode": "FUEREUCHWIRDMITALLENKRAEFTENGESORGTXROHAVALXXKMXALLGX?RIEFSDEPXN?YLY1XYYXYN?ANCHX"
+    },
+    "p213_A6": {
+      "id": "p213_A6",
+      "key": "Nov22-24",
+      "path": "experiments/medical_return_transports/inputs.json",
+      "source": "FGDVAXFAVAFFAFAADGVXFFGFVDVFADAVVXAFAVA-VDFFVFDDXVVVFVVVXVDFVFVXAAVGGDVFDFVFDXFAGAXVVVVDXDVAAVAAGADVDVFXVAFVADVFVVAFFGVAFFFDFFDFGXVFDXFXXFXVAVDAGGDFAGFFDFVVGFXAFDFVFGDAFVDFGDVFVGVXDXDAAFADFFDFXXVXDGFFAGVAAFXAVDGFGVXVDFVVADDGFDVVXVFAADFGADDVDDXDAFDAXFGDDVFAVDDGVFVXFFDGDVFGFVFXAGDAAVGVFAFXXAGVAXDAVDVXDFDVVVVVFADVVXFVDX",
+      "operations": [],
+      "baseline_decode": "KEINEWASSERSTELLENUNTERWEGSODEHOFTNICHTIMUETRIEBXXXGARNISONARZTNIKOLA9EWHA3GEBETENXDI2SENSPRUCH5TMILMISZWEINERZUGEBENX?DEPARTEMENTBITTETXVORSTEHENDENANREGUNGEN"
+    },
+    "p213_A7": {
+      "id": "p213_A7",
+      "key": "Nov22-24",
+      "path": "experiments/medical_return_transports/inputs.json",
+      "source": "AVDFAFAXDDADFFDFDAXGVDXAXGXFXAFDAAAXFVAAVVVDFAXGXADAFXGAVXGXADDVVDAADVGDAFFFAAFFXXDAADDVXAAGAAGDGFDFDDXFFFADDGGAAFDDGDXDAXXGAXVVVAVAGFVAAXAFDGFDDVFFVXAFFXDXFXVVFAAVDAAFVXXGFVFADVVVXVDAVVXXADVXDVXFFVXDAXXFVVDFADDDAAFDDGDADAVFXAAGAGFGCDDGVAFXAXVXVGFVGVAVXVAAVAXGVXXFADFVAAFAVDFX",
+      "operations": [],
+      "baseline_decode": "SCHONMOEGLICHSTVONKONSTANTINOPELAUSZUENTSPRECHENXDAANGENOMMENWER?ENKANNXDASSNIKOLA9EWNICHTLEISTUNGSFAEHIGGENUGISTXXKMXAXDXNRQJ0XXYYXY5XAYY"
+    },
+    "p214_A1": {
+      "id": "p214_A1",
+      "key": "Nov22-24",
+      "path": "experiments/nov22_reverse_keys_and_date_correction/inputs.json",
+      "source": "VXDDFFVFXAAXDGFXDGFVGFVAVFAGVAVVDVAFGGAGFFVFFFAFAVVVAXGDDXGFVDFVFFFDDFFXFFFVFXVAVFXDDFVAFVGFFVVFDFDFVVXAFFFDDDXXFADGAFXFVGVDFFGVGAVAVAVGFFXDAAAGFFFVVDDGVGXGVVGAAFDVVDGAXVXVAAAAAVXA",
+      "operations": [],
+      "baseline_decode": "BISAUFWEITERESSAEMTLICHESSCHLUESSELABJJXAUFBEWAHRENXFUERDEZEMBERDANNXRUECKWAERTSVERWENDENX"
+    },
+    "p214_B": {
+      "id": "p214_B",
+      "key": "Nov22-24",
+      "path": "experiments/open_targets_continuation/inputs.json",
+      "source": "VAG--DDDAXXDAFFDFFFDFAXVAAFGDDAXXXGVFAXVVFDDXAXAXDAAFXVD-GAFXFAXAXDAVFXFAFFDVX-DDGFDFFADAFAXDAGVFFDVDDVVVFFFFVAGXFXAVXFXXGVVFFFAGDFFFDFAVFFFFVGDFAVDGVAVDVFAXFGDXFFFVSVVXAXFXGFVVVVXDDGFFAADFXXVFADAAFXAAGDADFVAXXXFXVAAVDFFAFFFXAXVFXAFVFVFGAAFGXFGFVDVFXAAVGAFVVVVXVFXVVFXGVDVAGADGAFXVFGFGAAFAFAX",
+      "operations": [],
+      "baseline_decode": "ANOKMXHIEREINGINGFOLGENDERFUNKSPRUCHX?ERBI3TENUM?EHEN?NACHRICHTOBGERUECHT?OMANMARSCHMACKENSENSAUFWARACHAUWAHRXSOLDATENRATWARSCHA8XXAOKYYXRMYAQY?5X"
+    },
+    "p214_C": {
+      "id": "p214_C",
+      "key": "Nov22-24",
+      "path": "experiments/nov22_reverse_keys_and_date_correction/inputs.json",
+      "source": "XGFADFXFDAAADAGXFXFXXDXFGGDFVFAAVDGAGVDDFXFFAXFVDDAVGAGDAGFXYXAFFGXXGFVDVAXAAFDXVXGVFXGX",
+      "operations": [],
+      "baseline_decode": "A?FBAUNICHTJ8XODERJ7XSONDERNJ7XODERJ3XNOVXXX"
+    },
+    "p215": {
+      "id": "p215",
+      "key": "Nov22-24",
+      "path": "data/messages.json",
+      "source": "VGADAFAXADXFAXFFVXDDXXXDXD-F--DDAVFVGXDFFXDGFVVVFAGXXXAFAGDDFAVDGVAVXFAFDXAFDGADVAFFVVFFAAXDGVVAVXXVGDFDFVVGDFAAFAVFVXGGVFAAAXXDAVAVFFADAFAAXAGGADADVDFVVDFGAAVAAXADVDAXVFDFGDFGV-FA-GDDAFGG-DVFFDX---VDFAAAXXADGFFDFFX--VAAAAXXVXFXDFXGFDAVAADFDDVVXXXF",
+      "operations": [
+        [
+          "gap",
+          30,
+          5
+        ],
+        [
+          "gap",
+          215,
+          5
+        ]
+      ],
+      "baseline_decode": "ABSXMI?I5XNA6M?LD?XS4NXS4?XN?R?DAKER?SC?XBRINGTENT?N?EFLHTTEZWO?IVI?IONENX?EUSRELAEND?RXENGLXUXF?ATZ?XMITXN??OHLXKOR1S??OSCHX3Y52"
+    },
+    "p215_A": {
+      "id": "p215_A",
+      "key": "Nov22-24",
+      "path": "experiments/p215_breslau_dispatch/inputs.json",
+      "source": "FFFDAFXFFFGFVGGXFVVADDAGXGADGGXDVXFXGAAAFGVGGAVFXAVAAXDFVXGXFFAGGVAXFFFGAGXFDGAVAVXDGVDGGGVAXGAAVDFFAXDAXFVFVFXVAAFAFFXGXVVADADGXAXGAVXFXFGGXXAFFDVFGDGFFDGAFFAXVXVDXADGAFAVAAVDXFGVXDXGVDGAAFGGXGX-------------GVDAXDAVAFGFXAAAFFAFGVDV-XFVFFXDXFXVFXDVFFAGGFFVXVXVG-AVXXXFVDGFXFDFFAGAFDDGXXDFGFGXXGFFDDXXDAVGDXAXXGFAGXDVVGAVXFAVGVDF-FGAGFAFFF--XVXVXVVFGAFGXDDAXVADXDVVXVXGVDDGVGVVXVXVADVFXGGFDA",
+      "operations": [
+        [
+          "gap",
+          157,
+          1
+        ],
+        [
+          "gap",
+          185,
+          1
+        ],
+        [
+          "move",
+          198,
+          203,
+          270
+        ]
+      ],
+      "baseline_decode": "D6EABSENDUNGRUERXYYXAR?PEDRI?GXBE??ETIG?ENXJ??11XPAARHU??ISENUND9K??11111XHUF??EGELUNDSC?RAUBNAEGEL?ST??UTEX?BBRESLAUXUEBERODERBERGINXJXWAGGONLADUNGENUNDXJXBEGLEITERNER6OLGTXN?AINDEPO?XBRESLAT5J85"
+    },
+    "p215_B1": {
+      "id": "p215_B1",
+      "key": "Nov22-24",
+      "path": "experiments/p215_train_departure_fragment/inputs.json",
+      "source": "GG-VAFXFDFGAFGAAXX-VFAXVXAAFADVVXGAAXVXGXVXVGGDGAFA-G-GFDVDADXAADGXAGFVAGVVFDAAGFVFAAGXVFGGD-DXDXVDADAAGFVDFFAFFVAAFXXGGFXFAFAGADVFVFAGVXDVXVFXXA",
+      "operations": [
+        [
+          "gap",
+          10,
+          75
+        ]
+      ],
+      "baseline_decode": "??END??L?????JXG??0?????TE???L?????INU??N?????XSZ??E?????ITE??Z?????OMA????????XAB??F?????XDI????????SZE??D???"
+    },
+    "p215_B2": {
+      "id": "p215_B2",
+      "key": "Nov22-24",
+      "path": "experiments/southern_hungary_positions_part2/inputs.json",
+      "source": "AVFAGXXFAXDGFXXAVFVADXFDGVFAXVDFDAGFGXVDFAGFFXVXAFFFXVGFAVDFDFXDDDFDDVVVGAGVXFFGXAFVVDGVXGGXDGFGFAFDGFXAGADAAVGFDAFADFVFAVGVXVVGFGVXXVFFDAXD--------------------VVVAF-XFAFFXAFXAFGFAFAAXFAVDXADXDVXGFADXAAGVAFAFFVVVAVVGDVDAFAVAFAFGADAXVDFDXFAXGDVXAFVXXDVXDXAAVVXADVFVVVAFDFVXXFAAFXVVFXGAXVGVFAXXAXFADAXA",
+      "operations": [],
+      "baseline_decode": "?YDIXDXRAUM?ZENTES?HOD?EZOEXVASAR?EY4XERREIC?TX?DIVXSTX?UX?ODMEZOE?VA?ARTEL4X?XK?38XOROS?UZ?X2RXDXR?UM?AG4BANHEG4?SXBATTRE4A?DIVXSTX6UX?EZOEKOVACS?AZA"
+    },
+    "p215_B3": {
+      "id": "p215_B3",
+      "key": "Nov22-24",
+      "path": "experiments/p215_third_positions_fragment/inputs.json",
+      "source": "DXGDFADVFFAXADDAFDDXXAXFFGXAVXFXAFVVVVVDVXGAXVAXFXXFDGAFAVADFGFADXFAAFXAAAGAFVX--------X-DGXVFA-----AAGDDXGFFVVDXXXVXAXFVFAFDXADFDFXAAVDFVAAFDVFVADFGXXGVVD-----FDDAGAXAAVADAFFFVVGADDAFAGXADAVFDAVAAXFVFXAVAXAXAGVVDDXVFFV",
+      "operations": [
+        [
+          "gap",
+          79,
+          5
+        ],
+        [
+          "gap",
+          155,
+          10
+        ],
+        [
+          "move",
+          79,
+          87,
+          85
+        ]
+      ],
+      "baseline_decode": "J?QXIDXR?U?G?ULAXSI?L?X?IS9ENO?X?E?EICHTX?I?X?TABAYSOS?M?N9X?CENX?X?XYJ?NSTR?C?ERU?TKAX?E?CHE?XABG?F?HHE?XXAOJY?EINAA"
+    },
+    "p216_A1": {
+      "id": "p216_A1",
+      "key": "Nov22-24",
+      "path": "experiments/hermannstadt_radio_report/inputs.json",
+      "source": "GXFAFFFFFFGXXFAAAGVGVDVAFXVGDFVDDXVFDDAAVGFADAVGXGFVDVAXGVFXXVDVFFVDDDFGFXFVFVXAVXAFVGFFGXFDVVAXDDFVVXDADGAGFFGAVVGXGGFDGFFAVDVAAGFDVFDGVFVVVFGXAGXDFVGVGVAXFAAGDVVFVVFAAAVFVDAVFVVAGDVADFFXFAAFDAAXGVVGVFAVDGAFVFAFXAAFDXXVDFFAFGGDGGFXADXFAVAFFGXDFV",
+      "operations": [],
+      "baseline_decode": "ANOHLXXFUNK6NSTATXUNMITTELBARBEIHERMANNSTADTAUFGEBAUTXNACHDEMAUFBAUXDERDURCHSCHWIERIGKEITENDERBAHNBEHOERDENSEHRVERLANGSAMTX"
+    },
+    "p216_A2": {
+      "id": "p216_A2",
+      "key": "Nov22-24",
+      "path": "experiments/hermannstadt_radio_report/inputs.json",
+      "source": "AFGFFDFFADVVVDAAFFVAFAADADFVVVVFFVAFXXGVVDVDGDVFVDAVVGAXVFVGGVADAFAXDDAAGDVVVFVVGXDFFAVGFXDAVGFDAFVGVGXFFFVDGGAXDXDVVFVFFADVFGXXDAXGFFGDXVXVVVXFVVVAFDVXFFXFXVXVVFFAGVAAVXXVAFVFDADFDGGXAVVAAVFVDDFGFGGVDVFADFFVDFFAGGVVDXDXVFVVADADFFVAXDADFAGAVF",
+      "operations": [],
+      "baseline_decode": "AMYQXBEENDETXWARVERSTAENTIGUN6NICHTMOEGLICHXDANIKOLA3EWGARTICHTUNDWUSTERHAUSENNURREITWEISEAUZNAHMENXVERSUCHEUEBERBUDAPEST"
+    },
+    "p216_A3": {
+      "id": "p216_A3",
+      "key": "Nov22-24",
+      "path": "experiments/hermannstadt_radio_report/inputs.json",
+      "source": "VXDXAVVDXFGVXVFAXGFFGXDXFDVFFFFDAVXVAFVXGDFVFAFAVADFGFXVFAFDVFDXFAVAVXFAXVFGFXVVGFVFAAXADFFAFVFDAVFVFGAVGADXVDXVAGVVAGFFFFAXAVADGFFVGDDAGVAAGXVFAXFFDXDAFAVFDAFAAXGDAADXDFFGADVVFAFFFGVVVFVAXDDFDGGGFXAADVDFVFDVDXDGFGDGFGGFFAGDADDXXFGADAVFAAXDVDAAV",
+      "operations": [
+        [
+          "exclude",
+          56,
+          57
+        ]
+      ],
+      "baseline_decode": "WIENMUENCHEQKRFOLGLOSXERSTSEITBRESLAUAUFNIMMTXJ7XYYXVERBINDUNGGESICHERTXDORTXOUNKSPRUECUERMYANRYY837XYY3J7NJCHTEINGEGANGEN"
+    },
+    "p216_A4": {
+      "id": "p216_A4",
+      "key": "Nov22-24",
+      "path": "experiments/hermannstadt_radio_report/inputs.json",
+      "source": "VXDFVVDXFVGGVAFAAAVGGXGFGAXVVVGDAAXXXVGGDGDVFVFGVFFGVGVFVFAFGVGAVGGFDXVFAFFFGADDFADAAGAADXGDVFGXDGFFVGGFVXDFAAAADFGAAXFFVXDFGFXDFVVGXAFAFFFGFGDVFXXXFXVGXFVFVXAAAFADFGAVAFXXFVVFGGXVFDDDAVFDXXGFDAAVA-A",
+      "operations": [
+        [
+          "exclude",
+          35,
+          36
+        ]
+      ],
+      "baseline_decode": "ERBITTENWIEDERHOLUNGBEURTEILUNGDERLAGEBESONDERSAUSLEGUNGDESWAFFENSTILLSTANDESFU?ROKMXXOKMYAYY7Y1OPX"
+    },
+    "p216_B1": {
+      "id": "p216_B1",
+      "key": "Nov22-24",
+      "path": "experiments/hermannstadt_cash_transport/inputs.json",
+      "source": "DFVGGGVGAAVVADFXVXGDVVFFDFXVFFXGVXXAFDAAFGDFFGVAVFFVVDGAXVVFAAXFXGFGFVFAVXFAFGFFAAXFGXVGVDGFGXVAAAVGFGDDVVXVAGVFDGVFVFAGGDVFXDAXAVDXGGGXDXGAA-VDAAAXVDGVFVVAAFFXDDFGAAVXVFFVFFGFFGAFGFFGFAGDVAGXAGVDVFFFF",
+      "operations": [
+        [
+          "gap",
+          99,
+          1
+        ]
+      ],
+      "baseline_decode": "FALLSFLUGZEUGDOEBERITZN2IHTGESTART2TXGELDUMGE?ENDUNTERBEMONDERERBEWSCHUNGMITXVXZ?GUEBERXSZOLNOKXARADX"
+    },
+    "p216_B2": {
+      "id": "p216_B2",
+      "key": "Nov22-24",
+      "path": "experiments/hermannstadt_cash_transport/inputs.json",
+      "source": "XAVVVGAAXDVGFVDVXXVAGFDFFAGDDFVFGAAAVDAFFAVVFXFVGFFVXGAADVDAAGXDFFVXAGAAXDXVXDGAVVVFFXVFGXFDFFXFDXGXDXVADAGAGAFVFDAVGFVGAADDDXADXGFAVDVVFAFDXGVAXFXAVFAVVVVXXXFAVFAFAFVXDADFAADFDAXVAFADDDVFG-",
+      "operations": [],
+      "baseline_decode": "HERMANNSTADTXSENDENXANKUNFTAUFDEN8STATIONENOKM9EWEILSMITTEILENXKROGEHENHIERZUENDEXOKMXYAYY?18XX"
+    },
+    "p217_A1": {
+      "id": "p217_A1",
+      "key": "Nov22-24",
+      "path": "experiments/operational_recovery/inputs.json",
+      "source": "GDFVAVFDVDDFDXAGAAXXFXAFADVGXGXFFFGXVDFGADAAAVVGFAXVDVVVDVGVFDFFFFXGVAGGVGAVAAFXVAAXDDGADAVVGGDDXDFAAVVGFDVAXFXDAAVFFFXVAXFVGAFXADDVADXAFDGGVFFVGAXVFFGVAGXAXVFXAGVDVGXGDXXXFAAGFXVFDXAFAXXVAXDGAFVDDAXAAFGDVAAGVVFVXFADVFDXVAGAVFDA",
+      "operations": [],
+      "baseline_decode": "ANOHLUNDKMXVONGJDO28NOCHKEENNENACHRICHTXOKSCHOLTZXY2XLDWXDXUNDJJ2XIDMAERSCHEIMVERSAMMLUNGSRAUMXNACHHUTJJ2XIDSUEDLX"
+    },
+    "p217_A2": {
+      "id": "p217_A2",
+      "key": "Nov22-24",
+      "path": "experiments/operational_recovery/inputs.json",
+      "source": "DFFFDGFXVAFXAXVXDDDAFVXVFGFXFAFDGFVAFVXFXFAAVVVXDDFGFXFFAVVAFXGFAVAADXXADXAADFAXDFDFVXADFDFFGFAXXFADAXVVFAFAAAXFVVFXXGDFVXGDDVAGVFVFXAVVXAVXAVAGVXXDDFVAVAVFXAVFGXADXXAAFGAADXAAFGVAGVVAGDXVVAFXVAAXGFXFGAVFGVAAXFFAAAVDFAVFFDXAAXGFXAXAVAFAAFDX",
+      "operations": [],
+      "baseline_decode": "RIMNICXVALCEAXXYYARMEEXALPENKORPSUNVERAENDERTXAMJJXWEGENKOHLENMANGELSKEINABTRANSPORTX2RXDXRAUMSUEDOESTLXOROSHAZAXJYQ2XDX"
+    },
+    "p217_A3": {
+      "id": "p217_A3",
+      "key": "Nov22-24",
+      "path": "experiments/operational_recovery/inputs.json",
+      "source": "DVXADAFGXFFFXXVVXFGDGGDXXGFFFFAVFAVDGGDAVVFDFVFVVXDFFGADFGFFADAVDFDFVGDDVFXFFFAFAVVFXGFVFGAXDVFAAVDVDGFVAFFFGFAAAVFGAXAFAVGDDFAFVAVFFFGVAXDDGDFGVAVAXXDVGAVAXFAFVXFGVAXAAAVXVVFVVAXXFVFGDDXFDAVXFFGFFFFFADDAFGAVGXGADVGVGXGDFVDFVVAD",
+      "operations": [],
+      "baseline_decode": "INGESTRIGEMRAUMVERBLIEBENXAOKXSZOLNOKXYXBATLXRIRJYIMPOEST4ENEINGETROFFENXVERBLEIBDERBE6DEDENANDERENBTLNEUNBEKANNTX"
+    },
+    "p217_A4": {
+      "id": "p217_A4",
+      "key": "Nov22-24",
+      "path": "experiments/operational_recovery/inputs.json",
+      "source": "VDGFGDVVVVAVDXGGFDFDVVXFAAFGVFVAFFDDDVFAFAGDXGVVAFGVGDVXVDDAVXFFVFVVAXXGFFFGVDAVVFFDFDAADGFGXVFVDAFDXDVFFXAFAXVVFGVDVDDVXVAFFXFVAFDXDAFAFVAXFGVVVGFFDDVFAVXAGFDAAVFGGDXVADGFAAGVGVDVDAXGFFDAFFVFAFDV",
+      "operations": [],
+      "baseline_decode": "ANSCHEINENDFEHLJELEITETXCEFHENVERWEIGERNAUFENTHALTXWOLLENAUCHDURCHFAHRTNURNACHENTWAFFNUNGGESTATTEN"
+    },
+    "p217_A5": {
+      "id": "p217_A5",
+      "key": "Nov22-24",
+      "path": "experiments/operational_recovery/inputs.json",
+      "source": "XDFFAXGVFFXGDFFFVFVAAAGFAAVFVGFFAAGFFGVVVAXXXDFXFXDDDFVDDGGAVAVFFVAVFVVVDVAXFFFAVVXFXDVFVAGAVXAAVAXDAXVFGXFFAAFGFDGAADXAVA",
+      "operations": [],
+      "baseline_decode": "MASSOWBUDAPESTISTERSUCHUXLETZTEREFRAGENZUKLAEHENXOKMYAYY7YMOP"
+    },
+    "p217_B1": {
+      "id": "p217_B1",
+      "key": "Nov22-24",
+      "path": "experiments/nov24_train_report/inputs.json",
+      "source": "GFFFG------FFAD----------XAGFFAXGXXFFADA-XFXFFXXXFFXXXFGAVGGDDFDAVXFXVVGFFAVFDXGVGXAFVFGD-AXAAFFDFXAFAAVAAVAA-GGXVGVAFADFXVGAGGXGAGXFFGFDXVFG-FDAAAAXGAVDXXFAFDXVVVVAXGGXGAFFDADFFAGAAXAFAVGAVVFXGVV-XXGFAXF",
+      "operations": [
+        [
+          "exclude",
+          45,
+          50
+        ],
+        [
+          "gap",
+          12,
+          5
+        ]
+      ],
+      "baseline_decode": "?BENDM?L7G?ALPXKO?PS8?E??EREZU?G?ABGERO?L?XJY0XIDU?V?RAENDE?T?2?RDANFA???R?SHAZAX?Y?X?NF?NGB?KR0?SABAZ"
+    },
+    "p217_B2": {
+      "id": "p217_B2",
+      "key": "Nov22-24",
+      "path": "experiments/nov24_budapest_report/inputs.json",
+      "source": "ADFFVDFXDDXDGFGXVFFVDDGFVGGAFVVXAAAAFGAXXFDVFFFFAFFDFFGADVAVGVFXFGGDGFXAVFXFGFFFFDFGFDFAFFXGVVFVDXVXFFVFGFAGGAFVDFAVAFVAGFAAFFVDGFVGFVGAVVVXVAGXDXGDVFXAAVAVVFFFVAAAFVGAFVXXGDVD",
+      "operations": [],
+      "baseline_decode": "OLFENINIUSERREICHTARADJZXEYXXMELDUNGGEHTAUSSERDEMDURCHFERNSCHREIBERUEBERBUDAPESTXAOKYYXX"
+    },
+    "p99_B1": {
+      "id": "p99_B1",
+      "key": "Nov1-3",
+      "path": "experiments/nov1_contact_mail_and_sava/inputs.json",
+      "source": "GGGXXAXADVDDAVGDGFAFGVDADXDGAXFXGXAFDAFDDAXAGGAVVGDVXDFVGDGDXGGDXGGDDAFDAXADAGDVVGXVGFXVVVXDGAXXGXVVGGXAXFGGDDAVVDFVAFFVXDFGXGXAXFDAFGXVVDAFXVGFADGXGAGFFDDVDGVXDGVAGDXFDDXA",
+      "operations": [],
+      "baseline_decode": "FUERXOXHXLXABENDMELDGXSAVEXISTVONX30XIXDXMITXHAUPTTEILENXVONXGXKX39GANZXUEBERSCHRITTEN"
+    },
+    "p111_A1": {
+      "id": "p111_A1",
+      "key": "Nov1-3",
+      "path": "experiments/nov3_evening_and_nov4_radio/inputs.json",
+      "source": "VAGDGVAVVAVDAVAVXAVFXAVFAXGAFVXVVGDGAAVADDDGGGGVGVAAXXVGAXAAAAAVVGXGVADAAFGGVVDVDGGGGXGGXV---------------DXADFDADXXFDGGXXVVDDAXVFDADFAGDAXAGVXDDDDFVGXGFDDVGXXGVFAGDAAAFVADDAVDVDVDGDAGGDGAGGXXVGXXADGGVAX",
+      "operations": [],
+      "baseline_decode": "OKMXOK?XABENDMEL?UNGXANSA?EXDONAUXR?HEALPXKO?P?ERREICH?R?UMSUED?I?HUJVINE?X?JVIDEK?2?9219IDUXG?KX5353"
+    },
+    "p112_A1": {
+      "id": "p112_A1",
+      "key": "Nov1-3",
+      "path": "experiments/nov3_evening_and_nov4_radio/inputs.json",
+      "source": "VAGDGVAVVAVDAVAVXAVFXAVFAXGAFVXVVGDGAAVADDDGGGGVGVAAXXVGAXAAAAAVVGXGVADAAFGGVVDVDGGGGXGCXVVXDAFDDGGAAFFVXDXADFDADXXFDGGAXVVDDAXVFDADFAGDAXAGVXDDDDFVGXGFDDVGXXGVFAGDAAARVADDAVDVDVDGDAGGDGAGGXXVGXXADGAVAX",
+      "operations": [],
+      "baseline_decode": "OKMXOKMXABENDMELDU?GXANSAVEXDONOUXRUHEALPXKORPSERREICHTRAUMSUEDLICHUJVIDEKXUJVIDEKX219?19IDUXGXKX5353"
+    },
+    "p124_A3": {
+      "id": "p124_A3",
+      "key": "Nov4-6",
+      "path": "experiments/hungarian_armistice_instructions/inputs.json",
+      "source": "DFDFAFDDFFDAADXDGGADFFDDFXAXGFAGGAFVADFGVDFFAFAA",
+      "operations": [],
+      "baseline_decode": "OXKXMXROEMX1XAX11222XOPX"
+    },
+    "p143_A": {
+      "id": "p143_A",
+      "key": "Nov4-6",
+      "path": "experiments/nov6_evening_and_embassy_records/inputs.json",
+      "source": "AXVVADDDXXAFXFADGDAFAFFGXVAGVX----------VVFVFFXXXFXVAXFFXFAXFDVVXFADDAVVAFVDXFDFDXDAAAVGFAXFXAFDFGVXVVFXADAGAXXAFXGFVXVFVVXADXFDXGVFFDDDDGFFDVFGVVVFFFDXVADFFAGAFVAFFDVAVAFXFFXFDFAXGDDFFXFA",
+      "operations": [],
+      "baseline_decode": "FUERX?KMXABEN?MELDUNGX?LPENZOR?SNORDWES?LXUJVID?KX217IXD?IMDONAUUEBERG?NGBEIXS?ANKAMENX?JVIDEK"
+    },
+    "p153_A3": {
+      "id": "p153_A3",
+      "key": "Nov7-9",
+      "path": "experiments/nov7_danube_and_message_reports/inputs.json",
+      "source": "GGDDXAVGXDXADVVGGVFDVDFGFDVGGGDGVGDGVGDDGDXVVGDAVXVVFVXDGGVDXVVXGDDDDVAFVVDFVFVDVVDVVGVVDGXGVVVDVVDGVGVGVVGVXVVDDDVXGXGXXVVVFXGDXAVVDVVDXFAGAVDVDGDFVXFAVXVGXGGVVVXAVXFVFAFDXDVFGVXF",
+      "operations": [],
+      "baseline_decode": "INBEFOHLENELINIEXNAYYBECSKEREKXVERSSCZXANXDIE10X11XERREICHTXXAXHXQX9X11XTEMESVARXXAXOXKX11"
+    },
+    "p160_A2": {
+      "id": "p160_A2",
+      "key": "Nov7-9",
+      "path": "experiments/nov8_radio_keys_and_reports/inputs.json",
+      "source": "AADDGVXDADADADGGDGDXFXGDAVDXAADGVGVDVXXXDDDFXVGXGVVFAGDVVXGVVXAXXDGVDAXVFDGDXGVAGXGDVXAAFDFVXFXVDFGXGGVAVGAAFADVVDGVGDVDVADFXVVGFDVDVDXDXVVVVFGGDXADVVVDVGGXXGVVXVGFGDDGFDDXGGVVVDGVXDXDA-GADDXDDGVXXVDVGGXVDGFFDXFVFXGVXDGAADFDVGDDAAGDDFVFDDAG",
+      "operations": [
+        [
+          "exclude",
+          18,
+          19
+        ],
+        [
+          "exclude",
+          26,
+          27
+        ]
+      ],
+      "baseline_decode": "ALPENKOYPSW2RDUJVERBASZZUMABTRFNSPORTBEREIT?ESTELLTXX219X217XUNU?XRDXSETZEN9X11XMARSCHINLINIENAGYBESKEREKXWERGCHEEZFORT"
+    },
+    "p164_A3": {
+      "id": "p164_A3",
+      "key": "Nov7-9",
+      "path": "data/certificates/p164.json",
+      "source": "F-G-XFGXXDDAFVDAX-GDXXDGVXXGVAVAADFDVVVVFVDV----VV-FG--GX--------------------------------------------------------------------XGADGG----XVDAGXGXXGVGDGVVVFVVGFVFAVDGXGXXDAVXFDDVVVGVVV-VDDVXFFFXVDGGVXAGVGXVVGVVDGAVDVXVVXXGDDGAXFDX-DGVGVXXVAGDGDD",
+      "operations": [],
+      "baseline_decode": "???X?X?1?T???E?A?X?E?????N?S?E?????V?P?T??FN?X?N?M??1??R???D??V??X?I?C??A1?W?S?E??NF?U?D????G??E?D???????O?G???????S?T???"
+    },
+    "p164_A4": {
+      "id": "p164_A4",
+      "key": "Nov7-9",
+      "path": "data/certificates/p164.json",
+      "source": "A-XXDXA---DDVG-XDADGFDVDDDDFDGVVVXDDVDVGGVGXVVGXXG-VXDFVAXAFX-AAFDVD--DVV-XXAADDDFGVGDFDDVXGVGVGVGVDXGDVDDFAVADGVXDDDVDXVGVVVVXVXVVAVVXXGFVXD--XXVVVXDDVDDADGFDXXVGFDGXGVXXVGDGG-GVVDVDAADADXDDDGDXAXV",
+      "operations": [],
+      "baseline_decode": "VORG?OSSDX?A?GESESSEK?NX4X1XGXD?AGXGTIESSWES?LX?IRCOAUFGTAER0EREFGEGNERX?IY?OWURDE?OMGEGNER??SETSTX"
+    },
+    "p164_D": {
+      "id": "p164_D",
+      "key": "Nov7-9",
+      "path": "experiments/p164_acknowledgment/inputs.json",
+      "source": "FXDDVFVVVGAAVAFXVGXDVGGVXDDVAXAFVFXXGFVVGVVGVAFDAAGAFVGGVVXGAVGGDDGXXDDFAGDXXVFXFGGVGVVGVFGAVDVVVVFAVDXDVDFXDXFXFDDV",
+      "operations": [],
+      "baseline_decode": "ANOXHXLXDORTNOXRMX1A11329OPXGEHXERHAITENOXKXMXRMX1AI1312OP"
+    },
+    "p226_A2": {
+      "id": "p226_A2",
+      "key": "Nov28-Dec1",
+      "path": "experiments/radio_traffic_transfer_fragment/inputs.json",
+      "source": "XFVGDXVVVAFVVFVVVVVFG-F-VXAVDGDG-FAXFGGDDFXDDVXVVXXDXGVDFVDFFXVXDGFFVVGAFVGFDFGFAGFFFFAXFGVGFXAXGFDFFXVVFXXAAAXVDDDVGFXVDDAGGXVXDVDFFVXFDGFFAXFGFXDVVDFXAVVVXDVFDFVVFFXDVAD-XAAFVFVXVFGAGA",
+      "operations": [],
+      "baseline_decode": "?DEZGROSSW0RDEINYYDNZWUEBERNIMMTVERKAHRFUEROKMSCHWEREX9RUFZYNATANADOLFUR?UL?YINGRO?SVARDEINYY"
+    },
+    "p215_B1_alt": {
+      "id": "p215_B1",
+      "key": "Nov22-24",
+      "path": "experiments/p215_train_departure_fragment/inputs.json",
+      "source": "GG-VAFXFDFGAFGAAXX-VFAXVXAAFADVVXGAAXVXGXVXVGGDGAFA-G-GFDVDADXAADGXAGFVAGVVFDAAGFVFAAGXVFGGD-DXDXVDADAAGFVDFFAFFVAAFXXGGFXFAFAGADVFVFAGVXDVXVFXXA",
+      "operations": [
+        [
+          "glyph",
+          42,
+          "A"
+        ],
+        [
+          "gap",
+          10,
+          75
+        ]
+      ],
+      "baseline_decode": "??END??L?????JXG??0?????TE???L?????INU??N?????XSZ??E?????ITE??Z?????OMA????????XAB??F?????XDI????????SZE??D???"
+    },
+    "p213_A1_alt": {
+      "id": "p213_A1",
+      "key": "Nov22-24",
+      "path": "experiments/reval_steamer_notice/inputs.json",
+      "source": "AAVXFXDXFVVFVVVADAXXFFFAFADXVFFGVXVVAVDFDDDDVFFVVVAXFAAVVGVVGDDVFGFVVVXAVAFAGVVAFDFGVAGVAXVXFFGVFVXFFGAXGDFADDVAGGXXVXGVDFDFXAXAXDXAFFAXVXDFFFGAXDAFVVVDVDAAVFGDFGXFGVAFAVAAFFFFXXDVVXVDGFVAAFAFAVVFVFXD",
+      "operations": [
+        [
+          "glyph",
+          62,
+          "V"
+        ]
+      ],
+      "baseline_decode": "RPHAXREVALXBISENDENOVEMBERWERDENZWEIDAMPFERFUERTRUPPENUNDPROVIANTVONZUSAMMENXYP111XTONNENINREVALSEIN"
+    },
+    "p124_B": {
+      "id": "p124_B",
+      "key": "Nov4-6",
+      "path": "experiments/nov4_flying_unit_inquiry/inputs.json",
+      "source": "A-GXGFX-AAAFDXGXFVVAFAX-FXFFFAAG--FAVDXFAVFDAVXVXFAVAFGXXGUAVDXV-----XVAFXXDAVAFVXXXAF-G-AXFVVAVVVAXXG--XAFXADDFDVAVDVVXXVXFAVAAGDAADAV-AFFF--XVDA--XVDFAFXAAXXVXFVGAAXXVG-AV----AVVVGF",
+      "operations": [
+        [
+          "gap",
+          17,
+          1
+        ]
+      ],
+      "baseline_decode": "??ERX?K??1?2??OP??ICHT?E??T?ENDLI??XXSOLLEN?LI?GERA??EI?UNG?N?B?LIEGENX?DERHIERRLEIBENXFRAGE"
+    },
+    "p124_B_alt": {
+      "id": "p124_B",
+      "key": "Nov4-6",
+      "path": "experiments/nov4_flying_unit_inquiry/inputs.json",
+      "source": "A-GXGFX-AAAFDXGXFVVAFAX-FXFFFAAG--FAVDXFAVFDAVXVXFAVAFGXXGUAVDXV-----XVAFXXDAVAFVXXXAF-G-AXFVVAVVVAXXG--XAFXADDFDVAVDVVXXVXFAVAAGDAADAV-AFFF--XVDA--XVDFAFXAAXXVXFVGAAXXVG-AV----AVVVGF",
+      "operations": [
+        [
+          "gap",
+          16,
+          1
+        ]
+      ],
+      "baseline_decode": "??ERX?K??1?2??OP??ICHT?E??T?ENDLI??XXSOLLEN?LI?GER???EI?UNGEN?B?LIEGENX?DERHIERRLEIBENXFRAGE"
+    },
+    "p164_A5": {
+      "id": "p164_A5",
+      "key": "Nov7-9",
+      "path": "data/certificates/p164.json",
+      "source": "VFGAGDDFFXFDVDDAXADVFGD-----VXDXGGAVDGGGVGVDDDDXDXVDDDVVDGGVFXGFADGDAFFVFFXDGFVXFXXVAGGGVAF------VVDGVGVAXXXXFXVGVV-ADVGVFXXDVVXGXVGXXGGVXXVVGXV--VVDD---------------------------",
+      "operations": [
+        [
+          "exclude",
+          176,
+          177
+        ],
+        [
+          "exclude",
+          2,
+          3
+        ],
+        [
+          "gap",
+          18,
+          1
+        ]
+      ],
+      "baseline_decode": "ELXD??HO??EX828?OE??LXMIR?O???NS?KE?J???EI?NI?SE??NB?DE?TU??XX?KM?1A??31?XO?XR??SF?2O?D?"
+    },
+    "p164_A5_2017": {
+      "id": "p164_A5",
+      "key": "Nov7-9",
+      "path": "data/certificates/p164.json",
+      "source": "VFGAGDDFFXFDVDDAXADVFGD-----VXDXGGAVDGGGVGVDDDDXDXVDDDVVDGGVFXGFADGDAFFVFFXDGFVXFXXVAGGGVAF------VVDGVGVAXXXXFXVGVV-ADVGVFXXDVVXGXVGXXGGVXXVVGXV--VVDD---------------------------",
+      "operations": [
+        [
+          "exclude",
+          176,
+          177
+        ],
+        [
+          "exclude",
+          3,
+          4
+        ],
+        [
+          "gap",
+          18,
+          1
+        ]
+      ],
+      "baseline_decode": "ELXD??HO??EX828?OE??LX9IR?O???NS?KE?J???EI?NI?SE??NB?DE?TU??XX?KM?1A??31?XO?XR??SF?2O?D?"
+    },
+    "p228_B2": {
+      "id": "p228_B2",
+      "key": "Nov28-Dec1",
+      "path": "experiments/p228_demobilization_fragment/inputs.json",
+      "source": "XFXDDVAVXVAXDVXFXVVAFGXVVVGFVGVDVDAGVFDFAGAVXXAGDDFGFAAGAXXVADDFGFGVFXVVGGGFDGAVXGVXDDXXFAAXFGVXDVGDDAGGVFAAAXFDAGVVDDGVGVGGAFFDGA-AVVGFGVFGDVXAGXFXGGGFGFGADXFVDDVFVG-DAFGXFXXGGVFVFVGVD-GDXGFF----------------------------DFGFFVAAVXXGFFDFGFFVXAVAAFVDXXFF------------",
+      "operations": [
+        [
+          "move",
+          195,
+          200,
+          246
+        ]
+      ],
+      "baseline_decode": "A?ST??CKEHAN??FULDAD??OBILGED??HTDIB??CHANLG??UJDESE??Y2680Y??GEHY0Y??MBEREI??DESSTE???YYKDO???MX4AK???OBILM???ENDEN???CKF?????I4NE?"
+    }
+  },
+  "proposals": {
+    "p215_B1": [
+      {
+        "name": "inherited",
+        "text": "ABENDMELDUNG?2XG??9?????TE???L?????INU??N?????XSZEGED??WEITEREZUEGEVOMALPEN????XABGEFAHRENXDIVXSTX?UXSZEGED???"
+      },
+      {
+        "name": "place_and_staff",
+        "text": "ABENDMELDUNG?2XG??9?SZENTESXALPENKXINUNDNOERDLXSZEGEDX?WEITEREZUEGEVOMALPENKX??XABGEFAHRENXDIVXSTXQUXSZEGED???",
+        "compare_with": "inherited"
+      },
+      {
+        "name": "evening_candidate",
+        "text": "ABENDMELDUNG22XGK39XSZENTESXALPENKXINUNDNOERDLXSZEGEDX?WEITEREZUEGEVOMALPENKX??XABGEFAHRENXDIVXSTXQUXSZEGED???",
+        "compare_with": "inherited"
+      }
+    ],
+    "p215_B1_alt": [
+      {
+        "name": "inherited",
+        "text": "ABENDMELDUNG?2XG??9?????TE???L?????INU??N?????XSZEGED??WEITEREZUEGEVOMALPEN????XABGEFAHRENXDIVXSTX?UXSZEGED???"
+      },
+      {
+        "name": "place_and_staff",
+        "text": "ABENDMELDUNG?2XG??9?SZENTESXALPENKXINUNDNOERDLXSZEGEDX?WEITEREZUEGEVOMALPENKX??XABGEFAHRENXDIVXSTXQUXSZEGED???",
+        "compare_with": "inherited"
+      },
+      {
+        "name": "evening_candidate",
+        "text": "ABENDMELDUNG22XGK39XSZENTESXALPENKXINUNDNOERDLXSZEGEDX?WEITEREZUEGEVOMALPENKX??XABGEFAHRENXDIVXSTXQUXSZEGED???",
+        "compare_with": "inherited"
+      }
+    ],
+    "p215_B2": [
+      {
+        "name": "inherited",
+        "text": "?1DIXDXRAUMSZENTES?HODMEZOEXVASARHE1YXERREICHTX?DIVXSTX?UXHODMEZOEXVASARTELYX?XK?53XOROSHUZ?X6RXDXRAUMNAGYBANHEGYESXBATTREYA?DIVXSTXQUXMEZOEKOVACSHAZA"
+      },
+      {
+        "name": "staff_and_command",
+        "text": "?1DIXDXRAUMSZENTES?HODMEZOEXVASARHE1YXERREICHTXXDIVXSTXQUXHODMEZOEXVASARTELYXGXKX53XOROSHUZ?X6RXDXRAUMNAGYBANHEGYESXBATTREYAXDIVXSTXQUXMEZOEKOVACSHAZA",
+        "compare_with": "inherited"
+      },
+      {
+        "name": "inherited_geography",
+        "text": "?1DIXDXRAUMSZENTES?HODMEZOEXVASARHELYXERREICHTX?DIVXSTX?UXHODMEZOEXVASARHELYX?XK?53XOROSHAZAX6RXDXRAUMNAGYBANHEGYESXBATTONYA?DIVXSTXQUXMEZOEKOVACSHAZA"
+      },
+      {
+        "name": "geography_and_staff",
+        "text": "?1DIXDXRAUMSZENTES?HODMEZOEXVASARHELYXERREICHTXXDIVXSTXQUXHODMEZOEXVASARHELYXGXKX53XOROSHAZAX6RXDXRAUMNAGYBANHEGYESXBATTONYAXDIVXSTXQUXMEZOEKOVACSHAZA",
+        "compare_with": "inherited_geography"
+      },
+      {
+        "name": "optional_219",
+        "text": "219IXDXRAUMSZENTES?HODMEZOEXVASARHELYXERREICHTXXDIVXSTXQUXHODMEZOEXVASARHELYXGXKX53XOROSHAZAX6RXDXRAUMNAGYBANHEGYESXBATTONYAXDIVXSTXQUXMEZOEKOVACSHAZA",
+        "compare_with": "geography_and_staff"
+      }
+    ],
+    "p215_B3": [
+      {
+        "name": "inherited_place",
+        "text": "2?7XIDXRAUMGYULAXSIKLOXKISJENOEXERREICHTXDIVXSTABALSOSIMANDX?CENX?X?X12?NSTRECKERUTTKAXTESCHENXABGEFAHRENXXAO21?EINAA"
+      },
+      {
+        "name": "unit_217",
+        "text": "217XIDXRAUMGYULAXSIKLOXKISJENOEXERREICHTXDIVXSTABALSOSIMANDX?CENX?X?X12?NSTRECKERUTTKAXTESCHENXABGEFAHRENXXAO21?EINAA",
+        "compare_with": "inherited_place"
+      },
+      {
+        "name": "optional_signoff",
+        "text": "217XIDXRAUMGYULAXSIKLOXKISJENOEXERREICHTXDIVXSTABALSOSIMANDX?CENX?X?X12?NSTRECKERUTTKAXTESCHENXABGEFAHRENXXAOK11EINAA",
+        "compare_with": "unit_217"
+      }
+    ],
+    "p217_B1": [
+      {
+        "name": "inherited_lexical",
+        "text": "ABENDMEL4GXALPXKORPS3WEITEREZUEGEABGEROLLTX219XIDUNV?RAENDERTX6?RDANFANGOROSHAZAX?1?XANFANGB?KR9?SABAZ"
+      },
+      {
+        "name": "units_lexical",
+        "text": "ABENDMEL4GXALPXKORPS3WEITEREZUEGEABGEROLLTX219XIDUNV?RAENDERTX6XRDANFANGOROSHAZAX217XANFANGB?KR9?SABAZ",
+        "compare_with": "inherited_lexical"
+      },
+      {
+        "name": "inherited_word",
+        "text": "ABENDMELDGXALPXKORPS3WEITEREZUEGEABGEROLLTX219XIDUNVERAENDERTX6?RDANFANGOROSHAZAX?1?XANFANGBEKESCSABAZ"
+      },
+      {
+        "name": "units_word",
+        "text": "ABENDMELDGXALPXKORPS3WEITEREZUEGEABGEROLLTX219XIDUNVERAENDERTX6XRDANFANGOROSHAZAX217XANFANGBEKESCSABAZ",
+        "compare_with": "inherited_word"
+      }
+    ],
+    "p215": [
+      {
+        "name": "fragment",
+        "text": "ABSXMI?I8XNAQMELDGXSYNXSYNXN?R?DAKER?SC?XBRINGTENT?N?EFLHTTEZWO?IVI?IONENX?EUSRELAEND?RXENGLXUXF?ATZ?XMITXN??OHLXKOR0S??OSCHX5186"
+      },
+      {
+        "name": "inherited_kosch",
+        "text": "ABSXMI?I8XNAQM?LD?XSYNXSY?XN?R?DAKERTSCHXBRINGTENTENTEFLOTTEZWODIVISIONENXNEUSEELAENDERXENGLXUXFRANZOXMITXNUROHLXKORPSXKOSCHX5186"
+      },
+      {
+        "name": "fragment_with_kosch",
+        "text": "ABSXMI?I8XNAQMELDGXSYNXSYNXN?R?DAKERTSCHXBRINGTENTENTEFLOTTEZWODIVISIONENXNEUSEELAENDERXENGLXUXFRANZOXMITXNUROHLXKORPSXKOSCHX5186",
+        "compare_with": "inherited_kosch"
+      },
+      {
+        "name": "optional_milit",
+        "text": "ABSXMILITXNAQMELDGXSYNXSYNXN?R?DAKERTSCHXBRINGTENTENTEFLOTTEZWODIVISIONENXNEUSEELAENDERXENGLXUXFRANZOXMITXNUROHLXKORPSXKOSCHX5186",
+        "compare_with": "fragment_with_kosch"
+      }
+    ],
+    "p216_A3": [
+      {
+        "name": "inherited_words",
+        "text": "WIENMUENCHENERFOLGLOSXERSTSEITBRESLAUAUFNIMMTX24X11XVERBINDUNGGESICHERTXDORTXFUNKSPRUECHERM1ANR11354X11524NICHTEINGEGANGEN"
+      }
+    ],
+    "p216_A4": [
+      {
+        "name": "inherited_words",
+        "text": "ERBITTENWIEDERHOLUNGBEURTEILUNGDERLAGEBESONDERSAUSLEGUNGDESWAFFENSTILLSTANDESFUEROKMXXOKM1A11410OPX"
+      }
+    ],
+    "p213_A3": [
+      {
+        "name": "archive_comparison_only",
+        "text": "FUEREUCHWIRDMITALLENKRAEFTENGESORGTXROHAVALXXKMXALLGX?RIEFSDEPXNR1418X11X18?ANCHX"
+      }
+    ],
+    "p214_C": [
+      {
+        "name": "setup",
+        "text": "AUFBAUNICHT23XODER24XSONDERN24XODER25XNOVXXX"
+      }
+    ],
+    "p216_B2": [
+      {
+        "name": "reference_11403",
+        "text": "HERMANNSTADTXSENDENXANKUNFTAUFDEN3STATIONENOKMJEWEILSMITTEILENXKROGEHENHIERZUENDEXOKMX1A11403XX"
+      }
+    ],
+    "p217_A1": [
+      {
+        "name": "optional_gkdo",
+        "text": "ANOHLUNDKMXVONGKDO63NOCHKEENNENACHRICHTXOKSCHOLTZX16XLDWXDXUND226XIDMAERSCHEIMVERSAMMLUNGSRAUMXNACHHUT226XIDSUEDLX"
+      }
+    ],
+    "p212_A4": [
+      {
+        "name": "inherited",
+        "text": "LAZARETT???ANSTALTENDORTHINBEKANNTZUGEBENXWOKRANKEVERBLEIBENKOENNENX5XXZUJEDEMTRANSPORTZUG1ARZTMITUNTERPERSONALUMEDIKAMENTENZUTEILENLASSENUNDINJEDEMZUG"
+      }
+    ],
+    "p124_B": [
+      {
+        "name": "inherited",
+        "text": "??ERX?K??1?2??OP?NICHTVERSTAENDLICHXXSOLLENFLIEGERABTEILUNGENABFLIEGENXODERHIERBLEIBENXFRAGE"
+      },
+      {
+        "name": "address_and_decimal",
+        "text": "FUERXOKMX112??OPXNICHTVERSTAENDLICHXXSOLLENFLIEGERABTEILUNGENABFLIEGENXODERHIERBLEIBENXFRAGE",
+        "compare_with": "inherited"
+      }
+    ],
+    "p124_B_alt": [
+      {
+        "name": "inherited",
+        "text": "??ERX?K??1?2??OP?NICHTVERSTAENDLICHXXSOLLENFLIEGERABTEILUNGENABFLIEGENXODERHIERBLEIBENXFRAGE"
+      },
+      {
+        "name": "address_and_decimal",
+        "text": "FUERXOKMX112??OPXNICHTVERSTAENDLICHXXSOLLENFLIEGERABTEILUNGENABFLIEGENXODERHIERBLEIBENXFRAGE",
+        "compare_with": "inherited"
+      }
+    ],
+    "p164_A5_2017": [
+      {
+        "name": "inherited",
+        "text": "ELXDIEHOEHEX828HOEHELX9IR?OXSONSTKEINEEREIGNISSEVONBEDEUTUNGXX?KM?1A??31?XO?XR??SF?2O?D?"
+      },
+      {
+        "name": "new_on_old_map",
+        "text": "ELXDIEHOEHEX828XOESTLXMIRCOXSONSTKEINEEREIGNISSEVONBEDEUTUNGXXOKMX1A1131?XOPXR??SF?2O?D?"
+      }
+    ],
+    "p164_A5": [
+      {
+        "name": "direction_only",
+        "text": "ELXDIEHOEHEX828XOESTLXMIRCOXSONSTKEINEEREIGNISSEVONBEDEUTUNGXX?KM?1A??31?XO?XR??SF?2O?D?"
+      },
+      {
+        "name": "direction_and_closing",
+        "text": "ELXDIEHOEHEX828XOESTLXMIRCOXSONSTKEINEEREIGNISSEVONBEDEUTUNGXXOKMX1A1131?XOPXR??SF?2O?D?",
+        "compare_with": "direction_only"
+      }
+    ],
+    "p164_A3": [
+      {
+        "name": "inherited_plus_digit",
+        "text": "???X9X11XTEMESVARXBESATZUNGSHEER?6?V?P?T??FN?XUNDM??1??R??XDIEVONXMIRCONACHWESTENUNDSUEDENWEGXLEIDERWEGEVOMGEGNERBESETZTX"
+      },
+      {
+        "name": "optional_hq",
+        "text": "?HQX9X11XTEMESVARXBESATZUNGSHEER?6?V?P?T??FN?XUNDM??1??R??XDIEVONXMIRCONACHWESTENUNDSUEDENWEGXLEIDERWEGEVOMGEGNERBESETZTX",
+        "compare_with": "inherited_plus_digit"
+      }
+    ],
+    "p228_B2": [
+      {
+        "name": "inherited",
+        "text": "ANSTRECKEHANAUFULDADEMOBILGEMACHTDIENACHANLGX1U2DESERLX3067X18GEHX7X?IMBEREICHDESSTELLVXXKDO???M18AKDEMOBILMACHENDEN???CKFORMATIONEN"
+      },
+      {
+        "name": "district",
+        "text": "ANSTRECKEHANAUFULDADEMOBILGEMACHTDIENACHANLGX1U2DESERLX3067X18GEHX7X?IMBEREICHDESSTELLVXXKDOSXRM18AKDEMOBILMACHENDEN???CKFORMATIONEN",
+        "compare_with": "inherited"
+      },
+      {
+        "name": "district_and_stop",
+        "text": "ANSTRECKEHANAUFULDADEMOBILGEMACHTDIENACHANLGX1U2DESERLX3067X18GEHX7XXIMBEREICHDESSTELLVXXKDOSXRM18AKDEMOBILMACHENDEN???CKFORMATIONEN",
+        "compare_with": "inherited"
+      }
+    ]
+  }
+}

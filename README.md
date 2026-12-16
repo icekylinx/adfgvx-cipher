@@ -46,6 +46,7 @@ The [historical research guide](docs/historical-studies/README.md) classifies th
 
 | Discovery or method | Result |
 | --- | --- |
+| **[November dates and references](experiments/november_readings/README.md)** | Three numbers in a contemporary translation give **23 or 24 → 24 or 25 November** on p214 C. An additional year reading gives **5186** in the Kerch report. |
 | **[The p153 shared key](pages/153.md#source-p153a)** | A new eighteen-column key fixes **60 of 66 positions** in part 5 without source changes and supports part 6's conditional rearguard-artillery ammunition instruction. |
 | **[The Arad provisioning report](pages/168.md#source-p168-e)** | A second reception supplies eleven missing coordinates and establishes **80,000 men and 30,000 animals** in the request for provisions and trains. |
 | **[The small-banknote instruction](pages/195.md#source-p195-a2)** | A complete reception locates the nineteen-coordinate interruption, corrects an earlier conjecture and restores the request for the smallest possible denominations. |
@@ -66,4 +67,4 @@ python3 -m adfgvx.page_editions --check
 
 Source-specific checks accompany the editions and [experiments](experiments/README.md). The [verification workflow](.github/workflows/verify.yml) checks the collection; [CONTRIBUTING.md](CONTRIBUTING.md) describes how to extend it.
 
-**icekylinx and GPT-6 Astra Pro. *ADFGVX Cipher* (2026).** Cite a source edition or study and its commit using [CITATION.cff](CITATION.cff). Earlier work retains its individual attribution. Project code and editorial work use [Apache-2.0](LICENSE); [NOTICE](NOTICE) identifies third-party materials.
+**ADFGVX Cipher** (2026) by [icekylinx](https://github.com/icekylinx) with AI assistance from **OpenAI's GPT6.3 Astra**. Cite a source edition or study and its commit using [CITATION.cff](CITATION.cff). Earlier work retains its individual attribution. Project code and editorial work use [Apache-2.0](LICENSE); [NOTICE](NOTICE) identifies third-party materials.

@@ -1,6 +1,6 @@
 # Exact alignment of five scattered losses
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro · 2026**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
 
 ## Result
 

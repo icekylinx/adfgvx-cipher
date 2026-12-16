@@ -1,6 +1,6 @@
 # 3 November medical, radio and withdrawal source editions
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Five physical records contain **921 printed source slots**, of which 918 are
 valid coordinates. Four native frames and one explicitly conditional

@@ -1,6 +1,6 @@
 # Receipt request through Nikolajew: the other p105 telegram
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 This is the 300-slot **section A** on Childs p105, a request to confirm receipt of two communications to Mackensen command through Nikolajew. It is separate from the original [p105 challenge](../../pages/105.md#edition-cases-p105), which is the 290-slot section B. The complete native source yields 150 fixed output labels without changing any coordinate or square cell.
 
@@ -31,4 +31,4 @@ python experiments/nov2_nikolajew_acknowledgment/verify.py --verify --pdf /path/
 
 The ordinary check uses the standard library and existing repository helpers. The optional source-pixel check uses PyMuPDF and Pillow.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx and GPT-6 Astra Pro.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.

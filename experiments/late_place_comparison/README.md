@@ -1,6 +1,6 @@
 # Grosswardein and Poestyen in the withdrawal traffic
 
-**Source comparison and edition: icekylinx and GPT-6 Astra Pro.**
+**Source comparison and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The repeated place fields in [p226 A2](../../pages/226.md#edition-cases-radio-radio-traffic-transfer-fragment-the-repeated-place-grosswardein)
 restore **Grosswardein** in a radio-traffic transfer notice. A contemporary

@@ -21,7 +21,7 @@ Our source research also identifies repeated receptions, restores printed groups
 | [Seifert arrival enquiry](../pages/183.md#edition-cases-radio-nov12-arrival-departure-and-car-p183-b) | Complete pair support from two complementary damaged receptions. |
 | [Mackensen's appeal](../pages/220.md#edition-cases-military-mackensen-armistice-appeal) | A recovered part boundary clarifies the distinction between acknowledgment and acceptance of an Allied note. |
 
-Research, source recovery and historical synthesis are by **icekylinx and GPT-6 Astra Pro**. The source editions separately credit earlier keys and readings, subsequent source restoration and historical interpretation.
+Research, source recovery and historical synthesis are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The source editions separately credit earlier keys and readings, subsequent source restoration and historical interpretation.
 
 ## Earlier research and sources
 

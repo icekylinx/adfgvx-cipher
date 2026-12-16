@@ -1,6 +1,6 @@
 # Constanza naval-radio and telephone connections
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 This source edition recovers the four-part communications explanation on Childs p82 A1–A4 and the independent p80 B1/B2 copies of its first two parts. The message reports how telegrams for foreign stations are routed over German lines to Bucharest or Braila, and how the naval radio station is connected to the main and naval-department telephone exchanges. It describes those arrangements; it is not an independent test of their operation.
 

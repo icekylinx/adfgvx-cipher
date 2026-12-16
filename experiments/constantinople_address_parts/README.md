@@ -1,6 +1,6 @@
 # Constantinople addresses, signatures and receipt instructions
 
-Prepared by **icekylinx and GPT-6 Astra Pro**; published keys credited to Lasry, Niebel, Kopal and Wacker, unchanged.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**; published keys credited to Lasry, Niebel, Kopal and Wacker, unchanged.
 
 **3 physical records; 526 native coordinate slots; 263 plaintext positions.** The raw layer fixes 262 positions and the edition fixes 262, with 2 observed-coordinate substitutions and 0 fills. No geometry, key or numerical-label assignment changes.
 

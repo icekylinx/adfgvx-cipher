@@ -1,6 +1,6 @@
 # Fixed p153 CHI key: source-corpus retrieval experiment
 
-Prepared by icekylinx and GPT-6 Astra Pro on 2 November 2026.
+Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra on 2 November 2026.
 
 ## Result
 

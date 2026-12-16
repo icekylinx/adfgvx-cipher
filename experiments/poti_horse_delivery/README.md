@@ -1,6 +1,6 @@
 # Poti horse-delivery continuations
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro.**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This edition restores the native source frames of **p59 A2 and A3**. It keeps
 the associated first part, **p59 A1**, as uncounted literal context. The shared

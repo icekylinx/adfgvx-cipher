@@ -1,6 +1,6 @@
 # Tiflis request for repetition of an encrypted telegram
 
-Source edition and verification by **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Childs p77 A, PDF page 80, has exactly **314 source slots**, as printed in
 `RICHI-314`: **313 unambiguous coordinates and one damaged glyph**. The

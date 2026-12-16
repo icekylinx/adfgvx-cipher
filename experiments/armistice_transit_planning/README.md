@@ -2,7 +2,7 @@
 
 <a id="armistice-transit-and-withdrawal-planning-pp125-126"></a>
 
-Source edition and verification: **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This package edits a six-part report dated 4 November, received 5 November,
 about reported armistice transit conditions and plans for the 11th Army.

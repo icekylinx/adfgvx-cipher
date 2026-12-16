@@ -2,7 +2,7 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx and GPT-6 Astra Pro.**
+**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The [primary withdrawal-report edition](../../pages/116.md#edition-cases-military-mackensen-withdrawal-report-p116-a13)
 leaves the final part raw-only. This separate supplement tests five German

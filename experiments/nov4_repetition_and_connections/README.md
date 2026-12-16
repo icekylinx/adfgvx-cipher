@@ -1,6 +1,6 @@
 # 4 November: repetition, communications and a money acknowledgment
 
-Source edition and verification by **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Five physical records on Childs pp121–122 preserve **1,030 source slots**,
 **1,029 valid coordinates** and **515 modeled plaintext positions**. The

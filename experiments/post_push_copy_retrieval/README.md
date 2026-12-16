@@ -1,6 +1,6 @@
 # Literal-coordinate retrieval after publication
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This frozen search compares the **113 newly reviewed physical records** in
 28 source packages at public commit `d97c61b82d45a9ce2223a7363e128caae253846e`

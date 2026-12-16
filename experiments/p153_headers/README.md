@@ -7,7 +7,7 @@ retained beside extracted ciphertext blocks. It adds a documented coverage
 check; it does not recover plaintext or prove that parts 1–4 are absent from
 every surviving record.
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. The earlier source review and
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The earlier source review and
 fixed-key corpus search remain in [the p153 source record](../../data/reviews/p153_source_review.json)
 and [p153_corpus](../p153_corpus/README.md).
 

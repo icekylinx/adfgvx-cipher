@@ -1,6 +1,6 @@
 # p137 B: station-staff query
 
-Source review, recovery and verification: **icekylinx and GPT-6 Astra Pro**.
+Source review, recovery and verification: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 The unchanged **Nov4–6** key is credited to Lasry, Niebel, Kopal and Wacker
 (2016), and Lasry's 2017 key list; its full provenance is frozen in
 [`inputs.json`](inputs.json). The earlier unreviewed corpus OCR is frozen

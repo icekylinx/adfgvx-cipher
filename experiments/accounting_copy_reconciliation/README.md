@@ -1,6 +1,6 @@
 # Accounting copies: two recovered labels and a retained ending disagreement
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 The already published [p172 D2](../../pages/172.md#edition-cases-finance-staatsbank-accounting-cheques-p172-d2)
 and [p175 B2](../../pages/175.md#edition-cases-finance-hauptwechselamt-accounting-p175-b2)

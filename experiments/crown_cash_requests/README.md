@@ -1,6 +1,6 @@
 # Crown-cash requests and banknote shortage
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 A source edition of Childs p219 A1–A2 and B. A requests an advance for
 Arad after an arrangement with the German military mission at Budapest;

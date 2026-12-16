@@ -102,4 +102,4 @@ argument. Update the relevant topic summary and chronology when a finding
 changes their account. [CONTRIBUTING.md](../CONTRIBUTING.md) and the
 [reading conventions](reading-conventions.md) give the editorial rules.
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

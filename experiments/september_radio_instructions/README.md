@@ -1,6 +1,6 @@
 # September radio instructions: Tiflis routing and key destruction
 
-Source edition and verification by **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Four newly reviewed physical parts contain **798 source slots / 399 plaintext
 positions**. Their native lengths match the printed RICHI/RIZI numbers. The

@@ -3,7 +3,7 @@
 
 This is a display check, separate from source authentication and cipher
 verification. Every bracketed insertion and question mark has an explicit
-reviewed role. Prepared by icekylinx and GPT-6 Astra Pro. Apache-2.0.
+reviewed role. Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
 """
 from pathlib import Path
 import argparse

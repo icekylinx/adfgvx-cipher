@@ -1,6 +1,6 @@
 # p73 archival retrieval route
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro · 2 November 2026**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2 November 2026**
 
 This is a catalogue-access follow-up to the
 [existing uninspected archival leads](../../data/reviews/p73_source_context.json),

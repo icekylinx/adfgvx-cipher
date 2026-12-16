@@ -1,6 +1,6 @@
 # Independent validation of the page 153 candidate
 
-Authors: **icekylinx and GPT-6 Astra Pro**.
+Authors: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This package independently checks a candidate discovered by the joint search.
 It adds no blind recovery claim. It separates the exact received text,

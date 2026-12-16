@@ -62,7 +62,8 @@ alternative source glyphs and optimal alignments. An improved presentation
 must preserve the evidence and certificates supporting the existing claims.
 
 Identify the original decipherer, source and date for earlier work. Credit our
-research and editorial contributions as **icekylinx and GPT-6 Astra Pro**.
+research and editorial contributions to **icekylinx** and acknowledge AI
+assistance from **OpenAI's GPT6.3 Astra**.
 Preserve historical publication titles and external authorship as published.
 Credit a reproduced result as reproduction or review.
 

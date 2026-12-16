@@ -6,7 +6,7 @@ checked immediately accessible Kress material against p73's conflicting
 [existing source-context review](../../data/reviews/p73_source_context.json);
 the previously listed, unretrieved archive items remain unretrieved.
 
-Review: **icekylinx and GPT-6 Astra Pro**.
+Review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 ## Sources actually inspected
 

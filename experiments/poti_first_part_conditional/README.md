@@ -1,6 +1,6 @@
 # Poti first part: all minimum five-exclusion frames
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Read the [complete conditional source edition](../../pages/059.md#edition-cases-caucasus-poti-first-part-conditional).
 
@@ -13,4 +13,4 @@ python experiments/poti_first_part_conditional/verify.py --verify
 python experiments/poti_first_part_conditional/verify.py --verify --pdf /path/to/adfgvx-childs.pdf
 ```
 
-Childs source p59 and the published Sep19–21 key; earlier source transcription and A2/A3 edition retained. Joint frame pricing, constrained partial edition and complete alternative accounting: icekylinx and GPT-6 Astra Pro. No first-decipherment claim.
+Childs source p59 and the published Sep19–21 key; earlier source transcription and A2/A3 edition retained. Joint frame pricing, constrained partial edition and complete alternative accounting: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. No first-decipherment claim.

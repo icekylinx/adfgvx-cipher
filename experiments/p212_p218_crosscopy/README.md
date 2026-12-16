@@ -1,6 +1,6 @@
 # p212 A2 / p218 A2: a truncated copy across conflicting page dates
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The 160 coordinates printed as p212 A2 are a close copy of the beginning of the already edited 284-coordinate p218 A2. **157 of the 160 source glyphs are identical**; two valid coordinates disagree and p212 supplies one coordinate where p218 has a printed dash. This identifies a strong source relationship that the earlier date-based screen missed.
 

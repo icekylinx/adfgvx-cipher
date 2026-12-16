@@ -1,6 +1,6 @@
 # Romanian ultimatum and Danube crossing: companions of p176a
 
-**Source edition and verification: icekylinx and GPT-6 Astra Pro.**
+**Source edition and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Three readable parts of a six-part message are source-edited here:
 **p175 C1**, **p175 C2**, and **p176 A5**. They report a Romanian-government

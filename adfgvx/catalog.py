@@ -1,6 +1,6 @@
 """Build compact reading guides and page-number indexes from one catalogue.
 
-ADFGVX Cipher — icekylinx and GPT-6 Astra Pro.
+ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
 Each physical source has one canonical entry, including sources still OPEN.
 Uninspected OCR candidates are not admitted.
 """

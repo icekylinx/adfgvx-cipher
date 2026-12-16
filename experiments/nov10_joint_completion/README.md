@@ -1,6 +1,6 @@
 # Completing the Nov10–12 numeral layer
 
-Research and edition: **icekylinx and GPT-6 Astra Pro**.
+Research and edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 A joint interpretation supplies **20 previously unknown labels in eleven source parts**, using twenty complete pairs already present in their sources. Ten parts then have no unknown labels in their existing edited streams. The Romanian mobilization report retains two masked positions. This extension adds no source changes; each part keeps its earlier repair costs and framing conditions.
 

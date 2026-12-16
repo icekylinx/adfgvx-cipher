@@ -50,4 +50,4 @@ The strongest documentary links are the explicit amendment of **FR 52751**, the 
 
 The thematic studies develop these connections: [withdrawal and internment](withdrawal-transit-internment.md), [the Black Sea transport network](black-sea-shipping.md), [money and supplies](cash-procurement-liquidation.md), [radio authority and personnel](radio-authority-personnel.md), and [transport and demobilisation](transport-demobilisation.md). Their comparisons with treaties, maps, newspapers and archival records supply external context. The dated evidence above remains tied to the actual message, event or interception field stated beside it.
 
-Historical synthesis and source comparison: **icekylinx and GPT-6 Astra Pro**. Earlier decipherments and interpretations remain credited in each complete edition.
+Historical synthesis and source comparison: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Earlier decipherments and interpretations remain credited in each complete edition.

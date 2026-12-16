@@ -1,6 +1,6 @@
 # 9 November wire-return source family
 
-**Source restoration and verification: icekylinx and GPT-6 Astra Pro.**
+**Source restoration and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This package collates three newly reviewed physical records, p162 C1,
 p166 C1 and p166 C2, with the already accepted p162 C2 witness. It uses

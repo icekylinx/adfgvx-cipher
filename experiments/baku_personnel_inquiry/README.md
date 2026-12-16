@@ -1,6 +1,6 @@
 # Baku personnel inquiry: a duplicated-block source reconstruction
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the source edition](../../pages/185.md#edition-cases-caucasus-baku-personnel-inquiry).
 
@@ -56,4 +56,4 @@ records.
 
 The optional original-PDF check compares the inspected crop pixel for pixel.
 Published-key and earlier repository credit remain separate from the source
-review and explicit editorial reconstruction by icekylinx and GPT-6 Astra Pro.
+review and explicit editorial reconstruction by icekylinx with AI assistance from OpenAI's GPT6.3 Astra.

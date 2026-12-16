@@ -1,6 +1,6 @@
 # 11 November: Romanian mobilization and a crossing report
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the source edition](../../pages/180.md#edition-cases-military-nov11-romanian-mobilization-report).
 

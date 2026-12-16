@@ -1,6 +1,6 @@
 # Ringbahn instruction to the Caucasus delegation in Tiflis
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Childs p146 section C contains a differently worded two-part witness of the
 November/December Ringbahn key schedule. Read the

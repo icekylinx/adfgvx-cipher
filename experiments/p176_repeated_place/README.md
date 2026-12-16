@@ -1,6 +1,6 @@
 # p176 A6: a conditional repeated-place reading
 
-**Research and source audit: icekylinx and GPT-6 Astra Pro.**
+**Research and source audit: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This supplement proposes `XKLAUSENBURGX` at plaintext positions 28–40
 of the native p176 A6 frame. The earlier
@@ -160,4 +160,4 @@ followed by printed dashes, and `RICHI-160` remains literal.
 The published period key retains the credit to George Lasry, Ingo Niebel,
 Nils Kopal and Arno Wacker. Earlier part-4 work remains separately credited
 to Norbert and Max Baertl in the linked edition. The present conditional
-extension and source audit are by **icekylinx and GPT-6 Astra Pro**.
+extension and source audit are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

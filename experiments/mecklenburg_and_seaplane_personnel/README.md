@@ -1,6 +1,6 @@
 # Mecklenburg inquiry and Seeflugstation Ost personnel order
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro.**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This package independently edits three native records on Childs **p141**, PDF
 p144. The two-part A message asks for answers through Kapitänleutnant Wagner and

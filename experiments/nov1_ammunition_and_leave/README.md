@@ -1,6 +1,6 @@
 # p102 C/D: ammunition loading and leave arrangements
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This package verifies two native Nov1–3-key records from J. Rives Childs, *General Solution of the ADFGVX Cipher System*, printed p102 (PDF page105). Both frames are complete and use only observed ADFGVX coordinates. Their 520 source coordinates give **260 / 260 fixed plaintext positions with no substitutions, fills, insertions, exclusions or key changes**.
 

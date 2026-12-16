@@ -1,6 +1,6 @@
 # Flying-unit departure or retention inquiry
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Read the [complete p124 B edition](../../pages/124.md#edition-cases-military-nov4-flying-unit-inquiry).
 A conditional short-group repair produces an ordinary-language body while

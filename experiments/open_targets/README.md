@@ -1,6 +1,6 @@
 # Open-target follow-up
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro (2026)**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra (2026)**
 
 This package continues the investigation of **p73, p170, and p198 section D**. It contributes transposition-independent constraints for p73 and p170, calibrated new search coverage, explicit failed controls, and reproducible source-preserving candidates. **None of these three target bodies is deciphered by this package.** A language model's highest-scoring string is not presented as their most likely plaintext.
 
@@ -189,4 +189,4 @@ Runtime and binary identity can vary by compiler or platform. Frozen record inpu
 - `held-out-controls.md`, `joint_control_inputs.json`, and `heldout_control_scores.json` document post-hoc objective diagnostics without optimizing against the new books.
 - [MANIFEST.json](MANIFEST.json) lists the package's committed source/data artifacts and their byte hashes; generated binaries, cache directories, and the manifest itself are excluded.
 
-All source additions in this package retain the project's Apache-2.0 license and the joint credit **icekylinx and GPT-6 Astra Pro**. Historical/source authorship remains attributed to its original sources. No exact search bound or failed control is used to claim that p73, p170, or p198 D has no solution under a broader untested model.
+All source additions in this package retain the project's Apache-2.0 license and the joint credit **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Historical/source authorship remains attributed to its original sources. No exact search bound or failed control is used to claim that p73, p170, or p198 D has no solution under a broader untested model.

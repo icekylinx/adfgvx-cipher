@@ -1,6 +1,6 @@
 # p154 A2 — Weisskirchen fragment
 
-Discovery and review: **icekylinx and GPT-6 Astra Pro**. Apache-2.0.
+Discovery and review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Apache-2.0.
 
 The unchanged Nov4–6 key gives a new partial edition of p154 A2: raw 36/81,
 then 56/81 after two observed substitutions and 20 added-slot fills. The frame

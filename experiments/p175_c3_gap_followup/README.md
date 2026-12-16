@@ -1,6 +1,6 @@
 # p175 C3: withdrawal from the Danube and Sereth front
 
-**Source analysis and verification: icekylinx and GPT-6 Astra Pro.**
+**Source analysis and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 A corrected source frame makes the formerly unread third part of the
 10 November six-part message readable. Its candidate reports a withdrawal

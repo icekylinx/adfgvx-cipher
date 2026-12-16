@@ -27,8 +27,7 @@ the same two printed erasures. Its literal SHA-256 is:
 
 The canonical case combines Thomas’s initial fragment, Norbert’s fuller
 sender-error reading and `VORHER` alternative, Max Baertl’s related editorial
-proposal, and the subsequent source and arithmetic review by **icekylinx and
-GPT-6 Astra Pro**. It also retains the four equivalent intermediate-`V`
+proposal, and the subsequent source and arithmetic review by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. It also retains the four equivalent intermediate-`V`
 positions and the explicit three-substitution/two-erasure-fill account.
 
 `p132_B` remains an identifier inside the existing evidence files. The

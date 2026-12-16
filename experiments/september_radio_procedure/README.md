@@ -1,6 +1,6 @@
 # September radio listening and acknowledgment procedure
 
-Source edition and independent verification: **icekylinx and GPT-6 Astra Pro**.
+Source edition and independent verification: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 The three cipher frames on Childs printed p60 yield a two-part instruction
 to listen at agreed daily times and a separate request to send traffic

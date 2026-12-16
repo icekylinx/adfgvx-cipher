@@ -1,12 +1,14 @@
 # Cipher research
 
-**icekylinx and GPT-6 Astra Pro · 4 November 2026**
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 4 November 2026**
 
 [Historical research](historical-studies/README.md) · [Catalogue](../topics/README.md) · [Methods](methods.md) · [Experiments](../experiments/README.md)
 
 ## Established results
 
 <a id="what-we-have-established"></a>
+
+The [November telegrams](../experiments/november_readings/README.md) give a dated correction on [p214 C](../pages/214.md#source-p214-c) and a conditional **5186** in [p215 C](../pages/215.md#source-p215). A comparison of 40,320 squares separates the choices supported by the numerical references from those that depend on a date or a unit reading.
 
 Our principal cryptanalytic result is the **new shared 18-column key for the
 two p153 CHI fragments**. It fixes **60/66 positions in part 5 without a source

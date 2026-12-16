@@ -1,6 +1,6 @@
 # p152 A2: a conditional report on crossing attempts
 
-**Source review and partial word edition: icekylinx and GPT-6 Astra Pro.**
+**Source review and partial word edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 [Read the edition](../../pages/152.md#edition-cases-military-p152-crossing-fragment) · [Exact certificate](certificates.json) · [Independent place attestation](place_attestation.json)
 

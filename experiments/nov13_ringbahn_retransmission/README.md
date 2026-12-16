@@ -1,6 +1,6 @@
 # p187 B1: the truncated Ringbahn-key instruction
 
-**Source recovery and edition: icekylinx and GPT-6 Astra Pro.**
+**Source recovery and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The printed 13 November reception repeats the 6 November key instruction
 already received on p145 and p211. The matching `2230 (6/11)` header,

@@ -1,6 +1,6 @@
 # Cash transport through Szolnok, Arad and Hermannstadt
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This source edition adds the two parts printed as section B on Childs p216. The page and origin heading say 24 November 1918; the receiving header says 01.30 a.m., 26 November. Those dates remain separate. The published Nov22–24 square and ranks are unchanged.
 

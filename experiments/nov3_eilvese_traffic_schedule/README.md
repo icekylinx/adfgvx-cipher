@@ -1,6 +1,6 @@
 # Eilvese/OUI traffic schedule
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Read the [complete p113 D1 edition](../../pages/113.md#edition-cases-radio-nov3-eilvese-traffic-schedule).
 The source has 362 slots against RIZI-352, with FAGVD DG--- FAGVD in row 5.

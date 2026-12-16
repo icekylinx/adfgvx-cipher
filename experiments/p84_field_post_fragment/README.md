@@ -1,6 +1,6 @@
 # p84 C — German field-post fragment
 
-Discovery and review: **icekylinx and GPT-6 Astra Pro**. Apache-2.0.
+Discovery and review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Apache-2.0.
 
 The unchanged 28–31 October key and a source-directed 244-slot frame support
 **DEUTSCHE FELDPOST**. All five possible positions of a missing coordinate in

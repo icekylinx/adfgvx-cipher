@@ -1,6 +1,6 @@
 # Held-out language-model checks for two planted controls
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro (2026)**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra (2026)**
 
 The wrong Nov13b control candidate outranks the planted truth under two independently sourced German war books, even with six-grams. The CHI13 wrong candidate loses under both held-out mixed models. This post-hoc comparison shows both the usefulness and the limits of changing the language model; it does not optimize any historical case or establish a plaintext acceptance threshold.
 

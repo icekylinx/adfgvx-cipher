@@ -3,7 +3,7 @@
 
 This checks presentation, not source authenticity or historical uniqueness.
 Only explicitly reviewed separator occurrences may be omitted from a display.
-Prepared by icekylinx and GPT-6 Astra Pro. Apache-2.0.
+Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
 """
 from pathlib import Path
 import argparse

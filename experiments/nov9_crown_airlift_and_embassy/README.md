@@ -1,6 +1,6 @@
 # 9 November: a crown airlift request and an urgent embassy address
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the source edition](../../pages/167.md#edition-cases-finance-nov9-crown-airlift-and-embassy).
 

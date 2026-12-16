@@ -1,6 +1,6 @@
 # 1 November Mackensen and Orient reports
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. This package edits eight
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This package edits eight
 physical source records on Childs pp100–102 with the published full `Nov1-3`
 key. The reader pages cover [Eleventh Army subordination](../../pages/100.md#edition-cases-military-mackensen-subordination)
 and [parallel Orient reports](../../pages/101.md#edition-cases-military-orient-south-slav-reports).

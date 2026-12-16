@@ -1,6 +1,6 @@
 # The third rearguard position in two parts of the withdrawal order
 
-**Source reconstruction and review: icekylinx and GPT-6 Astra Pro.**
+**Source reconstruction and review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 The published period key retains its Lasry-team attribution.
 
 Two damaged passages in [p163 A](../../pages/163.md#edition-cases-military-p163-a) support the

@@ -35,6 +35,12 @@ URL = re.compile(r'https?://[^\s<>]+')
 
 
 def _prose(text):
+    # The public byline is current. Quoted text and archival bytes stay literal.
+    text = text.replace("icekylinx and GPT-6 Astra Pro",
+                        "icekylinx with AI assistance from OpenAI's GPT6.3 Astra")
+    text = text.replace("and GPT-6 Astra Pro", "with AI assistance from OpenAI's GPT6.3 Astra")
+    text = text.replace("GPT-6 Astra Pro", "OpenAI's GPT6.3 Astra")
+
     def page(match):
         if match['range']:
             if int(match['last']) < int(match['first']):

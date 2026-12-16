@@ -1,6 +1,6 @@
 # p151 fragments, annotated acknowledgment and Soldiers Council notice
 
-Source edition and verification by **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Four physical records are preserved under the unchanged published partial
 **Nov7–9** key: A1/A2 are the two present parts of a source-labeled

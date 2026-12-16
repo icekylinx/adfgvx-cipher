@@ -1,6 +1,6 @@
 # p167 C1: mission and Nachrichtenchef service address
 
-**Partial recovery and edition: icekylinx and GPT-6 Astra Pro.**
+**Partial recovery and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The complete native first-part frame fixes **61/66 raw labels**. Explicit
 ordinary-word proposals restore `MISSION`, `ABTLG` and `NACHRICHTENCHEF`,
@@ -55,4 +55,4 @@ The source-image recipe is external; no new image file is required.
 
 The earlier OCR block and published period key retain their provenance.
 The source review, partial address reading and linked-field account are by
-**icekylinx and GPT-6 Astra Pro**.
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

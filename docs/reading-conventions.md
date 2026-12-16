@@ -210,4 +210,4 @@ changes in the canonical archive before cleanup; keep those temporary files
 out of commits. Full plaintext, ciphertext, certificates and reconstruction
 accounts remain in the archive and numbered page editions.
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

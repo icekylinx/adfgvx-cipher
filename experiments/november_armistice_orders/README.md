@@ -1,6 +1,6 @@
 # Source editions of the p179 November instructions
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Five physical records produce two readable case pages:
 

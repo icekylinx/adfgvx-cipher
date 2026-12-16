@@ -10,7 +10,7 @@ insertion, deletion, or key change.
 The Nov13–15b square and column order are prior published work by
 **George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker**. The source
 transcription, explicit repairs, independent identity witness and
-arithmetic certificate here are by **icekylinx and GPT-6 Astra Pro**.
+arithmetic certificate here are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 This is a source-level edition, with no first historical decipherment
 priority claim.
 

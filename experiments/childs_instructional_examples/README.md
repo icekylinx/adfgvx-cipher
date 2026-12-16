@@ -1,6 +1,6 @@
 # Childs: all twelve numbered instructional examples
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The twelve numbered exercises I–XII at printed pp19–22 contain **2,058 printed ciphertext coordinates and 1,029 plaintext labels**. Each is fully decoded by the existing complete 17-column `Worked-example-VIKINGSCROWNHOTEL` key. These examples extend coverage of the technical paper and are counted separately from the 679 historical ciphertext bodies in Appendix B.
 
@@ -184,7 +184,7 @@ The certificate retains the complete proposed streams, their exact source change
 
 ## Credit and limits
 
-Original exercises and instructional key: J. Rives Childs, printed pp11–12 and 19–22. Independent transcription, source mapping and reproducible edition: icekylinx and GPT-6 Astra Pro.
+Original exercises and instructional key: J. Rives Childs, printed pp11–12 and 19–22. Independent transcription, source mapping and reproducible edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
 
 - These are 12 numbered instructional examples, not twelve 1918 radio intercepts. They do not change the 679-body Appendix B denominator.
 - All 1029 plaintext labels are fixed under the explicitly supplied complete instructional key; this is not a newly recovered historical key or a universal first-decipherment claim.

@@ -4,7 +4,7 @@
 
 [ADFGVX Cipher](../README.md) · [Browse the sources](../topics/README.md) · [Experiment index](../experiments/README.md)
 
-**Research and editorial work: icekylinx and GPT-6 Astra Pro.**
+**Research and editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Each reading is documented by its source transcription, key, reconstruction
 costs and unresolved alternatives. The page edition presents the German text

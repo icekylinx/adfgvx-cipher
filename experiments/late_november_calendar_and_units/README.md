@@ -1,6 +1,6 @@
 # Dates and formations across the late-November traffic
 
-**Research and source comparison: icekylinx and GPT-6 Astra Pro.**
+**Research and source comparison: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 A valid November date and an independent military account supply two further
 assignments in the shared Nov28–Dec1 interpretation: **GA=0** and **VG=7**.

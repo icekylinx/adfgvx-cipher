@@ -1,6 +1,6 @@
 # p187 D1: aircraft connection unavailable for technical reasons
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. The Nov13–15a period key is
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The Nov13–15a period key is
 the published Lasry-team key; its attribution remains in `data/keys.json`.
 No first historical decipherment priority is claimed.
 

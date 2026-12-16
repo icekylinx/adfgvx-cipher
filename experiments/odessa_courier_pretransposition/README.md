@@ -1,6 +1,6 @@
 # Odessa courier report: a conditional loss before transposition
 
-Research and source edition: **icekylinx and GPT-6 Astra Pro**.
+Research and source edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the complete source edition](../../pages/201.md#edition-cases-radio-odessa-courier-pretransposition).
 

@@ -1,6 +1,6 @@
 # p153: linked footer and conditional date constraints
 
-**icekylinx and GPT-6 Astra Pro · ADFGVX Cipher · 2 November 2026**
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · ADFGVX Cipher · 2 November 2026**
 
 The recovered shared key links an unresolved character in part 6 to the order
 number in part 5. Keeping that link makes the best reading more informative

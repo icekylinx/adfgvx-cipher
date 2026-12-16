@@ -1,6 +1,6 @@
 # Source editions: equipment disposal and troop return on pp207–208
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This package supplies seven manually source-reviewed records under the unchanged, conservative published **Nov16–18** key. The readable case is [Equipment disposal, Alpenkorps return, and Finland evacuation orders](../../pages/207.md#edition-cases-military-repatriation-orders). The main gains are whole first rows omitted by the older OCR extraction, a printed copy that supplies five erasures, and a clearly limited 221-to-220-coordinate interpretation.
 

@@ -2,7 +2,7 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx and GPT-6 Astra Pro.**
+**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The unchanged source in the [route edition](README.md) supports the conditional words
 `EINVERSTAENDNIS` at positions 65–79 and `ERBETEN` at 81–87. Added to the

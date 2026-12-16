@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 import html
+import json
 from pathlib import Path
 import posixpath
 import re
@@ -374,13 +375,15 @@ def focus_page_sections(body, page, case, all_rows, locations):
     return result
 
 
-def attach_source_anchors(body, group, prefix):
+def attach_source_anchors(body, group, prefix, notes=None):
     """Place stable source URLs at their reading, rather than in the contents table."""
     leading = []
     by_target = defaultdict(list)
     for row in group:
         _, _, fragment = row['path'].partition('#')
         anchor = f'<a id="{source_anchor(row["id"])}"></a>\n'
+        if notes and row['id'] in notes:
+            anchor += f"\n> **{row['label']} · December 2026.** {notes[row['id']]}\n\n"
         if fragment:
             by_target[prefix + '-' + fragment].append(anchor)
         else:
@@ -403,7 +406,7 @@ def rows_by_page(catalogue, locations):
 
 
 def render_page(page, rows, all_rows, locations, originals, previous=None, following=None,
-                catalogue=None, root=ROOT):
+                catalogue=None, root=ROOT, notes=None):
     destination = f'pages/{page:03d}.md'
     groups = {}
     for row in rows:
@@ -431,7 +434,7 @@ def render_page(page, rows, all_rows, locations, originals, previous=None, follo
     for case, group in groups.items():
         title, body = embed_case(originals[case], case, destination, included, catalogue, root)
         body = focus_page_sections(body, page, case, all_rows, locations)
-        leading, body = attach_source_anchors(body, group, included[case])
+        leading, body = attach_source_anchors(body, group, included[case], notes)
         labels = ', '.join(r['label'] for r in group)
         heading = group[0]['subject'] if len(group) == 1 else title
         lines.extend([leading.rstrip(), f'<a id="{included[case]}"></a>', ''])
@@ -460,6 +463,11 @@ def generate(catalogue, root=ROOT, locations=None):
     pages = rows_by_page(catalogue, locations)
     all_rows = catalogue['challenge'] + catalogue['other']
     originals = load_editions(root)
+    # Later readings are linked by physical source, leaving the older witness intact.
+    path = root / 'data/reading_notes.json'
+    notes = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
+    if set(notes) - set(locations):
+        raise ValueError(f'Unregistered sources in {path}: {sorted(set(notes) - set(locations))}')
     required = {r['path'].split('#')[0] for r in all_rows}
     assert required <= originals.keys(), 'Missing source editions: ' + str(sorted(required - originals.keys()))
     numbers = list(pages)
@@ -468,7 +476,7 @@ def generate(catalogue, root=ROOT, locations=None):
         previous = numbers[index - 1] if index else None
         following = numbers[index + 1] if index + 1 < len(numbers) else None
         result[root / f'pages/{page:03d}.md'] = render_page(
-            page, pages[page], all_rows, locations, originals, previous, following, catalogue, root)
+            page, pages[page], all_rows, locations, originals, previous, following, catalogue, root, notes)
     return result
 
 

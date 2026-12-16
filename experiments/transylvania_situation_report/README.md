@@ -1,6 +1,6 @@
 # Surviving parts of an eight-part Transylvania situation report
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This package gives exact source editions for **five readable surviving parts: 1, 4, 5, 7 and 8**. It also preserves the unread fragment of part 6 separately. Parts 2 and 3 have not been located. The assembly is a proposed association of physical sources on Childs pp128, 129 and 137, supported by their matching `1840 / 18.40`, `8 TLE` and `LP v NKJ` fields, their part numbers, the published Nov4–6 key, and coherent military-withdrawal content. The inconsistent page/receipt dates and times remain explicit.
 

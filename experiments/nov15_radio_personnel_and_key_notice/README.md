@@ -1,6 +1,6 @@
 # 15 November: Warsaw radio personnel and a repeated key notice
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the source edition](../../pages/197.md#edition-cases-radio-nov15-radio-personnel-and-key-notice).
 
@@ -53,7 +53,6 @@ python experiments/nov15_radio_personnel_and_key_notice/verify.py --verify --pdf
 - `ocr_snapshot.json` and `prior_candidates.json` retain earlier OCR and explicitly recomputed unchanged-key comparison outputs.
 - `catalog_proposal.json` lists the three new physical records. The already published p189 C reference is not counted again.
 
-The source edition and explicit reconstruction are credited to icekylinx and
-GPT-6 Astra Pro. Published period-key recovery and earlier repository work
+The source edition and explicit reconstruction are credited to icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Published period-key recovery and earlier repository work
 retain their separate attribution. No universal first-decipherment priority
 is asserted.

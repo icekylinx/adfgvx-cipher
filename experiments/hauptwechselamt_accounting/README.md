@@ -1,6 +1,6 @@
 # p175 B2: payments and cheque acknowledgements
 
-**Source edition and verification: icekylinx and GPT-6 Astra Pro.**
+**Source edition and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Childs printed p175 B, PDF page 178, preserves a **second part** concerning
 marks paid through the end of October and arrival notices for cheques.

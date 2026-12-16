@@ -1,6 +1,6 @@
 # Breslau: a separate contextual emendation, not a recovered key cell
 
-**icekylinx and GPT-6 Astra Pro.**
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The boots request's primary edition retains `SELLVXGENXKOMX?XAXKXBRESLAU`.
 The unknown unit character is the complete received pair **GD**, from original

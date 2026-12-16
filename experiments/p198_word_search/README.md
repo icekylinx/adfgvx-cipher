@@ -7,7 +7,7 @@ word association to the existing book quadgrams. It recovers several planted
 texts, but also prefers wrong numerical fields and wording to the truth.
 None of its historical candidates is an accepted reading.
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. Historical keys and prior
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Historical keys and prior
 recoveries retain their authorship in the key catalogue. The arbitrary full
 squares in this package are source-compatible search states, not newly
 identified historical keys.

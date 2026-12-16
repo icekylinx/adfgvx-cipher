@@ -1,6 +1,6 @@
 # Eilvese, setup, boat-sale and director-departure source records
 
-Source edition and verification by **icekylinx and GPT-6 Astra Pro**.
+Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Four new physical records preserve **887 source slots** and **875 valid
 coordinates**. Their stated frames total **886 slots / 443 plaintext

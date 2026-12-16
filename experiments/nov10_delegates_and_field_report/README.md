@@ -1,6 +1,6 @@
 # Delegation travel and Danube field reports, 10–11 November
 
-**Source edition and verification: icekylinx and GPT-6 Astra Pro.**
+**Source edition and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This package supplies four source-exact physical records from two different
 messages: **p175 A1/A2**, concerning delegates travelling through Spa toward

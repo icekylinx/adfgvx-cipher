@@ -1,6 +1,6 @@
 # Second source witnesses of the newspaper-dispatch request
 
-Prepared by **icekylinx and GPT-6 Astra Pro**, using unchanged published period keys credited to Lasry, Niebel, Kopal and Wacker.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, using unchanged published period keys credited to Lasry, Niebel, Kopal and Wacker.
 
 This package adds **2 physical source records, 386 native coordinate slots and 193 plaintext positions**. Raw fixed positions: 143; edited fixed positions: 192. Exact costs: 8 observed-coordinate substitutions and 50 source-mask fills. No coordinates are inserted, deleted or reordered; no baseline key or numeral assignment changes.
 

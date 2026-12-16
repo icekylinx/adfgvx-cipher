@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the canonical catalogue and its restricted evidence identifier alias.
 
-Prepared by icekylinx and GPT-6 Astra Pro. Apache-2.0.
+Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
 """
 import json
 from pathlib import Path

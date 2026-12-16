@@ -2,7 +2,7 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx and GPT-6 Astra Pro.**
+**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The [existing p132 primary reading](../../pages/132.md#edition-cases-radio-p132-radio-service)
 remains unchanged. Its raw addressee field is `KOSJOII`. The spelling `KOSPOLI` is a

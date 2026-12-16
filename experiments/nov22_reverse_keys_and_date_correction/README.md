@@ -1,6 +1,6 @@
 # 22 November: reverse key use and an Aufbau date correction
 
-Research and editorial work: **icekylinx and GPT-6 Astra Pro**.
+Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 [Read the source edition](../../pages/214.md#edition-cases-radio-nov22-reverse-keys-and-date-correction).
 

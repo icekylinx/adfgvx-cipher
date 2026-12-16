@@ -1,6 +1,6 @@
 # Conditional recovery of the p217 B1 train report
 
-**icekylinx and GPT-6 Astra Pro** · [Read the edition](../../pages/217.md#edition-cases-military-nov24-train-report)
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** · [Read the edition](../../pages/217.md#edition-cases-military-nov24-train-report)
 
 A source-directed repeated-group model recovers a further part of the evening
 report adjacent to the Budapest teleprinter message. The primary completion
@@ -51,4 +51,4 @@ zero-based.
 Period-key credits remain with Lasry, Niebel, Kopal and Wacker and the 2017
 key list. The preceding repository source review had checked this literal
 body but kept it unread. The conditional recovery and exact enumeration here
-are by **icekylinx and GPT-6 Astra Pro**.
+are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

@@ -1,6 +1,6 @@
 # Crown airlift and an interrupted banknote instruction
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This source edition covers Childs **p174 A1–A3**, a three-part message of
 10 November 1918. The first two parts request the daily dispatch of one

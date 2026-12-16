@@ -1,6 +1,6 @@
 # German tonnage and the proposed Turkish purchases
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Three parts of Childs p177 B preserve an instruction concerning sales of
 German ships to Turkey. It says to sell only in the most extreme emergency,

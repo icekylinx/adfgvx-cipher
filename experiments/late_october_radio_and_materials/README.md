@@ -1,6 +1,6 @@
 # Late October radio service and Caucasus hide purchasing
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. This package makes a source
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This package makes a source
 edition of eight physical records on Childs printed pp74–76 / PDF pages 77–79.
 The date heading is 28 October 1918; several printed reception times are
 29 October. The unchanged published 28–31 October key is prior Lasry-team

@@ -1,6 +1,6 @@
 # p89 A3: the guard-battalion destination fragment
 
-**icekylinx and GPT-6 Astra Pro** · [Evacuation-order edition](../../pages/089.md#edition-cases-military-black-sea-evacuation-routes-p89-a3)
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** · [Evacuation-order edition](../../pages/089.md#edition-cases-military-black-sea-evacuation-routes-p89-a3)
 
 The previously unread tail of p89 A3 admits the twenty-character phrase
 `ERSXBATLX2XGARDEREGT`, independently present in the p104 D order to
@@ -115,4 +115,4 @@ The existing p89 A2 reading remains credited to Ayush Agarwal and is not
 counted as new work. Earlier source editions, including the p104 D gap
 reconstruction, retain their credit. Published keys remain credited to
 George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker. This extension is by
-**icekylinx and GPT-6 Astra Pro** and adds no new physical ciphertext body.
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** and adds no new physical ciphertext body.

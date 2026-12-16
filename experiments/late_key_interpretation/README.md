@@ -1,6 +1,6 @@
 # Propagating late-period numeral interpretations
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The source-reviewed [p217 and p230 operational reports](../operational_recovery/README.md)
 support optional, globally consistent interpretations of several labels in

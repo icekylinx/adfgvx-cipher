@@ -1,6 +1,6 @@
 # Page 153 follow-up: replay, key reuse and completion limits
 
-Authors: **icekylinx and GPT-6 Astra Pro**.
+Authors: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This package records the decisive solver replay and bounded follow-up tests
 after the page-153 partial recovery. It leaves the canonical historical

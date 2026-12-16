@@ -4,6 +4,7 @@
 
 | File or directory | Content |
 | --- | --- |
+| [reading_notes.json](reading_notes.json) | Later readings at the relevant source anchors, with links to their evidence |
 | [messages.json](messages.json) | The 22 challenge entries, original and legacy transcriptions, conservative analysis layers, and header conventions |
 | [reading_catalog.json](reading_catalog.json) | Canonical identities, reading states and stable evidence identifiers for all 679 physical ciphertexts |
 | [source_editions.json](source_editions.json) | Complete source texts, integrity digests and former identifiers; the basis of the full page editions |
@@ -17,7 +18,7 @@
 
 Question marks preserve unresolved source evidence or square cells. They are never silently filled by a language-model best fit. The numbered page editions present readable editorial text; these records preserve the exact evidence behind it.
 
-Research and editorial attribution: **icekylinx and GPT-6 Astra Pro**. Earlier readings retain their individually recorded authors and dates.
+Research and editorial attribution: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Earlier readings retain their individually recorded authors and dates.
 
 Additional source editions live with their verifiers in
 [corpus_readings](../experiments/corpus_readings/README.md),

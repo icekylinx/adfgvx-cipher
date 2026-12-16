@@ -4,7 +4,7 @@
 search, test a frozen radio-language objective, and transfer a source-layout
 fault found in another telegram. None produces an accepted p170 plaintext.
 Every returned candidate, failed control, known-cell constraint and completed
-budget is retained. The work is by **icekylinx and GPT-6 Astra Pro**; prior key,
+budget is retained. The work is by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**; prior key,
 source and body credits remain in the referenced repository records.
 
 Throughout, square anchors retain their recorded baseline symbol labels.

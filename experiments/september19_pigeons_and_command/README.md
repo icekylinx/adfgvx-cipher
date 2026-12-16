@@ -1,6 +1,6 @@
 # 19 September: pigeons and Army Group East command arrangements
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Read the [complete source edition](../../pages/056.md#edition-cases-radio-september19-pigeons-and-command).
 
@@ -20,4 +20,4 @@ python experiments/september19_pigeons_and_command/verify.py --verify
 python experiments/september19_pigeons_and_command/verify.py --verify --pdf /path/to/adfgvx-childs.pdf
 ```
 
-Historical Sep19-21 key: Childs, printed p236; published key and cryptanalytic work: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Source transcription, edition and explicit repair accounting: icekylinx and GPT-6 Astra Pro. This source edition makes no universal first-decipherment claim.
+Historical Sep19-21 key: Childs, printed p236; published key and cryptanalytic work: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Source transcription, edition and explicit repair accounting: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. This source edition makes no universal first-decipherment claim.

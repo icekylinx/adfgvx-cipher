@@ -1,6 +1,6 @@
 # Munich courier message: duplicated first part and direct continuation
 
-ADFGVX Cipher — research and source edition by **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — research and source edition by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This experiment gives a source-audited reading of five Childs intercept
 records using the existing **Nov7–9** key. It recovers a direct 67-of-68-position
@@ -207,5 +207,5 @@ deletion trials, pair-support intersections and both unresolved-cell trials.
 The period key retains the historical and George Lasry / coauthor attribution
 recorded in [the key register](../../data/keys.json). Source transcription,
 duplicate recovery, candidate accounting and this edition are by
-**icekylinx and GPT-6 Astra Pro**. No first historical decipherment priority
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. No first historical decipherment priority
 is claimed.

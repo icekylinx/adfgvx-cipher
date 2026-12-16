@@ -1,6 +1,6 @@
 # Military-intendant addresses and responsibilities, p202 B
 
-**Source edition and recovery: icekylinx and GPT-6 Astra Pro.**
+**Source edition and recovery: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 The unchanged `Nov16-18` square and ranks are prior published work by
 George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker. Parts B2 and B3
 already existed as unreviewed OCR-derived candidates in the p73 retrieval

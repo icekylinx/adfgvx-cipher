@@ -1,6 +1,6 @@
 # Two military-mission messages, six source witnesses
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro · 2026**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
 
 [Osthoff reading](../../pages/138.md#edition-cases-people-osthoff) · [Glatz reading](../../pages/140.md#edition-cases-people-glatz) · [All readings](../../topics/README.md)
 

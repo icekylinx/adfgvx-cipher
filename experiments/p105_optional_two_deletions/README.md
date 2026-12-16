@@ -2,7 +2,7 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx and GPT-6 Astra Pro.**
+**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Original challenge **p105** has a more economical, fully paired alternative:
 exclude two explicitly identified printed coordinates, retain **288 of 290**,

@@ -1,6 +1,6 @@
 # Three vessel-name proposals in the Reval notice
 
-**Source comparison and edition: icekylinx and GPT-6 Astra Pro.**
+**Source comparison and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Contemporary shipping sources support reading three damaged fields in
 [p213 A2](../../pages/213.md#edition-cases-naval-reval-steamer-notice-p213-a2) as **Peter Benoit,

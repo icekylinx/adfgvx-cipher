@@ -60,6 +60,22 @@ class PageEditionTests(unittest.TestCase):
         (self.root / source_editions.ARCHIVE).write_text(json.dumps(archive))
         return editions.generate(self.catalogue, self.root, self.locations)
 
+    def test_later_notes_follow_physical_sources_and_leave_the_archive_intact(self):
+        path = self.root / 'data/reading_notes.json'
+        path.write_text(json.dumps({'p56_A': 'First update.', 'p56_B': 'Second update.'}))
+        pages = self.build()
+        first = pages[self.root / 'pages/056.md']
+        for ident, note in [('p56-a', 'First update.'), ('p56-b', 'Second update.')]:
+            self.assertEqual(first.count(note), 1)
+            self.assertLess(first.index(f'id="source-{ident}"'), first.index(note))
+            self.assertNotIn(note, pages[self.root / 'pages/057.md'])
+        self.assertEqual(source_editions.load_editions(self.root), self.editions)
+
+    def test_unknown_note_is_rejected(self):
+        (self.root / 'data/reading_notes.json').write_text('{"p57_Z": "Unassigned."}')
+        with self.assertRaisesRegex(ValueError, 'p57_Z'):
+            self.build()
+
     def test_complete_contents_are_embedded_once_per_case_per_page(self):
         text = self.build()[self.root / 'pages/056.md']
         self.assertEqual(text.count('English interpretation retained in full.'), 1)

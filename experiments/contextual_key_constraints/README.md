@@ -1,6 +1,6 @@
 # Consequences of the conditional November Y assignments
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The [Tiflis appointment edition](../../pages/192.md#edition-cases-caucasus-tiflis-appointment)
 independently supports a conditional **Nov13–15b FX = Y** assignment through

@@ -1,6 +1,6 @@
 # Explicit editorial reading audit
 
-**icekylinx and GPT-6 Astra Pro · ADFGVX Cipher · 2 November 2026**
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · ADFGVX Cipher · 2 November 2026**
 
 The [certificate](../../data/certificates/editorial_readings.json) records readable proposals separately from the retained earlier decipherments. Every additional coordinate change is mapped through the earlier repair and the transposition.
 

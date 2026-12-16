@@ -1,6 +1,6 @@
 # Source audit for 21 damaged or short bodies
 
-Source review: **icekylinx and GPT-6 Astra Pro**. The literal audit was recorded on 3 November 2026; catalogue states below are current.
+Source review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The literal audit was recorded on 3 November 2026; catalogue states below are current.
 
 All 21 bodies have an explicit native transcription, slot count and reproducible original-PDF pixel reference. Each now has one canonical catalogue entry, including four OPEN sources with no accepted body reading. Source transcription and plaintext recovery remain separate results.
 

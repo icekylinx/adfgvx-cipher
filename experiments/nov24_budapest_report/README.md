@@ -1,6 +1,6 @@
 # 24 November: report sent by teleprinter via Budapest
 
-**Source review and edition: icekylinx and GPT-6 Astra Pro.**
+**Source review and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The original p217 B2 source gives a complete native **176-coordinate / 88-label**
 stream. Its intact 51-label sentence reads:

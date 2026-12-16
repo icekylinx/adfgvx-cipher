@@ -1,6 +1,6 @@
 # Exact digit symmetry with each candidate's loss pattern fixed
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 **A numerical class score cannot identify the names of unanchored digits.**
 For each of the eight recorded `book_class` and `radio_class` candidates,

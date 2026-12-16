@@ -1,6 +1,6 @@
 # Independent word and radio objective audit
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. This audit checks the completed
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This audit checks the completed
 word-search archive, the word objective's two implementations, and every entry
 of the frozen radio and numeric-class model tables. It does not run an attack,
 accept a historical plaintext, or count a pending search as complete.

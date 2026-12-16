@@ -1,6 +1,6 @@
 # p215 B1: conditional train-departure fragment
 
-**icekylinx and GPT-6 Astra Pro** · [Read the partial edition](../../pages/215.md#edition-cases-military-p215-train-departure-fragment)
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** · [Read the partial edition](../../pages/215.md#edition-cases-military-p215-train-departure-fragment)
 
 The original prints 145 coordinate slots against an advertised 220 and marks
 missing groups after the first ten. The resulting conditional frame fixes
@@ -40,4 +40,4 @@ proposed for the catalogue; the existing B2 edition retains its own record.
 
 Historical source: J. Rives Childs. Period-key credit: Lasry, Niebel, Kopal and
 Wacker (2016), and Lasry's 2017 key list. Conditional partial recovery and exact
-source accounting: **icekylinx and GPT-6 Astra Pro**.
+source accounting: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.

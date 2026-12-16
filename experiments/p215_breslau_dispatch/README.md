@@ -1,6 +1,6 @@
 # p215 A: conditional Breslau–Oderberg dispatch
 
-**icekylinx and GPT-6 Astra Pro · 4 November 2026**
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 4 November 2026**
 
 [Read the edition](../../pages/215.md#edition-cases-military-p215-breslau-dispatch).
 

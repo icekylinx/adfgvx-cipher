@@ -1,6 +1,6 @@
 # A source glyph restores ZU DORT in the Gokieloff record
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 The fifth group in the fourth ciphertext row of p136 A1 reads **XAFFF**, not the
 previous repository transcription **XAFFX**. Two independent inspections of the

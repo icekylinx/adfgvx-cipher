@@ -1,6 +1,6 @@
 # Hermannstadt radio setup and a request for armistice clarification
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 This edition recovers the four source-defined parts of Childs p216 A. The origin header is `VON UKS 2245 (24/11) 4 TLE`; the receiving header is 06.38 p.m. on 25 November. The page heading says 24 November 1918. All dates and raw numerical labels are retained. The adjacent financial request p216 B is a separate message.
 

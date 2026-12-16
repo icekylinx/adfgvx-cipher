@@ -2,7 +2,7 @@
 
 <a id="two-further-reference-digits-in-the-november-1315-traffic"></a>
 
-**Research and editorial work:** icekylinx and GPT-6 Astra Pro.
+**Research and editorial work:** icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
 
 Applying the existing conditional **VG=2** interpretation to p186 A2 fixes
 **82 of 87 positions**, up from 80. Both digits come from intact source pairs;

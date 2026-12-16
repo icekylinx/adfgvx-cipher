@@ -1,6 +1,6 @@
 # Independent counts for the continuation source batch
 
-Prepared by **icekylinx and GPT-6 Astra Pro** on 3 November 2026.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra** on 3 November 2026.
 
 The [count manifest](../data/reviews/continuation_source_count_audit_20261103.json)
 records a bounded checkpoint of **16 packages and 34 primary physical

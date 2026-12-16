@@ -1,6 +1,6 @@
 # Siegfried and Osthoff: later military-mission recall messages
 
-Prepared by **icekylinx and GPT-6 Astra Pro**; published keys credited to Lasry, Niebel, Kopal and Wacker, unchanged.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**; published keys credited to Lasry, Niebel, Kopal and Wacker, unchanged.
 
 **4 physical records; 802 native coordinate slots; 401 plaintext positions.** The raw layer fixes 394 positions and the edition fixes 398, with 6 observed-coordinate substitutions and 4 fills. No geometry, key or numerical-label assignment changes.
 

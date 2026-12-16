@@ -1,6 +1,6 @@
 # Corcovado sale terms and the following status report
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Six independently transcribed source records recover the 9 November sale
 terms for Corcovado and a 10 November report that the vessel already had a

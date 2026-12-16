@@ -1,6 +1,6 @@
 # 3 November radio, morning and pioneer reports
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Three native source frames on Childs p110 contain **828 printed slots**:
 826 visible ADFGVX coordinates and two C-shaped glyphs retained as masks.

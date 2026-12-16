@@ -1,6 +1,6 @@
 # Hungary transport warning: a witnessed missing group
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 This edition covers six physical parts on Childs printed p184 (PDF page 187): B1–B3 and C1–C3. Two three-part transmissions warn the Mackensen command's mineral-oil department against letting transports from Romania enter Hungary. The source says they would be completely lost there. That is the message's warning, not an independently established outcome.
 

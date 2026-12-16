@@ -1,6 +1,6 @@
 # Reval: steamers for troops, provisions and raw materials
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 This edition covers the three explicitly numbered parts on the lower half of Childs p213, under **23 November 1918**. They are separate from the previous day's medical continuation at the top of the page. The header is `KOW v LP (06.20 p.m., November 23rd); FUER RVA 20.00 (23/11) 3 TLE`. The stated receipt precedes the origin time on the printed date; both values are retained without a chronological correction.
 

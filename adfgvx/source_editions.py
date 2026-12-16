@@ -2,7 +2,7 @@
 
 Legacy case paths are stable evidence identifiers. Their complete Markdown
 texts live in one checked archive; printed-page editions are the public view.
-icekylinx and GPT-6 Astra Pro. Apache-2.0.
+icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
 """
 from __future__ import annotations
 

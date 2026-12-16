@@ -1,6 +1,6 @@
 # Shared Hungarian Y: an additional constraint on original p215 C
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 **An optional shared place-spelling inference narrows the original p215 C closing field from 72 to 56 possibilities when added to the existing J hypothesis.** The separate Y-only layer gives 72, compared with 90 under the earlier numeral layer alone. The 42 all-numerical candidates remain unchanged. This is **not a recovered serial number** or a complete decipherment; the opening remains unresolved.
 

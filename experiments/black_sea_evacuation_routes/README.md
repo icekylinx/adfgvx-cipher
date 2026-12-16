@@ -1,6 +1,6 @@
 # Five-part Black Sea evacuation routing order
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro.**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 Childs pp88–90 preserve a five-part order with the repeated header
 `OSM de LP (01.18 p.m., November 1st); SSD BVG KOSPOLI (1/11) 1400 5 TEILE`.

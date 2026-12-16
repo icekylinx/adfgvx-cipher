@@ -1,6 +1,6 @@
 # Constantinople civilian-departure enquiry
 
-ADFGVX Cipher — **icekylinx and GPT-6 Astra Pro**.
+ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Four source-edited parts recover an enquiry about German civilians,
 principally women and children, reportedly leaving Constantinople. The

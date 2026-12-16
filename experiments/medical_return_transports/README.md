@@ -1,6 +1,6 @@
 # Medical arrangements for transports returning from Turkey
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Five source editions are recorded from Childs pp212–213 (22 November 1918): four readable medical passages and an interposed oil-cartel dispatch query. The medical passages recommend a heated sick wagon, cooking equipment and continuously available hot tea, and ask for the arrangements to be made as far as possible from Constantinople. They cite an appeal to the German governor at received `NIKOLA9EW`. They do not establish that the requested arrangements were made.
 

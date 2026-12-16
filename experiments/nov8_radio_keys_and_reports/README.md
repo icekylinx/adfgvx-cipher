@@ -1,6 +1,6 @@
 # 8 November radio-key instructions, apparatus prices and reports
 
-Prepared by **icekylinx and GPT-6 Astra Pro**. The published Nov7–9 key
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The published Nov7–9 key
 and earlier OCR candidate work retain their existing credits.
 
 Seven physical source parts on Childs pp160–161 (PDF pages 163–164) are

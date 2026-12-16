@@ -7,7 +7,7 @@ controls, but the new targets produce only short local resemblances. The origina
 page images were checked for each target's highest-scoring candidate. None
 supports a plaintext or a change to the case status.
 
-Research and implementation: **icekylinx and GPT-6 Astra Pro**.
+Research and implementation: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 ## Comparison corpus and measurements
 

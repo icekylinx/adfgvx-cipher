@@ -1,6 +1,6 @@
 # Optional Nov22–24 interpretation: GD may stand for J
 
-Prepared by **icekylinx and GPT-6 Astra Pro**.
+Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 
 Two separate language-based routes support interpreting coordinate pair **GD** as **J** under the published Nov22–24 ranks. The current baseline square labels that cell **9**. This package records the inference as an optional partial-square constraint, propagates every consequence in a declared source scope, and preserves all original keys, ciphertexts and source repair costs.
 

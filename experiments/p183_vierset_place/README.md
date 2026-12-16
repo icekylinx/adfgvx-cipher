@@ -1,6 +1,6 @@
 # p183 F — Vierset-Barse in the accommodation list
 
-**Research and editorial work: icekylinx and GPT-6 Astra Pro.**
+**Research and editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 The [Jaeger accommodation report](../../pages/183.md#edition-cases-military-jaeger-accommodation-area)
 contains `VIERSWT X BARSE`. We propose **VIERSET X BARSE**, identifying the two

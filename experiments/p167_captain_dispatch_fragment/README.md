@@ -1,6 +1,6 @@
 # p167 D: partial captain-dispatch words
 
-**icekylinx and GPT-6 Astra Pro.** The source-retaining proposal restores
+**icekylinx with AI assistance from OpenAI's GPT6.3 Astra.** The source-retaining proposal restores
 `HPTMX`, `CHEFWIRD` and `ERSATZABTLGABBEFOERDERTXNACHCHEF`, while keeping
 every other output position raw. These 45 proposed positions yield a
 readable fragment about dispatch and a replacement detachment. The full

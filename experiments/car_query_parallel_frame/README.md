@@ -1,6 +1,6 @@
 # A parallel car enquiry with an explicit extra-coordinate model
 
-**ADFGVX Cipher · icekylinx and GPT-6 Astra Pro**
+**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
 
 Read the [complete source edition](../../pages/183.md#edition-cases-radio-car-query-parallel-frame). The new source record is p183 D. Its printed header says 27, its body contains 37 observed coordinates, and a separately identified 36-slot comparison model agrees with the directly readable E witness after one observed-coordinate exclusion and one substitution.
 

@@ -1,6 +1,6 @@
 # September receipt and front-news inquiry
 
-**ADFGVX Cipher — icekylinx and GPT-6 Astra Pro.**
+**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 This source edition covers Childs **p58 B** and **p59 B**, using the unchanged
 published **Sep19–21** square and 22-column permutation. Both bodies had already

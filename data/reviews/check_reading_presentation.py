@@ -3,7 +3,7 @@
 
 Source verifiers import displays() to bind live text to their certificates.
 This module checks the present edition, without freezing old prose or layout.
-Prepared by icekylinx and GPT-6 Astra Pro. Apache-2.0.
+Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
 """
 from pathlib import Path
 from collections import Counter

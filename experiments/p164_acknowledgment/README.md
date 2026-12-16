@@ -1,6 +1,6 @@
 # Central source gaps: partial receipt acknowledgement
 
-**Source edition and review: icekylinx and GPT-6 Astra Pro.**
+**Source edition and review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 
 [Read p164 D](../../pages/164.md#edition-cases-radio-p164-acknowledgment) · [Certificate](certificates.json) · [Original Childs scan](https://drive.google.com/file/d/1_JiNMck7eUvdrOTrH7fsj1Yh44t-VSC6/view)
 
