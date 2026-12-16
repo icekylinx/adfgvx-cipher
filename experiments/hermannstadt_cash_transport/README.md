@@ -1,7 +1,5 @@
 # Cash transport through Szolnok, Arad and Hermannstadt
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This source edition adds the two parts printed as section B on Childs p216. The page and origin heading say 24 November 1918; the receiving header says 01.30 a.m., 26 November. Those dates remain separate. The published Nov22–24 square and ranks are unchanged.
 
 Part 1 requests that money be sent under special guard by train through Szolnok and Arad if the aircraft at Döberitz has not started. Part 2 continues with Hermannstadt, notification of arrival at the stations, and the literal phrase `KROGEHENHIERZUENDE`. The abbreviation `KRO` is not expanded to an asserted currency or denomination. This is a request, not evidence that the shipment occurred.

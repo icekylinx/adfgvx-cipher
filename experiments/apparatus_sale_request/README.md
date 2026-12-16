@@ -1,6 +1,6 @@
 # Sale of communication apparatus: p157 B1–B2
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, using the unchanged published Nov7-9 key of Lasry, Niebel, Kopal and Wacker.
+Prepared by **icekylinx**, using the unchanged published Nov7-9 key of Lasry, Niebel, Kopal and Wacker.
 
 This source edition contains **2 physical parts, 442 native coordinate slots and 221 plaintext positions**. The raw source fixes 202 positions; the editorial layer fixes 220, with **6 known-coordinate substitutions and 18 printed-erasure fills**. There are 1 remaining source erasures. No coordinates are added, removed or reordered; no key or numerical-label assignment is changed.
 

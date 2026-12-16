@@ -1,7 +1,5 @@
 # Optional Nov22–24 interpretation: GD may stand for J
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Two separate language-based routes support interpreting coordinate pair **GD** as **J** under the published Nov22–24 ranks. The current baseline square labels that cell **9**. This package records the inference as an optional partial-square constraint, propagates every consequence in a declared source scope, and preserves all original keys, ciphertexts and source repair costs.
 
 The result is not a newly recovered historical digit. It makes five letter positions conditional J in the 21 reviewed physical records, and reduces 77 other primary-source position domains without fixing those positions. The exact p215 reference count changes from **90 to 72** under the already published optional numerical assumptions. The additional all-digits subset stays **42**.

@@ -1,6 +1,6 @@
 # p228 B2 — demobilization continuation
 
-Recovery and review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Apache-2.0.
+Recovery and review: **icekylinx**. Apache-2.0.
 
 Five printed mask slots, moved from source[195:200] to boundary 246 after
 removal, expose the continuation of the Neuhof demobilization order.

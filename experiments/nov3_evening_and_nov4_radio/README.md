@@ -1,7 +1,5 @@
 # 3 November evening-report copies and 4 November radio notices
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Seven physical records on printed pp111–112 contain **1,258 literal source
 slots**, of which 1,212 are valid coordinates. Six native frames and one
 conditional 122-slot frame account for **635 plaintext positions**: **577 raw

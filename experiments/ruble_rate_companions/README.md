@@ -1,7 +1,5 @@
 # Companions to Norbert's p171 A1 ruble-rate reading
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 The [case](../../pages/171.md#edition-cases-finance-ruble-rate-companions) adds source-reviewed
 physical parts **A2 and A3 only**. Norbert's earlier A1 body, its published
 repairs and Max Baertl's later editorial wording remain credited and unchanged.

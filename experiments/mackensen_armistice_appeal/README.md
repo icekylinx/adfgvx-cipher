@@ -1,7 +1,5 @@
 # Mackensen armistice appeal: six-part source edition
 
-Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 The [readable edition](../../pages/220.md#edition-cases-military-mackensen-armistice-appeal)
 covers Childs p220 C1–C4 and p221 A5–A6. The body had already been identified
 by Childs and summarized by Lasry, Niebel, Kopal and Wacker in 2016. The

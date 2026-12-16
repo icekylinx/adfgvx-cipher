@@ -13,4 +13,4 @@ python experiments/p71_dc_machines_fragment/verify.py --pdf /path/to/childs.pdf
 
 The original crop is an external PDF reference with a fixed page, rectangle, render scale and pixel hash. No PNG is included. The [certificate](certificates.json) preserves all half-pair domains, source maps, candidate support and the exact distinction between observed substitutions and unobserved-slot fills. `catalog_proposal.json` is an integration proposal for the parent review.
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The evidence retains the published key's earlier author and research credits.
+Prepared by **icekylinx**. The evidence retains the published key's earlier author and research credits.

@@ -1,7 +1,5 @@
 # Armistice-departure report: explicit p151/p157 copy reconstruction
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Read the [source comparison and edition](../../pages/157.md#edition-cases-military-armistice-departure-copy).
 The new physical record is p157 A1. Its 83 surviving slots can be aligned
 conditionally to the 190-slot p151 A1 frame, with 105 missing prefix slots

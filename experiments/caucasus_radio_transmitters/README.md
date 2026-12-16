@@ -1,7 +1,5 @@
 # Caucasus radio transmitters: typed and annotated source layers
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Childs p88 A1/A2, PDF page 91, preserve one two-part message under the unchanged
 published **Nov1–3** key. Its receipt is dated 2 November; its message line
 is `1330 (1.11)`. The native lengths are 172 and 134 coordinates. The

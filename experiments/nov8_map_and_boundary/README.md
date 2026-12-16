@@ -1,7 +1,5 @@
 # p162: map sheets, Tiraspol border fire and an embassy signature
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This package preserves three source-reviewed fragments from J. Rives Childs, *General Solution of the ADFGVX Cipher System*, printed p162 (PDF page165). The accepted records contain **381 literal source slots**, including seven printed noncoordinate glyphs. Their working frames contain **382 coordinates / 191 plaintext positions**. The primary reading fixes **181 / 191 raw positions and 189 / 191 edited positions**, at a separately recorded cost of **two observed substitutions, seven printed-mask fills and one inserted-coordinate fill**. No observed coordinate is excluded.
 
 The map request needs a conditional length model and retains two coupled numerical labels. The two shorter bodies use their native 100-slot frames. The 117-coordinate preceding C1 fragment remains unread context and is excluded from the three accepted records and all plaintext totals.

@@ -1,7 +1,5 @@
 # An accommodation-area report with unresolved army and place labels
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 This native message reports an accommodation area for a German Jaeger division. Its readable proposal repairs one word and fills two printed dashes; the route-like spellings and three globally coupled digit positions remain literal or unresolved. The complete source body matches its advertised 230 slots, with no change to its frame.
 
 Read the [complete source edition](../../pages/183.md#edition-cases-military-jaeger-accommodation-area).
@@ -28,4 +26,4 @@ python experiments/jaeger_accommodation_area/verify.py --verify --pdf /path/to/a
 
 The ordinary verifier uses the standard library and repository helpers; the optional image check uses PyMuPDF and Pillow. Source hashes, coordinate maps, all edits, global completions and literal readable-label preservation are checked.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. No universal first-decipherment priority is asserted.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx. No universal first-decipherment priority is asserted.

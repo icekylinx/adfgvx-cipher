@@ -1,7 +1,5 @@
 # Exact digit and Q/Y trade-off for a partial key
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 ## Result
 
 Under the recorded Nov13-15b partial square and transposition, an

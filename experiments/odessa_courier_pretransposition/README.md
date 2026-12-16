@@ -1,7 +1,5 @@
 # Odessa courier report: a conditional loss before transposition
 
-Research and source edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the complete source edition](../../pages/201.md#edition-cases-radio-odessa-courier-pretransposition).
 
 p201 C has 324 native received coordinates and advertises 324. The unchanged

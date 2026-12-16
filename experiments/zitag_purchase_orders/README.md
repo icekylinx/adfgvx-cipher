@@ -1,7 +1,5 @@
 # Repeated ZITAG stop-order and contract cancellation
 
-ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This source edition covers five physical records: **p102 A, p103 D,
 p106 B, and p103 B1–B2**. The first three are closely matching copies of
 an order to stop buying and loading goods and secure what is available.

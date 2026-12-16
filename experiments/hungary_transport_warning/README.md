@@ -1,7 +1,5 @@
 # Hungary transport warning: a witnessed missing group
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 This edition covers six physical parts on Childs printed p184 (PDF page 187): B1–B3 and C1–C3. Two three-part transmissions warn the Mackensen command's mineral-oil department against letting transports from Romania enter Hungary. The source says they would be completely lost there. That is the message's warning, not an independently established outcome.
 
 The useful restoration is **B2's missing five-coordinate group `DXDVA`**. The source advertises 192 coordinates but prints 187. An alignment containing 92 directly readable positions from the uncorrected C2 body singles out gap 35, before the eighth printed group, among all 188 possible placements of one contiguous five-coordinate gap. It restores five plaintext letters with **zero changes to observed B2 coordinates**. The uniqueness claim is conditional on this explicit gap model and alignment.

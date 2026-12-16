@@ -1,7 +1,5 @@
 # 3 November radio, morning and pioneer reports
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Three native source frames on Childs p110 contain **828 printed slots**:
 826 visible ADFGVX coordinates and two C-shaped glyphs retained as masks.
 They model 414 plaintext positions, with 412 raw fixed labels and 414 fixed

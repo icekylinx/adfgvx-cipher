@@ -1,7 +1,5 @@
 # Literal-coordinate retrieval after publication
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This frozen search compares the **113 newly reviewed physical records** in
 28 source packages at public commit `d97c61b82d45a9ce2223a7363e128caae253846e`
 against all **788 earlier OCR blocks**. It uses 26,745 literal reference slots

@@ -3,8 +3,7 @@
 
 Reuses the reviewed table and bracket rules of the Seifert checker. Unmapped
 rows are byte-preserved, not claimed as semantically verified. Source and
-cipher authentication remain separate. Prepared by icekylinx and
-GPT-6 Astra Pro. Apache-2.0.
+cipher authentication remain separate. Prepared by icekylinx. Apache-2.0.
 """
 from pathlib import Path
 import argparse

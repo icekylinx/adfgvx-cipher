@@ -1,7 +1,5 @@
 # Withdrawal-order fragments and a radio-station move
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Seven visually checked source records on Childs's printed pp163–164 preserve
 1,581 coordinate slots. Six records can be read in explicit even-length frames;
 their published 7–9 November key fixes 608 of 730 raw positions. The seventh is
@@ -81,4 +79,4 @@ The inspected author copy of Lasry, Niebel, Kopal and Wacker's 2017 paper does
 not reproduce these p163/p164 B messages. This is a new repository edition,
 with no claim that the messages were never read by historical or earlier
 modern analysts. Retrieval, image review, reconstruction and verification here
-are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+are by **icekylinx**.

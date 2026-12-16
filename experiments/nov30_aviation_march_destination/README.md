@@ -1,7 +1,5 @@
 # 30 November: aviation march destinations
 
-Research and source edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the full source edition](../../pages/228.md#edition-cases-military-nov30-aviation-march-destination).
 
 p228 A contains 384 native source slots, including 379 coordinate glyphs and

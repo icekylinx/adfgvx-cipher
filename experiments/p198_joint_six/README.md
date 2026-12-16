@@ -1,7 +1,5 @@
 # Exact six-gram calibration of joint decoding
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 ## Result
 
 With the supplied true CHI-Nov13 key, both the **pure six-gram** and the

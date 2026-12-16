@@ -1,6 +1,6 @@
 # p163 unlabelled continuation: an infrastructure clause
 
-**Research, conditional reading and source audit: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
+**Research, conditional reading and source audit: icekylinx.**
 
 The jammed fragment between printed parts 15 and 17 now has a supported
 **conditional 59-character proposal**: `WEGENZERSTOERUNGVONEISENBAHNENXSTRASSENUNDTELEPHONLEITUNGEN`.
@@ -213,4 +213,4 @@ no language-model score is used as a uniqueness certificate.
 
 The period key remains credited to George Lasry, Ingo Niebel, Nils Kopal
 and Arno Wacker. The new conditional clause, source review, exact-domain
-decoder and reproducible audit are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+decoder and reproducible audit are by **icekylinx**.

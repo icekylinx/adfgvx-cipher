@@ -1,7 +1,5 @@
 # Exact alignment of five scattered losses
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 ## Result
 
 For a **fixed complete square and transposition**, the new dynamic program

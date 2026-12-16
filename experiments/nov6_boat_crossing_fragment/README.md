@@ -1,7 +1,5 @@
 # Troop crossing in boats: a fragmentary 6 November report
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 The 192-slot section B on Childs p144 supports a short passage concerning troops crossing in boats and a routine no-further-events ending. Its opening, one intervening token and the location remain garbled. The edition retains those labels and gives a limited ordinary-word proposal with its exact source cost.
 
 Read the [complete source edition](../../pages/144.md#edition-cases-military-nov6-boat-crossing-fragment).
@@ -31,7 +29,7 @@ python experiments/nov6_boat_crossing_fragment/verify.py --verify --pdf /path/to
 
 The ordinary check uses the standard library and existing repository helpers. The optional source-pixel check uses PyMuPDF and Pillow.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx.
 
 ## Separately priced opening hypothesis
 

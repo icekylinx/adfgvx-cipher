@@ -1,6 +1,6 @@
 # Odessa / Nikolaiev shipping instruction: Childs p98
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra** with the unchanged published Nov1–3 square and ranks of Lasry, Niebel, Kopal and Wacker.
+Prepared by **icekylinx** with the unchanged published Nov1–3 square and ranks of Lasry, Niebel, Kopal and Wacker.
 
 Three source records total **782 literal coordinates and391 fixed plaintext positions**, with **seven observed-coordinate substitutions** in the edited readings. A1 changes the disembarkation destination of Siegfried troops to Odessa. A2 and its next-day B witness direct shipping from KOSPOLI to Odessa or Nikolaiev. Their132/133-character bodies overlap extensively;391 is a physical-record total, not a distinct-message character count.
 

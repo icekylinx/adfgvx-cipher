@@ -1,7 +1,5 @@
 # Tiflis appointment: source loss and a historical name constraint
 
-**Source edition, recovery and historical comparison: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The two unheaded parts at the top of Childs p192 appoint a representative of
 the Polish government for Georgia, Armenia and Azerbaijan, based in Tiflis.
 Part 3 says the appointment and instructions have already been dispatched

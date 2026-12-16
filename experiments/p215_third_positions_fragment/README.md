@@ -1,6 +1,6 @@
 # p215 B3 — positions and railway departure fragment
 
-Research and review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Apache-2.0.
+Research and review: **icekylinx**. Apache-2.0.
 
 This edition preserves the 219 literal source slots, including all 200 observed
 coordinates. A conditional 234-slot frame inserts fifteen unknowns and relocates

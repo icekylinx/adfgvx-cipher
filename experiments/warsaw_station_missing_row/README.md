@@ -1,7 +1,5 @@
 # Warsaw station report: conditional recovery of a missing row
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 This package source-reviews p204 C2 and constructs a conditional continuation of the native [part 1](../../pages/204.md#edition-cases-radio-nov16-18-command-inquiries-p204-c1). The [readable case](../../pages/204.md#edition-cases-radio-warsaw-station-missing-row) keeps the native and conditional frames separate.
 
 ## Positive result
@@ -38,4 +36,4 @@ python experiments/warsaw_station_missing_row/verify.py --verify --pdf /path/to/
 
 Verification checks the unchanged published key, exact source count, all placement costs, source-order preservation, each inserted fill, all readable nonseparator labels and complete global re-encryption witnesses. Optional PDF verification checks the source digest and every delivered crop pixel.
 
-Published Nov16–18 key: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016); George Lasry (2017 key list). Earlier unreviewed OCR candidates are preserved. New source review and conditional reconstruction: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
+Published Nov16–18 key: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016); George Lasry (2017 key list). Earlier unreviewed OCR candidates are preserved. New source review and conditional reconstruction: icekylinx.

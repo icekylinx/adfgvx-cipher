@@ -2,8 +2,6 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The [existing p63 A edition](../../pages/063.md#edition-cases-caucasus-october-requests-p63-a--a-partially-readable-inspector-request)
 leaves the 21-character span `VASCHIWNENMECH8ISCHEN` unassigned. A more
 specific **optional** reading is now available: `MASCHINENTECHNISCHEN`,

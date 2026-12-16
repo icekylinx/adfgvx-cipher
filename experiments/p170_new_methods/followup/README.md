@@ -108,6 +108,6 @@ that external pixel comparison as unchecked. No PNG asset is included.
 `extract.py --output /path/to/candidate.json` produces a new candidate donor
 snapshot without replacing the tested inputs. New sources do not silently
 expand the frozen scope.
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Published key provenance and
+Prepared by **icekylinx**. Published key provenance and
 prior source/body credits remain attached to the referenced source editions.
 No historical first-decipherment claim is made.

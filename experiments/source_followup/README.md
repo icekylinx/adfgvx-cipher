@@ -1,6 +1,6 @@
 # Source and attribution follow-up
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2 November 2026**
+**icekylinx · 2 November 2026**
 
 Primary-source checks supporting the readable case edition. Historical period keys and previously published readings retain their original credit. The two contextual messages below are not added to the 22-target challenge total.
 

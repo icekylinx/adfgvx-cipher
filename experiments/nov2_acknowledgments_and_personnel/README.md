@@ -1,7 +1,5 @@
 # 2 November acknowledgment copies and personnel orders
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Seven physical records on Childs pp104–106 contain **1,175 typed source
 slots** and **1,172 valid coordinates**. Their declared frames contain
 **1,176 coordinates** and **588 plaintext positions**, with **584 fixed raw

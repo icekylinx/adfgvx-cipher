@@ -1,7 +1,5 @@
 # 6 November Ringbahn-key source witnesses
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Three new physical records on Childs p145 preserve **531 typed source
 coordinates**. Their declared frames have **532 coordinates** and **266
 plaintext positions**, with **265 fixed raw positions**. Five observed

@@ -1,7 +1,5 @@
 # Poti tobacco loading inquiry
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Read the [complete p113 C edition](../../pages/113.md#edition-cases-naval-nov3-poti-tobacco-loading).
 The reviewed native source has **212 valid coordinates**, **106 fixed raw
 positions**, and a complete candidate requiring **one observed-coordinate

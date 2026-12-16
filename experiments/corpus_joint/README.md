@@ -1,7 +1,5 @@
 # Two complete multipart messages from p205
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Six source-checked parts form two readable messages: [a request for thirty million kroner](../../pages/205.md#edition-cases-finance-p205-a), with an initial payment of five million, and [naval reporting instructions](../../pages/205.md#edition-cases-naval-p205-b) after dissolution of the Seekriegsleitung. All **1,514 printed coordinates** are preserved in the analytical source layers. The unchanged published Nov16–18 partial square directly fixes **750 of 757 plaintext positions**. Four separate one-coordinate editorial changes produce the most likely readings; six remaining digit positions are not filled.
 
 | Message | Parts | Coordinate slots | Directly fixed plaintext | Editorial changes |

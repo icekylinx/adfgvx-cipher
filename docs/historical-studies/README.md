@@ -47,4 +47,4 @@ The studies compare telegrams with armistice texts, operational maps, contempora
 
 ## Research and attribution
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** prepared these historical studies and the new source recoveries. The [edition and attribution account](../edition-and-attribution.md) distinguishes our p153 key discovery and cross-reception restorations from earlier decipherments and historical publications. [Cipher research](../research-status.md) records the exact cryptanalytic results; the source editions retain the contributors to each reading.
+[Contributors](../../AUTHORS.md) · [Source recoveries](../../experiments/README.md) · [Reading conventions](../reading-conventions.md)

@@ -1,7 +1,5 @@
 # Lei-note redemption instructions
 
-ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This source edition covers Childs p223 A1–A3, a three-part telegram about
 redemption of stamped and unstamped lei notes. It asks for amounts,
 denominations and details of stamping, proposes arrangements with

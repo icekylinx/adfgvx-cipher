@@ -2,8 +2,6 @@
 
 [Historical studies](README.md) · [Selected discoveries](../../README.md#selected-discoveries-and-methods) · [Complete editions by printed page](../../pages/README.md)
 
-**Historical study: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 German withdrawal from southeastern Europe depended on transit permission, transport, provisions and cooperation from authorities along the route. Late-November correspondence reported both obstructions and arrivals after the armistice's stated transit period, while headquarters appealed against internment. Contemporary armistice texts, a railway announcement, an operational map and Berlin council documents place this uneven withdrawal within the institutions governing passage and detention.
 
 <a id="chronology-and-the-dates-of-the-evidence"></a>
@@ -93,7 +91,7 @@ After the stated transit period, correspondence still concerned fuel, passage, a
 
 ## Sources and attribution
 
-J. Rives Childs preserved the intercepted collection and published principal withdrawal narratives. George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker subsequently published the recovered keys and major appeal and internment readings; these are not first decipherments claimed by this study. The source comparisons and historical synthesis here are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The linked printed-page editions retain the complete readings, uncertainty, repair accounts and earlier attribution.
+J. Rives Childs preserved the intercepted collection and published principal withdrawal narratives. George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker subsequently published the recovered keys and major appeal and internment readings; these are not first decipherments claimed by this study. The source comparisons and historical synthesis here are by **icekylinx**. The linked printed-page editions retain the complete readings, uncertainty, repair accounts and earlier attribution.
 
 [^armistices]: *Foreign Relations of the United States, The Paris Peace Conference, 1919*, vol. II, [document 110](https://history.state.gov/historicaldocuments/frus1919Parisv02/d110): Austro-Hungarian armistice, military clause 5 and supplementary protocol I.1; Belgrade convention, clauses 11 and 14. The FRUS text distinguishes the 3 November signature from the 4 November cessation of hostilities, although Belgrade clause 11 itself calls 4 November the signing date.
 

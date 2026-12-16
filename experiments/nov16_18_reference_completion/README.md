@@ -1,7 +1,5 @@
 # Completing references across the 16–18 November traffic
 
-**Research and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 Two existing constraints, **FD=8** from a Monday date and **VA=5** from a
 matched reporting order, determine **13 further numeral positions in seven
 records**. A separate source-mask completion restores one repeated reference

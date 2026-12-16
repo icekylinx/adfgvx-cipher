@@ -2,7 +2,7 @@
 
 <a id="source-checked-operational-dispatches-on-pp-180-217-and-230"></a>
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The transposition and square
+Prepared by **icekylinx**. The transposition and square
 snapshots are the published Lasry-team period keys, credited in
 `data/keys.json`. This package supplies reproducible source readings and
 explicit editorial proposals; it does not claim that these dispatches were

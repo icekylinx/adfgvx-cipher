@@ -1,7 +1,5 @@
 # p108: naval inquiry and personnel-discharge order
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This package preserves three physical records on Childs p108, PDF page 111,
 under the unchanged published **Nov1–3** key. A is a separate naval inquiry;
 B1/B2 form a source-labeled two-part personnel message. They are not joined

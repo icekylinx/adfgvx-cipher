@@ -1,7 +1,5 @@
 # 8 November: a separate Serbian-cavalry report witness
 
-Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the source edition](../../pages/158.md#edition-cases-military-nov8-serbian-cavalry-parallel).
 
 p158 E1 is a new physical witness to the previously edited p170 B1 report.

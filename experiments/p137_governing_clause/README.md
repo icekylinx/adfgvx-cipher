@@ -2,8 +2,6 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source review and reconstruction: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The damaged personnel-removal passage can be extended from the existing
 **116/126-position staff proposal to 124/126 positions**. The new proposal is
 `VORBEGINN MILITAERISCHER BEWEGUNGEN` and the marker `AB6X`. It adds four

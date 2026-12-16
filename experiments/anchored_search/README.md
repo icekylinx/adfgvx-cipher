@@ -1,7 +1,5 @@
 # Anchored substitution-square search
 
-Authors: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This bounded experiment keeps the attested cells of a historical substitution
 square fixed while searching an arbitrary column order and, where necessary,
 completing the unknown square cells injectively. It tests component reuse for

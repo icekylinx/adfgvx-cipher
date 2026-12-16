@@ -1,6 +1,6 @@
 # Portable ranking reproduction
 
-These scripts reproduce two bounded experiments by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Their language scores rank hypotheses; they do not certify a historical plaintext. The arithmetic certificates and their standard-library verifiers remain the authority for source preservation and plaintext constraints.
+These scripts reproduce two bounded experiments by **icekylinx**. Their language scores rank hypotheses; they do not certify a historical plaintext. The arithmetic certificates and their standard-library verifiers remain the authority for source preservation and plaintext constraints.
 
 ## Model provenance
 

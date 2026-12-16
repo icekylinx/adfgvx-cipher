@@ -1,6 +1,6 @@
 """Verify source-crop evidence with explicit local and external-reference modes.
 
-ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
+ADFGVX Cipher — icekylinx. Apache-2.0.
 
 ``embedded_png`` (the default) always checks the local PNG bytes and decoded
 RGB pixels. ``external_pdf_reference`` never opens the recorded PNG path. Both

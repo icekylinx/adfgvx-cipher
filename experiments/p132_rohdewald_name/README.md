@@ -2,8 +2,6 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The request for a wartime officer-register extract in [p132 A](../../pages/132.md#edition-cases-radio-p132-radio-service)
 can be read with the surname **Rohdewald**, conditional on four additional
 observed-coordinate substitutions. This replaces `RHYDEWALD` with `ROHDEWALD`

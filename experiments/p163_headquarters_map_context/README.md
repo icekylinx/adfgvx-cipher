@@ -1,7 +1,5 @@
 # A primary map corroborates the Scholtz–Calimanesti reading
 
-**Source review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 An independently preserved AOK 11 map places **O.K. Scholtz at Calimanesti**
 during the withdrawal interval **13–18 November 1918**. This supports the place
 name already proposed in [p163 A17](../../pages/163.md#edition-cases-military-p163-a). It adds
@@ -84,4 +82,4 @@ The cache uses the filenames recorded in `context.json`. Add `--fetch` to
 retrieve the seven public source images into that cache before comparison.
 The source material is credited to CAMO / TsAMO and the German-Russian archival
 digitization project; this repository package is the research and source
-review of **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+review of **icekylinx**.

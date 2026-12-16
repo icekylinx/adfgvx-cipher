@@ -1,6 +1,6 @@
 # An archival counterpart to the Mackensen internment letter
 
-**Document comparison: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
+**Document comparison: icekylinx.**
 
 Document 96 in Gerhard Engel, Bärbel Holtz and Ingo Materna, eds.,
 *Groß-Berliner Arbeiter- und Soldatenräte in der Revolution 1918/19*

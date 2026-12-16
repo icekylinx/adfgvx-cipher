@@ -56,4 +56,4 @@ frame. It does not claim to reconstruct the human composition of the clause.
 limits. The earlier field-post phrase's shuffle controls apply only to that
 earlier search.
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, 4 November 2026. Apache-2.0.
+**icekylinx**, 4 November 2026. Apache-2.0.

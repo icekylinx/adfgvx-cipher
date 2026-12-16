@@ -1,6 +1,6 @@
 # A shared digit reading from the Siegfried cancellation
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
+**icekylinx**
 
 Two orders cancel Oberleutnant Siegfried’s posting to Turkey and assignment
 to the Military Mission. The earlier [p135 A](../../pages/135.md#edition-cases-people-siegfried-assignment-cancellation)
@@ -175,4 +175,4 @@ The same optional 5/6 assignment was already supported by the
 [6th Reserve Division identification](../p170_continuation/military_context.json)
 and the [Corcovado office prefix](../corcovado_sale_terms/README.md).
 The Siegfried reference supplies a separate documentary rationale; the local
-propagation and source comparisons here are by icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
+propagation and source comparisons here are by icekylinx.

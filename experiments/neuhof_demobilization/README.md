@@ -1,6 +1,4 @@
 # Neuhof demobilization instruction, p228 B
-
-**Source edition and recovery: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 The published `Nov28-Dec1` square and ranks are credited to George Lasry,
 Ingo Niebel, Nils Kopal and Arno Wacker. No numerical interpretation or
 baseline-square change is applied here.

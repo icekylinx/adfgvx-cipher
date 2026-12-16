@@ -1,7 +1,5 @@
 # Mecklenburg inquiry and Seeflugstation Ost personnel order
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 This package independently edits three native records on Childs **p141**, PDF
 p144. The two-part A message asks for answers through Kapitänleutnant Wagner and
 the Tiflis consulate about a grand duke's July letter to Herzog Karl Michael and

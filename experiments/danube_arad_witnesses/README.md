@@ -1,7 +1,5 @@
 # Danube and Arad: restoration from parallel source witnesses
 
-**Source recovery and review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 [Read the source editions](../../pages/164.md#edition-cases-military-danube-arad-witnesses) · [Exact certificate](certificates.json) · [Original Childs scan](https://drive.google.com/file/d/1_JiNMck7eUvdrOTrH7fsj1Yh44t-VSC6/view)
 
 Reviewed source crops: [p164 C1](sources/p164_C1.png) · [p168 E](sources/p168_E.png).

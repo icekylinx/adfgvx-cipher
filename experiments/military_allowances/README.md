@@ -1,7 +1,5 @@
 # Military meal allowances and a refused supplement
 
-ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This source edition assembles the four explicitly numbered parts of one
 message: **p129 B1, p133 A2–A3 and p134 A4**. Every page repeats
 `NKJ FUER COS v LP (7.18 a.m., November 6th)` and

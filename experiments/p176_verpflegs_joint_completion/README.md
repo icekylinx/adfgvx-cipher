@@ -1,6 +1,6 @@
 # A5 VERPFLEGSZ: optional joint completion
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra.** The A6 coal-train proposal gives context
+**icekylinx.** The A6 coal-train proposal gives context
 for the remaining A5 letter in `VERPFLEG?Z`. Filling source dash **50 D**
 gives `DG=S` and a complete **84/84** word layer. The price above the prior
 83/84 proposal is one mask fill and zero observed substitutions; the total

@@ -1,7 +1,5 @@
 # Additional corpus readings: shipping, couriers and military administration
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Nine source-checked parts preserve **2,322 coordinate slots** and produce
 **1,161 plaintext positions** under the existing published keys. Of these,
 **1,155 positions are fixed in the unchanged-source layer**. Six positions
@@ -92,4 +90,4 @@ and their precise source-coordinate pairs. The original period keys retain
 the historical and George Lasry / coauthor attribution recorded in
 [data/keys.json](../../data/keys.json). Source inspection, related-message
 comparison, repair accounting and this edition are by
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+**icekylinx**.

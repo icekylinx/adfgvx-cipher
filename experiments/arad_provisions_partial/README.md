@@ -1,7 +1,5 @@
 # Arad provisions and strength report: conditional partial recovery
 
-Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the complete source edition](../../pages/159.md#edition-cases-military-arad-provisions-partial).
 
 p159 A has **271 native valid coordinates**, repeated `VDAGG` and `FFXDF`

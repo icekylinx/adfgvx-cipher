@@ -1,7 +1,5 @@
 # p59 A1: three conditional transfers between repeated vessel-like labels
 
-**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The [existing first-part edition](../../pages/059.md#edition-cases-caucasus-poti-first-part-conditional)
 has 105/110 proposed positions after five observed-coordinate substitutions,
 two mask fills and five conditional source exclusions. Its two `AUF DAMPFER`

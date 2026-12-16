@@ -1,7 +1,5 @@
 # Completing the Nov10–12 numeral layer
 
-Research and edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 A joint interpretation supplies **20 previously unknown labels in eleven source parts**, using twenty complete pairs already present in their sources. Ten parts then have no unknown labels in their existing edited streams. The Romanian mobilization report retains two masked positions. This extension adds no source changes; each part keeps its earlier repair costs and framing conditions.
 
 The resulting readings include the **500** monitoring order, a **5.03 p.m.** Berlin departure, the **9 November** mobilization order, the **AOK 17 / AOK 18** correspondence, and completed naval and radio references. Literal problematic fields, including the crossing report’s `7 X 7 X VORM` and the accommodation report’s `13711`, are retained.

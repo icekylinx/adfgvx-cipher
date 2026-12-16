@@ -1,6 +1,6 @@
 # Sources
 
-[Reviewed source crops](reviewed-crops.md) · [Evidence verification](../docs/source-evidence-modes.md)
+[Reviewed source crops](reviewed-crops.md) · [Evidence verification](#image-verification)
 
 | Source | Use |
 | --- | --- |
@@ -60,3 +60,14 @@ Exact page/image locators, inspected scopes and limitations are retained in
 [two held-out books](../experiments/open_targets/heldout_sources.json) used for
 statistical calibration have separate source and byte-hash provenance; their
 prose is not treated as a source for any historical telegram's wording.
+
+## Image verification
+
+The [40 source crops](reviewed-crops.md) have file and decoded RGB digests. Run `python data/reviews/verify_source_image_publication.py` to check them. With the original scan, add `--pdf PATH` to compare rendered pixels. The [verifier](../adfgvx/source_evidence.py) checks the PDF length and SHA-256 before rendering.
+
+| Storage | Local check | With the original PDF |
+| --- | --- | --- |
+| `embedded_png` | File SHA-256, dimensions and RGB digest | Compare the recorded crop with the page rendering. |
+| `external_pdf_reference` | Page, rectangle, scale and expected digests only | Render the referenced rectangle and verify its pixels. |
+
+The [4 November review](../data/reviews/source_glyph_review_20261104.json) compared 107 positions in 53 bodies with the scan. Three coordinates became unknown. The other 104 retained their previous treatment. All images of the same printed source represent one witness.

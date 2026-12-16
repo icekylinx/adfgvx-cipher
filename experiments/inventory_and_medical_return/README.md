@@ -1,6 +1,6 @@
 # Inventory and medical-return source records
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This package verifies
+Prepared by **icekylinx**. This package verifies
 [p86 A's MG08 inventory query](../../pages/086.md#edition-cases-military-mg08-inventory) and
 [the two-part p104 C medical-return report](../../pages/104.md#edition-cases-people-medical-return-to-unit).
 

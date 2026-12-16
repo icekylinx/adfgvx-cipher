@@ -1,7 +1,5 @@
 # Unreadable eighth part: source and shared-cell reconstruction
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 The [source edition](../../pages/155.md#edition-cases-radio-nov7-eighth-part-repetition) joins p155 C1 and C2 into a readable request to check and repeat an earlier eighth part. C1 requires an explicit one-coordinate exclusion from an overlong group; C2 is native and unaltered.
 
 ## Exact primary scope
@@ -30,4 +28,4 @@ python experiments/nov7_eighth_part_repetition/verify.py --verify --pdf /path/to
 
 The verifier preserves the native odd source and its unpaired coordinate, checks all retained-source mappings and exact repair costs, compares both readable passages to their output streams, and independently re-encrypts all joint completions. PDF verification authenticates the source crop location and pixels.
 
-Published Nov7–9 key: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier unreviewed OCR candidates are retained. Source review and conditional geometry/word edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
+Published Nov7–9 key: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier unreviewed OCR candidates are retained. Source review and conditional geometry/word edition: icekylinx.

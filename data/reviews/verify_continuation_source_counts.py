@@ -5,7 +5,7 @@ Read-only verification from literal inputs, input-declared frame operations and
 per-record certificate ledgers. No repository cipher/verifier functions are
 imported. The manifest defines a bounded set; it is not a claim that every later
 continuation package is included.
-Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
+Prepared by icekylinx. Apache-2.0.
 """
 import argparse, hashlib, json
 from pathlib import Path

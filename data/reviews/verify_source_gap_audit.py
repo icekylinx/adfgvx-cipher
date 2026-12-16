@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the 21-source gap-audit snapshot and its live reading links.
 
-Source review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
+Source review: icekylinx. Apache-2.0.
 """
 import argparse
 import hashlib
@@ -95,7 +95,7 @@ def verify_matching_inputs(audited, matching):
 
 def report(data, editions):
     lines = ['# Source audit for 21 damaged or short bodies', '',
-             'Source review: **icekylinx with AI assistance from OpenAI\'s GPT6.3 Astra**. The literal audit was recorded on 3 November 2026; catalogue states below are current.', '',
+             'Source review: **icekylinx**. The literal audit was recorded on 3 November 2026; catalogue states below are current.', '',
              'All 21 bodies have an explicit native transcription, slot count and '
              'reproducible original-PDF pixel reference. Each now has one canonical '
              'catalogue entry, including four OPEN sources with no accepted body reading. '

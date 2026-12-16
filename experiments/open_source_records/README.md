@@ -1,7 +1,5 @@
 # Four OPEN source records
 
-Source transcription and verification: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This package publishes the literal evidence for four physical bodies that
 previously lacked canonical case pages. All four remain **OPEN**. It contains
 no accepted key, plaintext, completed transposition frame or repaired source.

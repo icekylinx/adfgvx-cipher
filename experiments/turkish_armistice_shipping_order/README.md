@@ -1,7 +1,5 @@
 # Turkish armistice report and shipping order
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The source explicitly joins **p90 B1** to **p91 A2/A3**: both pages repeat the
 receiving header `OSM v LP (12.52 p.m., November 1st)`, the address/message line
 `SSD SSD BVG KOSPOLI (1.11) 01.55 3 TEILE`, and consecutive part labels 1, 2, 3.

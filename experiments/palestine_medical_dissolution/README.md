@@ -1,6 +1,6 @@
 # Palestine medical formations and p83 dissolution antecedent
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, using unchanged published period keys credited to Lasry, Niebel, Kopal and Wacker.
+Prepared by **icekylinx**, using unchanged published period keys credited to Lasry, Niebel, Kopal and Wacker.
 
 This package adds **2 physical source records, 598 native coordinate slots and 299 plaintext positions**. Raw fixed positions: 298; edited fixed positions: 299. Exact costs: 0 observed-coordinate substitutions and 1 source-mask fills. No coordinates are inserted, deleted or reordered; no baseline key or numeral assignment changes.
 

@@ -1,6 +1,6 @@
 # 7 November: Danube crossings and short message reports
 
-Source-reviewed native-frame edition by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+Source-reviewed native-frame edition by **icekylinx**.
 
 The [case study](../../pages/152.md#edition-cases-military-nov7-danube-and-message-reports) adds five distinct physical records:
 `p152_B2`, `p152_C`, `p152_D`, `p153_A3`, and `p153_B1`. It does not
@@ -80,4 +80,4 @@ python experiments/nov7_danube_and_message_reports/verify.py --verify --pdf /pat
 Run the script by its absolute path from any other working directory. The
 verifier uses its own file location to find repository inputs.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx.

@@ -1,6 +1,6 @@
 """Generate historical subject exploration and verify reading links.
 
-ADFGVX Cipher -- icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
+ADFGVX Cipher -- icekylinx. Apache-2.0.
 The reading catalogue remains authoritative for status, credit and evidence.
 """
 from __future__ import annotations
@@ -169,7 +169,7 @@ def render_topic(group, rows, catalogue):
     if group['id'] == 'open':
         lines.extend([data['secondary']['text'], '',
                       '## Seven unresolved sources', '', table(rows, destination), '',
-                      '[Current research](../docs/research-status.md#unresolved-sources) · '
+                      '[Current research](../experiments/README.md#unresolved-sources) · '
                       '[Source inventory](../docs/whole-material-coverage.md)', ''])
         return '\n'.join(lines)
     editorial = data['topics'][group['id']]

@@ -1,7 +1,5 @@
 # 14 November traffic under two different keys
 
-**Source edition, alignment and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 Seven physical intercepts preserve three message families. The p190 B/E
 backup-station request has the same 88-position wording under the distinct
 13 November–15a and 13 November–15b keys. The p190 A / p194 B pilot-arrival

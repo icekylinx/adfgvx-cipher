@@ -1,6 +1,6 @@
 # p137 A6: conditional publicity fragments after interference
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.**
+**ADFGVX Cipher — icekylinx. Apache-2.0.**
 
 The source preserves **74 coordinate slots: 71 valid symbols and three printed
 dashes**, after an explicit interference annotation. A word-model search proposes
@@ -215,4 +215,4 @@ The exact lexicon SHA-256 is
 
 The period key and earlier cryptanalysis retain attribution to George Lasry,
 Ingo Niebel, Nils Kopal and Arno Wacker. The source audit, conditional fragments,
-semantic counterexamples and new controls are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+semantic counterexamples and new controls are by **icekylinx**.

@@ -1,6 +1,6 @@
 # Romanian pacification consultation: p157 parts 2–5
 
-**Source edition, exact repair certificates and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
+**Source edition, exact repair certificates and verification: icekylinx.**
 
 This package preserves four native source frames on Childs p157 (PDF page 160),
 under the unchanged published partial **Nov7–9** key. The page labels the

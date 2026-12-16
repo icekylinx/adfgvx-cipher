@@ -1,6 +1,6 @@
 # p97: wireless routing, repetition and supplies
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The
+Prepared by **icekylinx**. The
 [reader case](../../pages/097.md#edition-cases-radio-hungary-connection-and-supplies) presents
 three separately headed records on Childs printed p97 / PDF page 100,
 1 November 1918.

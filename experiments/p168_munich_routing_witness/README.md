@@ -1,6 +1,6 @@
 # Full p168 C retransmission and KDO support
 
-Research and review: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Apache-2.0.
+Research and review: **icekylinx**. Apache-2.0.
 
 The earlier p158 component certificate omitted a full p168 C decode because its
 six-coordinate `VDADDD` group was unresolved. The new source review also retains

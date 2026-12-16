@@ -1,6 +1,6 @@
 # Research data
 
-[ADFGVX Cipher](../README.md) · [Browse by subject](../topics/README.md) · [Methods guide](../docs/methods.md) · [Experiments](../experiments/README.md)
+[ADFGVX Cipher](../README.md) · [Browse by subject](../topics/README.md) · [Experiments](../experiments/README.md)
 
 | File or directory | Content |
 | --- | --- |
@@ -16,24 +16,12 @@
 | [certificates/](certificates) | Coordinate maps, explicit edits, source relationships, and plaintext constraints |
 | [reviews/](reviews) | Focused source, attribution, historical, and reproducibility audits |
 
-Question marks preserve unresolved source evidence or square cells. They are never silently filled by a language-model best fit. The numbered page editions present readable editorial text; these records preserve the exact evidence behind it.
+## Source identity
 
-Research and editorial attribution: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Earlier readings retain their individually recorded authors and dates.
+The [source register](reading_catalog.json) counts 679 physical receptions. Challenge [p132](../pages/132.md#source-p132) and the later label `p132_B` have the same header, location and 155 slots, including both erasures. The [alias register](source_record_aliases.json) permits the second spelling only in its listed records.
 
-Additional source editions live with their verifiers in
-[corpus_readings](../experiments/corpus_readings/README.md),
-[corpus_attack](../experiments/corpus_attack/README.md),
-[corpus_joint](../experiments/corpus_joint/README.md),
-[p170_continuation](../experiments/p170_continuation/README.md),
-[courier_recovery](../experiments/courier_recovery/README.md) and
-[open_targets_continuation](../experiments/open_targets_continuation/README.md).
-The reading catalogue links each physical source record to its complete
-edition and the exact evidence files, including repeated transmissions and
-multipart messages.
+## Independent counts
 
-After adding a reviewed source to the reading catalogue, run
-`python3 -m adfgvx.catalog` to regenerate direct page links and the source
-indexes. The `--check` option checks their agreement, unique identifiers and
-evidence links without editing files.
-Uninspected OCR candidates belong in the research inputs, not in the reviewed
-reading table.
+The [whole collection](../docs/whole-material-coverage.md) and the [21-source gap audit](../docs/source-gap-audit.md) have different scopes. A separate [continuation audit](reviews/continuation_source_count_audit_20261103.json) covers 34 records in 16 packages. Its 5,865 printed slots lose 37 and gain 22, yielding 2,925 plaintext positions.
+
+The raw count rises from 2,837 to 2,838 when the independent p170 B1 reception supplies an A for p158 E1. The primary candidates cover 2,900 positions with 73 substitutions, 38 printed-mask fills and 20 missing-slot fills. The [checker](reviews/verify_continuation_source_counts.py) counts the source-linked A separately.

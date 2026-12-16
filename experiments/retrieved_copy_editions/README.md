@@ -1,7 +1,5 @@
 # Retrieved copies: banknote completion and armistice clauses
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 The frozen [literal-coordinate retrieval](../post_push_copy_retrieval/README.md)
 identified these three strong cross-page candidates. Manual source inspection
 now supplies three new physical records, 444 fully observed coordinates and

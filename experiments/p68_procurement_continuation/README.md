@@ -1,6 +1,6 @@
 # p68 A2: a procurement continuation with an unresolved verb
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** · [October Caucasus edition](../../pages/068.md#edition-cases-caucasus-october-caucasus-p68-a--provisional-procurement-text-carrying-chi-labels)
+**icekylinx** · [October Caucasus edition](../../pages/068.md#edition-cases-caucasus-october-caucasus-p68-a--provisional-procurement-text-carrying-chi-labels)
 
 The second part of the p68 procurement exchange supports a further conditional
 reading: `DONREGIERUNG`, `DORT EINGE?ANGEN`, `HGRU KIEW` and `ROSTOW`.
@@ -127,4 +127,4 @@ python experiments/p68_procurement_continuation/verify.py --verify --pdf /path/t
 The optional PDF check reproduces the existing crop pixel for pixel from the
 pinned original document. The published key remains credited to George
 Lasry, Ingo Niebel, Nils Kopal and Arno Wacker; the earlier source edition and
-opening retain their existing attribution. This extension by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra** adds no physical ciphertext body to the catalogue.
+opening retain their existing attribution. This extension by **icekylinx** adds no physical ciphertext body to the catalogue.

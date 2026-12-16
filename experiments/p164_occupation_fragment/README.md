@@ -1,7 +1,5 @@
 # p164 A3: the occupation-army fragment
 
-**Source review and reconstruction: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 **BESATZUNGSHEER** is a new, source-compatible reading of positions 18–31
 in the original p164a challenge. The 14-letter word agrees with **all 18
 observed coordinate halves** in that span. Four letters were already fixed;

@@ -1,7 +1,5 @@
 # Joint ADFGVX search: page 153
 
-Authors: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This small research suite attacks the two page 153 fragments jointly, with an
 unknown substitution square and transposition. It records bounded searches,
 positive controls, and failures. **A substantial partial reading of page 153

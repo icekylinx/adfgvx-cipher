@@ -35,5 +35,5 @@ additional and total source operation. It also checks the live German
 quotations. [readings.json](readings.json) records the proposals and map
 reference without duplicating the earlier source packages.
 
-Source editions and completion: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The period
+Source editions and completion: **icekylinx**. The period
 key and its provenance remain credited to the Lasry team in the base editions.

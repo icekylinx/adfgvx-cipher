@@ -1,7 +1,5 @@
 # Cross-key witnesses and conditional shared-square recovery
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 This continuation recovered readable source material by comparing plaintext
 under different published keys and by assembling multipart source records.
 Fourteen source-checked parts preserve **3,084 coordinate slots** and directly
@@ -82,7 +80,7 @@ paper's 13 November versus source's 12 November date discrepancy.
 
 The present work—retrieval, source assembly, cross-key comparison, exact
 repair certificates, conditional inference and readable editions—is by
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. It makes no first-historical-decipherment
+**icekylinx**. It makes no first-historical-decipherment
 claim. An exact inverse or re-encryption establishes arithmetic consistency
 relative to the stated transcription and key; it cannot by itself prove that
 the historical copy or inferred date was correct.

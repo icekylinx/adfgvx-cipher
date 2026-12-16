@@ -1,7 +1,5 @@
 # End-of-October premium-payment order
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 The two source-labeled parts on Childs p78, PDF page 81, have native lengths
 **240** and **170**. The message is dated `29/10 0940`; the receiving
 header is 31 October. Both parts decode directly under the unchanged

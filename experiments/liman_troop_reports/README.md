@@ -1,6 +1,4 @@
 # Liman troop-report request, p222 A
-
-**Source edition and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
 The period key is prior published work by George Lasry, Ingo Niebel,
 Nils Kopal and Arno Wacker. The two bodies had appeared as unreviewed
 OCR-derived candidates; this package supplies a visual source edition,

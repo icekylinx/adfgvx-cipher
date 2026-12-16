@@ -1,7 +1,5 @@
 # p107 railway instructions and dragoman-return inquiry
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Childs p107 B1/B2 form one source-labeled two-part railway message; C is a
 separate inquiry about dragoman Schaefer's return as his leave ends. All
 three use the unchanged published **Nov1–3** key. Read the

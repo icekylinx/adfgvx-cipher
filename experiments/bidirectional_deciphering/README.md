@@ -1,6 +1,6 @@
 # An instruction to decipher from opposite ends
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The new
+Prepared by **icekylinx**. The new
 [p138 B source edition](../../pages/138.md#edition-cases-radio-opposite-end-deciphering)
 reads, conditionally: **“Erste Hälfte von vorne, zweite Hälfte von hinten
 lösen.”** Two equally priced variants share that instructional body and

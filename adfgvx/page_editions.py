@@ -236,6 +236,15 @@ def rebase_target(target, source, destination, included, catalogue=None, root=RO
     return '<' + result + '>' if bracketed else result
 
 
+# The reader sees one credit link per page. Source-specific attribution,
+# dated bylines, archival quotations and every ciphertext remain in place.
+BYLINE = re.compile(
+    r"(?:Prepared by |\*\*(?:(?:Source |Research |Editorial |Recovery )"
+    r"[a-z ,–-]+|Edition):(?:\*\*)? )(?:\*\*)?icekylinx and GPT-6 Astra Pro"
+    r"(?:\.\*\*|\*\*\.|\.)"
+)
+
+
 def embed_case(text, source, destination, included, catalogue=None, root=ROOT):
     """Rebase one entire case body, preserving fenced streams and inner drawers."""
     prefix = included[source]
@@ -263,6 +272,15 @@ def embed_case(text, source, destination, included, catalogue=None, root=ROOT):
         if fence is not None:
             lines.append(line)
             continue
+
+        if BYLINE.fullmatch(line.rstrip("\n")):
+            continue
+        # Some early credits wrap between the name and the model.
+        if line.startswith(("GPT-6 Astra Pro", "and GPT-6 Astra Pro")) and lines:
+            prev = lines[-1].rstrip("\n")
+            if prev.endswith(("icekylinx", "icekylinx and")):
+                lines.pop()
+                line = prev + " " + line
 
         def explicit(match):
             name = prefix + '-' + html.unescape(match[2])
@@ -383,7 +401,7 @@ def attach_source_anchors(body, group, prefix, notes=None):
         _, _, fragment = row['path'].partition('#')
         anchor = f'<a id="{source_anchor(row["id"])}"></a>\n'
         if notes and row['id'] in notes:
-            anchor += f"\n> **{row['label']} · December 2026.** {notes[row['id']]}\n\n"
+            anchor += f"\n> **{row['label']} · Reading update**\n> {notes[row['id']]}\n\n"
         if fragment:
             by_target[prefix + '-' + fragment].append(anchor)
         else:
@@ -413,8 +431,8 @@ def render_page(page, rows, all_rows, locations, originals, previous=None, follo
         groups.setdefault(row['path'].split('#')[0], []).append(row)
     included = {path: case_anchor(path) for path in groups}
     links = ['[Page ranges](README.md)', '[By subject](../topics/README.md)',
-             '[Historical research](../docs/historical-studies/README.md)',
-             '[Reading conventions](../docs/reading-conventions.md)']
+             '[Reading conventions](../docs/reading-conventions.md)',
+             '[Credits](../AUTHORS.md)']
     if previous is not None:
         links.append(f'[← p{previous}]({previous:03d}.md)')
     if following is not None:
@@ -423,8 +441,6 @@ def render_page(page, rows, all_rows, locations, originals, previous=None, follo
     lines = [f'# Childs p{page} — readings and source edition', '',
              f'<a id="{old_title}"></a>', '', GENERATED, '',
              ' · '.join(links), '',
-             f"German readings, English interpretations and source explanations for the **{len(rows)} "
-             + ('ciphertext' if len(rows) == 1 else 'ciphertexts') + '** on this printed page.', '',
              '| Source | State | Subject |', '|---|---|---|']
     for row in rows:
         label = row['label'].replace('|', '\\|')
@@ -444,8 +460,6 @@ def render_page(page, rows, all_rows, locations, originals, previous=None, follo
                           f'**Sources on this page:** {labels}.', ''])
         else:
             lines.extend([f'## {labels} — {heading}', ''])
-        if heading != title:
-            lines.extend([f'**Edition context:** {title}.', ''])
         companions = [r for r in all_rows if r['path'].split('#')[0] == case
                       and locations[r['id']][0] != page]
         if companions:

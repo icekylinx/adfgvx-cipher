@@ -1,6 +1,6 @@
 # Exact crib consistency with source substitutions
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra** · Apache-2.0
+**icekylinx** · Apache-2.0
 
 This package adds an exact, conditional consistency search for a supplied
 partial or complete plaintext crib when **both the substitution square and
@@ -39,7 +39,7 @@ square-column components.
 [`inputs.json`](inputs.json) pins the relevant predecessor source files and the
 existing p153 witness. The algorithm and verifier retain the earlier research
 attribution through those dependencies. The new generic search, controls and
-documentation are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+documentation are by **icekylinx**.
 
 ## Model and completeness boundary
 

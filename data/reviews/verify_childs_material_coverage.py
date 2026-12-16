@@ -5,7 +5,7 @@ The source denominator is manually reviewed. Catalogue membership is live. Label
 counts are admitted only through explicit structured contracts and independent
 ragged-grid arithmetic; unsupported evidence stays unquantified. This program
 does not run source-package generators, change certificates, or count readable
-prose as evidence. Prepared by icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
+prose as evidence. Prepared by icekylinx. Apache-2.0.
 """
 from __future__ import annotations
 
@@ -512,8 +512,8 @@ def render(report, manifest):
     catalogue = load_catalog()
     labels = {row['id']: row['label'] for group in ('challenge', 'other') for row in catalogue[group]}
     lines = ['# Whole-material source coverage', '',
-             f"[Catalogue](../{page_target('cases/README.md')}) · [Source identity](catalogue-source-identity.md) · [Reading conventions](reading-conventions.md)", '',
-             'Prepared by **icekylinx with AI assistance from OpenAI\'s GPT6.3 Astra**.', '',
+             f"[Catalogue](../{page_target('cases/README.md')}) · [Source identity](../data/README.md#source-identity) · [Reading conventions](reading-conventions.md)", '',
+             'Prepared by **icekylinx**.', '',
              '## Catalogue coverage', '',
              f"**All {report['actual_printed_ciphertext_bodies']} reviewed physical ciphertext bodies have one canonical catalogue entry.** They occupy printed pages 56–230 of Appendix B. The 22 original challenge identifiers are preserved, and the other 657 bodies include the four previously uncatalogued unread fragments.", '',
              'A separately printed part or received copy is one physical body. Surviving damaged fragments count; advertised but absent parts do not. The two literal `AAA` items at p58 A1/A2 remain separately registered ambiguous stubs outside this body count.', '',

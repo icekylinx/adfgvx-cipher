@@ -1,7 +1,5 @@
 # Three-part report and request concerning Hungarian armistice negotiations
 
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Childs p124 A1/A2/A3, PDF page 127, have consecutive source labels and native
 lengths **352 / 266 / 48**. Their message line is `1715 (4/11) 3 TLE`;
 the receiving header is 5 November at 7.17 p.m. All three parts use the

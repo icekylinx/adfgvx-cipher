@@ -14,7 +14,7 @@ replaced with historically plausible guesses.
 
 Published period key: **George Lasry, Ingo Niebel, Nils Kopal and Arno
 Wacker**. Source transcription, group-displacement identification,
-explicit repairs and certificate: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+explicit repairs and certificate: **icekylinx**.
 The author paper was checked for explicit body attribution; no p191
 body reference was located. This is not a first historical decipherment
 priority claim.

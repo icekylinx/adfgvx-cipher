@@ -2,7 +2,7 @@
 
 Legacy case paths are stable evidence identifiers. Their complete Markdown
 texts live in one checked archive; printed-page editions are the public view.
-icekylinx with AI assistance from OpenAI's GPT6.3 Astra. Apache-2.0.
+icekylinx. Apache-2.0.
 """
 from __future__ import annotations
 
@@ -213,11 +213,13 @@ def materialize_editions(root=ROOT):
     return written
 
 
-def clean_editions(root=ROOT):
+def clean_editions(root=ROOT, *, only=None):
     """Remove only fixtures whose bytes still exactly match the archive."""
     root = Path(root)
     removed, preserved = [], []
     for name, text in load_editions(root).items():
+        if only is not None and name not in only:
+            continue
         path = root / name
         if not path.exists():
             continue

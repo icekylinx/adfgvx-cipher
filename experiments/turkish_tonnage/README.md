@@ -1,7 +1,5 @@
 # German tonnage and the proposed Turkish purchases
 
-ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Three parts of Childs p177 B preserve an instruction concerning sales of
 German ships to Turkey. It says to sell only in the most extreme emergency,
 warns that the Turkish interest may be in acquiring tonnage rather than

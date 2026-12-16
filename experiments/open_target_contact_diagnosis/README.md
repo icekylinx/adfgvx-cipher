@@ -1,6 +1,6 @@
 # Seven open targets: coordinate contacts and coincidence
 
-**Classical cryptanalysis and source review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
+**Classical cryptanalysis and source review: icekylinx.**
 
 In the declared source frames, all six rankable open targets have weaker
 coincidence separation than six nearby native controls. The seventh target,
@@ -176,4 +176,4 @@ unperformed. The recipes are references, not embedded PNG assets. The source
 is J. Rives Childs, *General Solution of the ADFGVX Cipher System*; its original
 hosted URL and the published period-key provenance remain in the bound inputs
 and the repository key catalogue. Earlier source readings retain their credited
-authors. This new classical diagnostic is by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+authors. This new classical diagnostic is by **icekylinx**.

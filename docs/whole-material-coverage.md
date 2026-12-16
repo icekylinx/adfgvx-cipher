@@ -1,8 +1,8 @@
 # Whole-material source coverage
 
-[Catalogue](../topics/README.md) · [Source identity](catalogue-source-identity.md) · [Reading conventions](reading-conventions.md)
+[Catalogue](../topics/README.md) · [Source identity](../data/README.md#source-identity) · [Reading conventions](reading-conventions.md)
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+Prepared by **icekylinx**.
 
 ## Catalogue coverage
 

@@ -1,7 +1,5 @@
 # Article XII and two Nov25–28 numeral cells
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 The [Tiflis telegram](../../pages/218.md#edition-cases-caucasus-p218-a) paraphrases the
 withdrawal condition in **Article XII** of the 11 November armistice.
 Its received article-number pairs are `FX VG`, labelled `J1` by the

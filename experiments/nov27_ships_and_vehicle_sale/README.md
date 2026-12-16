@@ -1,7 +1,5 @@
 # 27 November: Helsingfors shipping and a vehicle-sale instruction
 
-Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the source edition](../../pages/223.md#edition-cases-naval-nov27-ships-and-vehicle-sale).
 
 Two physical source records on Childs p223 contain **481 printed slots** and

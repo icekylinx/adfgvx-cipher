@@ -1,6 +1,6 @@
 # Tiszaföldvár in two evening reports under different keys
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.** Published period keys
+**ADFGVX Cipher — icekylinx.** Published period keys
 retain the Lasry–Niebel–Kopal–Wacker attribution.
 
 The 25 November evening report on p220 B has `TISHAFOELDVAR` in a list

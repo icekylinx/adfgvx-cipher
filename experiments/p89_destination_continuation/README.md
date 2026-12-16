@@ -1,7 +1,5 @@
 # p89 A3: the destination continuation
 
-Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This extends the [conditional guard-battalion reading](../p89_guard_battalion_extension/README.md)
 of Childs p89 A3 by **ten plaintext positions**, from **166/179 to 176/179**.
 Each new position retains one observed coordinate half and fills its missing

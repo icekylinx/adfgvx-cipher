@@ -1,7 +1,5 @@
 # Exact joint loss placement and plaintext completion
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 ## Result
 
 The new decoder jointly chooses **all five missing-coordinate positions

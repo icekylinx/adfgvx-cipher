@@ -1,7 +1,5 @@
 # 12 November: additional arrival and return enquiry witnesses
 
-Research and source edition: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the source edition](../../pages/182.md#edition-cases-radio-nov12-seifert-additional-witnesses).
 
 Two new physical records, p182 A/C, extend already deciphered Seifert-service

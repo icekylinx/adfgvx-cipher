@@ -1,7 +1,5 @@
 # Source-reviewed corpus readings
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 This directory turns selected readable hits from the 788-block OCR retrieval
 corpus into image-checked messages, exact coordinate certificates and annotated
 German readings. The published period keys remain credited to George Lasry and

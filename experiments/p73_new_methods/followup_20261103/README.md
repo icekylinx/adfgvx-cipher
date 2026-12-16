@@ -4,7 +4,7 @@
 method, its useful synthetic controls, and its bounded negative application.
 It proposes no historical plaintext, key, date correction or catalogue change.
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, 3 November 2026. The earlier
+Prepared by **icekylinx**, 3 November 2026. The earlier
 Lasry–Schmeh challenge and the parent package's earlier work retain their
 existing credits.
 

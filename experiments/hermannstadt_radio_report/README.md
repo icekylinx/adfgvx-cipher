@@ -1,7 +1,5 @@
 # Hermannstadt radio setup and a request for armistice clarification
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This edition recovers the four source-defined parts of Childs p216 A. The origin header is `VON UKS 2245 (24/11) 4 TLE`; the receiving header is 06.38 p.m. on 25 November. The page heading says 24 November 1918. All dates and raw numerical labels are retained. The adjacent financial request p216 B is a separate message.
 
 The report says that a radio station was established close to Hermannstadt, with construction delayed by railway authorities. It describes unsuccessful or intermittent communication, unsuccessful attempts through Budapest, Vienna and Munich, and eventual reception through Breslau. It then asks for repetitions of missing messages, an assessment of the situation, and an interpretation of the armistice for OKM.

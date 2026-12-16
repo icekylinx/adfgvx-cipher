@@ -1,6 +1,6 @@
 # Source-guided reading improvements
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · ADFGVX Cipher · 2 November 2026**
+**icekylinx · ADFGVX Cipher · 2 November 2026**
 
 ## p146: delete a literal duplicate, retain the received coordinates
 

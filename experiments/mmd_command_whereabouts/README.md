@@ -1,7 +1,5 @@
 # An enquiry about an MMD command or representative
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 A complete native short message asks whether a command or representative is present. MMD and the final reference remain literal. The proposed A in KOMMANDO costs an observed-coordinate change; the separate Y-like source glyph stays masked and unresolved.
 
 Read the [complete source edition](../../pages/190.md#edition-cases-naval-mmd-command-whereabouts).
@@ -28,4 +26,4 @@ python experiments/mmd_command_whereabouts/verify.py --verify --pdf /path/to/adf
 
 The ordinary verifier uses the standard library and repository helpers; the optional image check uses PyMuPDF and Pillow. Source hashes, coordinate maps, all edits, global completions and literal readable-label preservation are checked.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. No universal first-decipherment priority is asserted.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx. No universal first-decipherment priority is asserted.

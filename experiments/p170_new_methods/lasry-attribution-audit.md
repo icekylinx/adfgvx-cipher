@@ -1,6 +1,6 @@
 # Lasry author-paper body-attribution audit
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This audit checks the
+Prepared by **icekylinx**. This audit checks the
 explicit Childs page/section references in Lasry, Niebel, Kopal and
 Wacker, *Deciphering ADFGVX messages from the Eastern Front of World War
 I*, DOI [10.1080/01611194.2016.1169461](https://doi.org/10.1080/01611194.2016.1169461),

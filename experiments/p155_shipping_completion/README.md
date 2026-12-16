@@ -34,6 +34,4 @@ identified in the earlier reading.
 The published Nov7–9 square is unchanged. `TRESIVOLUS`, repeated names,
 `7X11` and `BQZXK` remain literal. The diary context remains in the case's
 existing [source review](../../data/reviews/hopman_context.json).
-
-Source edition and verification: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 Published period key: **Lasry, Niebel, Kopal and Wacker**.

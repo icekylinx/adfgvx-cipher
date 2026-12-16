@@ -1,7 +1,5 @@
 # Odessa consular routing and a Magdeburg wagon-sale instruction
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Two native parts give the consular and export-company routing of an instruction involving the sale of a railway wagon. The primary edition retains the opaque DAMM LADWIG phrase and all incomplete references. More fluent cargo-word proposals are priced separately rather than silently treated as source wording.
 
 Read the [complete source edition](../../pages/201.md#edition-cases-finance-odessa-wagon-sale).
@@ -28,4 +26,4 @@ python experiments/odessa_wagon_sale/verify.py --verify --pdf /path/to/adfgvx-ch
 
 The ordinary verifier uses the standard library and repository helpers; the optional image check uses PyMuPDF and Pillow. Source hashes, coordinate maps, all edits, global completions and literal readable-label preservation are checked.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. No universal first-decipherment priority is asserted.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier repository OCR and unchanged-key outputs are retained separately. Source review and explicit editorial work: icekylinx. No universal first-decipherment priority is asserted.

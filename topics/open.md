@@ -18,4 +18,4 @@ Seven physical sources have no accepted body reading. Their page editions preser
 | [p194 D1](../pages/194.md#source-p194-d1) | OPEN | Short first-part fragment from WAU |
 | [p198](../pages/198.md#source-p198) | OPEN | CHI intercept with a five-coordinate shortfall |
 
-[Current research](../docs/research-status.md#unresolved-sources) · [Source inventory](../docs/whole-material-coverage.md)
+[Current research](../experiments/README.md#unresolved-sources) · [Source inventory](../docs/whole-material-coverage.md)

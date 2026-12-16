@@ -1,7 +1,5 @@
 # Two military-mission messages, six source witnesses
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 [Osthoff reading](../../pages/138.md#edition-cases-people-osthoff) · [Glatz reading](../../pages/140.md#edition-cases-people-glatz) · [All readings](../../topics/README.md)
 
 This follow-up supplies **407 likely plaintext positions** in two messages:

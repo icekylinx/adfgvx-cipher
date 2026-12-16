@@ -1,7 +1,5 @@
 # p64: the Nobel oil inquiry and the Damascus radio report
 
-**Source edition and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 This package supplies three physical source records from Childs printed
 p64, PDF page 67, using the unchanged published **Oct4–6** key. A's two parts
 ask for oil-related information and contain the names **BENEDIKT**,

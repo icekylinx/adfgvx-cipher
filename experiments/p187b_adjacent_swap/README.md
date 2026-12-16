@@ -2,7 +2,7 @@
 
 [ADFGVX Cipher](../../README.md) · [Case and earlier readings](../../pages/187.md#edition-cases-p187b) · [Experiment index](../README.md)
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2 November 2026**
+**icekylinx · 2 November 2026**
 
 The printed group **`VDFAD` → `VDFDA`** simultaneously changes `NITHT` to
 `NICHT` and `ARBEICET` to `ARBEITET`, under the already published `CHI-Nov13`

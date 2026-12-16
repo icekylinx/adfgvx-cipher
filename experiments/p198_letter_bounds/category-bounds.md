@@ -1,7 +1,5 @@
 # Bounds for the 24 fixed ordinary letters
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 ## Result
 
 Across every completion of the recorded Nov13-15b partial square, every

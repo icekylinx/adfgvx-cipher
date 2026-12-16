@@ -1,7 +1,5 @@
 # Wishing to travel home and uncertainty over Baltic transport
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Two native source bodies describe soldiers wishing to travel home without authorization and transport difficulty linked to uncertainty in the Baltic Sea. The second begins an incomplete statement about Graf Goltz. One damaged source glyph in that body is retained as unknown; its unchanged edited reading requires one explicit source-mask fill. The shared unknown GA cell remains globally coupled across their separate references. Missing context and abbreviated source spellings stay explicit.
 
 Read the [complete source edition](../../pages/186.md#edition-cases-military-home-departures-baltic-transport).
@@ -33,4 +31,4 @@ python experiments/home_departures_baltic_transport/verify.py --verify --pdf /pa
 
 The ordinary verification requires only the standard library and existing repository helpers. Optional PDF verification uses PyMuPDF and Pillow to check the original PDF hash and compare all delivered crop pixels. All readable passages in this package are checked against their literal nonseparator labels; no missing letter is supplied as formatting.
 
-Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier unreviewed repository candidates are retained separately. Source review and explicit editorial work: icekylinx with AI assistance from OpenAI's GPT6.3 Astra. No universal first-decipherment priority is asserted.
+Published period keys: George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker (2016), and George Lasry (2017 key list). Earlier unreviewed repository candidates are retained separately. Source review and explicit editorial work: icekylinx. No universal first-decipherment priority is asserted.

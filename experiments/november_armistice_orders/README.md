@@ -1,7 +1,5 @@
 # Source editions of the p179 November instructions
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Five physical records produce two readable case pages:
 
 - [Radio equipment moved east of the Rhine](../../pages/179.md#edition-cases-radio-right-rhine-equipment), p179 A.

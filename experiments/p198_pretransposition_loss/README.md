@@ -1,6 +1,6 @@
 # Coordinate loss before transposition: source diagnostic and p198
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. **p198 remains open.**
+Prepared by **icekylinx**. **p198 remains open.**
 
 The [p126 A5 source edition](../../pages/125.md#edition-cases-military-armistice-transit-planning-a5-conditional-recovery-of-the-odd-frame)
 motivates a distinct error mechanism: a coordinate may have disappeared

@@ -1,6 +1,6 @@
 # Formation dissolution: Childs p83 B
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra** using the unchanged published Oct28–31 key of Lasry, Niebel, Kopal and Wacker.
+Prepared by **icekylinx** using the unchanged published Oct28–31 key of Lasry, Niebel, Kopal and Wacker.
 
 The printed second part is336 coordinates /168 fixed plaintext positions and needs **zero source repairs**. It orders remaining personnel of unnamed formations to their home replacement units. The missing first part is not supplied. An earlier unreviewed OCR body, also present in the frozen p73 retrieval corpus, is explicitly credited; this edition resolves three OCR erasures from the actual source glyphs.
 

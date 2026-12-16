@@ -1,7 +1,5 @@
 # p153: historical key construction and exact keyword searches
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 ## Result
 
 This investigation does **not** assign another p153 digit or plaintext letter.

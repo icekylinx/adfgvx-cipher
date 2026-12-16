@@ -1,6 +1,6 @@
 # Late-November word and shared-key completion
 
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra.** Published keys retain the Lasry–Niebel–Kopal–Wacker attribution.
+**icekylinx.** Published keys retain the Lasry–Niebel–Kopal–Wacker attribution.
 
 ## p225 A: six missing letters
 

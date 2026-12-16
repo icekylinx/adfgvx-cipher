@@ -1,6 +1,4 @@
 # Mackensen withdrawal report: separately received part 2
-
-Source edition and verification by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
 Historical report decipherment remains credited to **J. Rives Childs**;
 the published reconstruction and Nov1–3 key retain the attribution to
 **George Lasry, Ingo Niebel, Nils Kopal and Arno Wacker**.

@@ -1,7 +1,5 @@
 # Radio-control, internment and cipher-service source editions
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Fourteen source-checked ciphertext records contain **2,873 printed slots**, of which **2,852** are valid ADFGVX coordinates. One additional record is a cleartext service notice. The package publishes three readable source editions:
 
 - [Kiel radio-control order and its repeat](../../pages/140.md#edition-cases-radio-kiel-radio-control): four original parts plus a damaged repeat. A five-slot deletion gives an exact alignment model for the repeat; 55/56 proposed first-part letters have a direct witness across the two copies.

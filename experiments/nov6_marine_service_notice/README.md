@@ -1,7 +1,5 @@
 # 6 November notice: Osmanie unavailable
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 The [p138 C edition](../../pages/138.md#edition-cases-radio-nov6-marine-service-notice-completed-reading)
 now reads **KIEW** and **OSMANIE**. Both names have independent native-source
 witnesses: p110 B closes with `HRG KIEW`; p77 B names `FUNKERABTLG OSMANIE`.

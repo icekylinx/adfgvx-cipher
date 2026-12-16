@@ -13,7 +13,7 @@ is claimed here.
 **Current contribution:** a complete source-level German edition,
 two explicit short-group insertion hypotheses, exact coordinate-repair
 costs, unresolved numeric domains and a reproducible certificate, by
-**icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The published Nov10–12 key is unchanged.
+**icekylinx**. The published Nov10–12 key is unchanged.
 
 ## Cessation of hostilities and naval instructions
 

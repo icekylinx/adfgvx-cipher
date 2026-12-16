@@ -1,6 +1,6 @@
 # Wallachia withdrawal preparations: p150 B1–B5
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**, using the unchanged published Nov4-6 key of Lasry, Niebel, Kopal and Wacker.
+Prepared by **icekylinx**, using the unchanged published Nov4-6 key of Lasry, Niebel, Kopal and Wacker.
 
 This source edition contains **5 physical parts, 1012 native coordinate slots and 506 plaintext positions**. The raw source fixes 466 positions; the editorial layer fixes 505, with **9 known-coordinate substitutions and 39 printed-erasure fills**. There are 2 remaining source erasures. No coordinates are added, removed or reordered; no key or numerical-label assignment is changed.
 

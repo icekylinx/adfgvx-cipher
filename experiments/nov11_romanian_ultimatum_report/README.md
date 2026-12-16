@@ -1,7 +1,5 @@
 # Evening report on the Romanian evacuation ultimatum
 
-**Recovery and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 A source-frame correction restores the p180 D1 report to OHL. Its 98-position
 reading describes an unanswered Romanian ultimatum and retains the literal
 phrase `24 STUNDEN VOR DER WAFFENSTRECKUNG`. The new body needs two changes
@@ -76,4 +74,4 @@ scan; new image bytes are not required for the default proof.
 
 The period key and prior digital source retain their individual credits.
 The present source review, frame restoration and evening-report reading
-are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+are by **icekylinx**.

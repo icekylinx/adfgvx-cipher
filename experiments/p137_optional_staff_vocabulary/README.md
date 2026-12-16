@@ -2,8 +2,6 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The [existing Transylvania report edition](../../pages/137.md#edition-cases-military-transylvania-situation-report-p137-a5)
 keeps p137 A5 partial. A separately priced proposal completes the staff
 vocabulary as `WIRTSCHAFTS?UNDVERWALTUNGSSTAEBE`, retaining the intervening

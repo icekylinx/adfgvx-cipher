@@ -1,7 +1,5 @@
 # Warsaw and LP service messages, 14–16 November 1918
 
-**ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 This source edition adds four physical ciphertext records from Childs pp192
 and 194. It retains the published `Nov13-15b` partial square without filling
 unknown cells or relabelling digits. The record on p192 B is missing one

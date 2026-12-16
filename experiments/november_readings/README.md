@@ -1,6 +1,6 @@
 # Dates and numbers in the November telegrams
 
-[Messages by page](../../pages/README.md) · [Cipher research](../../docs/research-status.md) · [Reading conventions](../../docs/reading-conventions.md)
+16 December 2026 · [Messages by page](../../pages/README.md) · [Research record](../README.md) · [Reading conventions](../../docs/reading-conventions.md)
 
 In [p214 C](../../pages/214.md#source-p214-c) the sender corrects two possible dates. The printed message preserves both coordinates of every digit. The old reading supplied the missing half of the **U** in *Aufbau*. The change here is how we read four cells of the November square.
 
@@ -112,4 +112,4 @@ A bounded exact-letter test on [seven open bodies and six controls](open.json) f
 * The earlier [historical provenance file](../p170_continuation/military_context.json) gives the 19 November Franchet d’Esperey telegram, document 39, p. 79. The roster also appears in the p160 A2 pair sequence in this supplement.
 * [LAGIS Hessen](https://lagis.hessen.de/de/quellen-und-materialien/hessen-im-19-und-20-jahrhundert/alle-eintraege/2038) documents the deputy command of XVIII Army Corps. This supports the vocabulary at p228 B2 without establishing the specific message.
 
-[Contributors](../../AUTHORS.md) · [Earlier Y constraint](../p215_hungarian_y/README.md) · [2017 readings and source editions](../../docs/edition-and-attribution.md)
+[Contributors and earlier readings](../../AUTHORS.md) · [Earlier Y constraint](../p215_hungarian_y/README.md)

@@ -1,7 +1,5 @@
 # A staff officer assigned to the Breslau corps command
 
-ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Two parts of Childs p224 C describe a staff officer's transfer to special
 employment with a corps command at Breslau. The received name is
 `STRZEMIECZNQ`, the rank token is `MA9OR`, and several formation/reference

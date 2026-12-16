@@ -1,7 +1,5 @@
 # October Caucasus source recovery
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 [Read the seven exchanges and their status limits](../../pages/068.md#edition-cases-caucasus-october-caucasus).
 
 Twelve source records on printed pp68–72 cover messages about Kress's delegation, Westernhagen's economic work, equipment sent to Tiflis, Violetta's cargo for Poti, radio timings, a liaison officer and equipment procurement. The p68 procurement pair remains a heavily repaired provisional first part and an opening-only second part. All use the earlier published **4–6 October** square and 22-column rank. The present contribution is source assembly, explicit duplicate/short-group recovery and readable or explicitly partial editions, not a new key or a claim to first historical decipherment.
@@ -40,4 +38,4 @@ Python's standard library suffices. An arithmetic witness may fill an otherwise 
 
 ## Attribution and relevance
 
-The key retains the original Childs / George Lasry / Lasry, Niebel, Kopal and Wacker references from `data/keys.json`. The new reading and source-repair work is by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. The Kress traffic is useful historical context, but it does not recover the separate open p73 ciphertext or resolve that message's inconsistent dates.
+The key retains the original Childs / George Lasry / Lasry, Niebel, Kopal and Wacker references from `data/keys.json`. The new reading and source-repair work is by **icekylinx**. The Kress traffic is useful historical context, but it does not recover the separate open p73 ciphertext or resolve that message's inconsistent dates.

@@ -1,7 +1,5 @@
 # Source retrieval across all 22 challenge entries
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra · 2026**
-
 The [calibrated retrieval method](../source_similarity/README.md) is extended to
 all **22 original challenge analysis layers**, producing **17,336 comparisons**
 against the same 788 unverified OCR blocks. Six established relationship metrics

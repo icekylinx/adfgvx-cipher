@@ -2,8 +2,6 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and verification: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The original p109 challenge has a simple alternative source repair: remove
 one of the two consecutive copies of **XXAXA DDVVV**. This retains 248 of
 D's 258 printed coordinates, makes no substitution or fill, and gives a
@@ -183,6 +181,6 @@ python experiments/p109_optional_duplicate_pair/verify.py --verify --pdf /tmp/ad
 ```
 
 The current work is an alternative source reconstruction and conditional
-comparison by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Norbert retains the original
+comparison by **icekylinx**. Norbert retains the original
 target-reading credit, and the earlier editorial proposals and the prior
 multi-witness decoder retain their existing attribution and limits.

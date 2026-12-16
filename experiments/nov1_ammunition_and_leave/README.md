@@ -1,7 +1,5 @@
 # p102 C/D: ammunition loading and leave arrangements
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This package verifies two native Nov1–3-key records from J. Rives Childs, *General Solution of the ADFGVX Cipher System*, printed p102 (PDF page105). Both frames are complete and use only observed ADFGVX coordinates. Their 520 source coordinates give **260 / 260 fixed plaintext positions with no substitutions, fills, insertions, exclusions or key changes**.
 
 The main source improvement is in p102 C: three masks in the earlier OCR become the literal `8` in `5280625`, `N` in `WERDEN`, and `I` in `HITTMER`. The earlier screen already contained the substantial body of C and the complete body of D. This edition therefore claims native source verification and exact reading at those three formerly unresolved positions, not first historical body recovery.

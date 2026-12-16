@@ -1,6 +1,6 @@
 # 1 November contact times, service mail and the Sava evening report
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. This source edition covers
+Prepared by **icekylinx**. This source edition covers
 five physical records on Childs printed p99 (PDF page 102). The published
 `Nov1-3` key is unchanged. Two reader pages separate the
 [radio and mail messages](../../pages/099.md#edition-cases-radio-nov1-contact-and-mail)
@@ -148,7 +148,7 @@ Ingo Niebel, Nils Kopal and Arno Wacker**.
 
 The [prior-evidence snapshot](prior_evidence.json) retains the earlier
 unreviewed OCR candidates and the explicit p100 attribution. The source
-edition and arithmetic review are by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+edition and arithmetic review are by **icekylinx**.
 No first historical decipherment priority is claimed. The
 [catalog proposal](catalog_proposal.json) adds only these five physical p99
 records and leaves challenge statuses unchanged.

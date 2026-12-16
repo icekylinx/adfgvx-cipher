@@ -1,7 +1,5 @@
 # p73: a coordinate-count check independent of column order
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra (2026)**
-
 The published **Nov7–9** square is a poor empirical match for p73 under the tested ordinary-German prose assumptions. This is a way to prioritize research without relying on a transposition optimizer. It **does not exclude the key**, identify a replacement, prove the 26 October origin date, or recover plaintext.
 
 ![p73 coordinate counts compared with two held-out reference means](p73_coordinate_profile.svg)

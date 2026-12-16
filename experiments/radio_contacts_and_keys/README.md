@@ -1,6 +1,6 @@
 # Radio contacts, key availability and neighboring source records
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Seven manually reviewed
+Prepared by **icekylinx**. Seven manually reviewed
 records provide readable source editions under unchanged published keys:
 
 - [Four radio records](../../pages/100.md#edition-cases-radio-radio-contacts-and-keys): direct

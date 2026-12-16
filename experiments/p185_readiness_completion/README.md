@@ -1,7 +1,5 @@
 # Trucks and readiness to depart — p185 D
 
-**Research and edition: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 The existing five-coordinate-loss frame now supports the conditional clause:
 
 > […] marschiert Lastautos morgen 1500 ueber DHFN. Abmarschbereit sein. […] Seifert.

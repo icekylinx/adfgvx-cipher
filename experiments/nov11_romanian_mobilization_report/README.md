@@ -1,7 +1,5 @@
 # 11 November: Romanian mobilization and a crossing report
 
-Research and editorial work: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 [Read the source edition](../../pages/180.md#edition-cases-military-nov11-romanian-mobilization-report).
 
 Printed p180 B2 contains 235 native slots (233 valid, two dashes), advertises

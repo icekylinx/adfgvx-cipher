@@ -1,7 +1,5 @@
 # Recall of the Turkish military mission
 
-ADFGVX Cipher — **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 This edition covers **p130 A1–A2 and p131 A3–A4**, a four-part order with
 the shared header `OSM v OUI (8.25 p.m., November 5th); #12 2015 4 TEILE`.
 It concerns contract-bound military-mission members, including those

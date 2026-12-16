@@ -2,7 +2,7 @@
 
 [Historical studies](README.md) · [Selected discoveries](../../README.md#selected-discoveries-and-methods) · [Complete source editions](../../pages/README.md)
 
-**Research, source recovery and historical synthesis: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
+**Research, source recovery and historical synthesis: icekylinx.**
 
 The Black Sea telegrams reveal how a transport system supplying the Caucasus was adapted to withdrawal. Officers had to choose ports with reception and railway capacity, distinguish civilian from military destinations, retain ships for evacuation and allocate the financial risks of changing control. Supply accounts and cargo enquiries continued alongside these arrangements.
 

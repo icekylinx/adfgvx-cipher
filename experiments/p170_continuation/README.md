@@ -1,7 +1,5 @@
 # Source editions of neighboring station and operational traffic
 
-**ADFGVX Cipher · icekylinx with AI assistance from OpenAI's GPT6.3 Astra**
-
 Fifteen checked source records on printed pp166–174 contain 2,161 received slots. Nine records provide seven message groups about radio-station control, destroyed records, retained cipher keys and Seifert's arrival, return and departure. Six further records preserve overlapping operational reports about Serbian cavalry and the northward movement of German formations. A full copy on p167 supplies the missing 20-coordinate prefix of p166 part 3. The records use the published 7–9 November and 10–12 November keys.
 
 The readable editions are [Station control and the Seifert service exchange](../../pages/168.md#edition-cases-radio-seifert) and [9 November operational reports](../../pages/166.md#edition-cases-military-nov9-operational-reports).

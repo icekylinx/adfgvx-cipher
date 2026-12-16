@@ -1,6 +1,6 @@
 """Build compact reading guides and page-number indexes from one catalogue.
 
-ADFGVX Cipher — icekylinx with AI assistance from OpenAI's GPT6.3 Astra.
+ADFGVX Cipher — icekylinx.
 Each physical source has one canonical entry, including sources still OPEN.
 Uninspected OCR candidates are not admitted.
 """
@@ -272,19 +272,23 @@ def bands(pages):
 
 
 def compact_table(pages, destination):
-    lines = ['| Printed pages | Sources |', '|---|---:|']
+    cells = []
     for start in bands(pages):
         count = sum(len(band_rows(pages, start, group)) for group in ('challenge', 'other'))
         link = relative_link(band_path(start, pages), destination)
-        lines.append(f"| [{band_label(pages, start)}]({link}) | {count} |")
-    return '\n'.join(lines)
+        cells.append(f"[{band_label(pages, start)}]({link}) | {count}")
+    middle = (len(cells) + 1) // 2
+    rows = ['| Pages | Sources | Pages | Sources |', '|---|---:|---|---:|']
+    for i, left in enumerate(cells[:middle]):
+        right = cells[i + middle] if i + middle < len(cells) else ' | '
+        rows.append(f'| {left} | {right} |')
+    return '\n'.join(rows)
 
 
 def render(data, destination, pages=None):
     pages = page_groups(data) if pages is None else pages
-    return '\n'.join([START, '## Browse by printed page', '',
-        'Choose a range to see its pages and message subjects. Each page opens its complete ciphertexts, readings and source explanations.', '',
-        compact_table(pages, destination), '', END])
+    return '\n'.join([START, '', '## Browse by printed page', '',
+                      compact_table(pages, destination), '', END])
 
 
 def render_page_index(data, pages):
@@ -293,7 +297,7 @@ def render_page_index(data, pages):
         '[ADFGVX Cipher](../README.md) · [Browse by subject](../topics/README.md) · [Historical research](../docs/historical-studies/README.md)', '',
         'Choose a range for its page-and-subject table. Each page opens a complete source edition.', '',
         compact_table(pages, destination), '',
-        '[Reading conventions](../docs/reading-conventions.md) · [Source identity](../docs/catalogue-source-identity.md)', ''])
+        '[Reading conventions](../docs/reading-conventions.md) · [Source identity](../data/README.md#source-identity)', ''])
 
 
 def render_band(data, pages, start):

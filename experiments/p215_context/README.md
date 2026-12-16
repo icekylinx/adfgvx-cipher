@@ -7,7 +7,7 @@ the earlier Frisch reading needs five. Contemporary documents independently
 place General Kosch and his command in Crimea. Neither consideration turns an
 unobserved coordinate into source evidence.
 
-Research, coordinate audit and presentation: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
+Research, coordinate audit and presentation: **icekylinx**.
 The key, missing-group hypothesis and most of the recognizable body are prior
 work: [Norbert, comment 32, 3 March 2017](https://scienceblogs.de/klausis-krypto-kolumne/2017/02/23/the-top-50-unsolved-encrypted-messages-46-unsolved-adfgvx-cryptograms-from-world-war-1/?all=1#comment-853562),
 followed by [Max Baertl, comment 39, 11 March 2017](https://scienceblogs.de/klausis-krypto-kolumne/2017/02/23/the-top-50-unsolved-encrypted-messages-46-unsolved-adfgvx-cryptograms-from-world-war-1/?all=1#comment-858010).

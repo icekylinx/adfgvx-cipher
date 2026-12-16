@@ -2,8 +2,6 @@
 
 [Reading conventions](../../docs/reading-conventions.md)
 
-**Source comparison and review: icekylinx with AI assistance from OpenAI's GPT6.3 Astra.**
-
 Original fields in two other telegrams support the optional footer
 `XKXMXRMX1XA` at positions 91–102, end exclusive. Added to the unchanged
 [90-position approval proposal](approval-request.md), it gives **97/111 fixed

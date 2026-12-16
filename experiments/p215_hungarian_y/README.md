@@ -1,7 +1,5 @@
 # Shared Hungarian Y: an additional constraint on original p215 C
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 **An optional shared place-spelling inference narrows the original p215 C closing field from 72 to 56 possibilities when added to the existing J hypothesis.** The separate Y-only layer gives 72, compared with 90 under the earlier numeral layer alone. The 42 all-numerical candidates remain unchanged. This is **not a recovered serial number** or a complete decipherment; the opening remains unresolved.
 
 The new inference assigns coordinate pair **DD**, published baseline label `4`, to **Y**. It keeps the earlier optional `Y→1`, `J→2`, `2→6` numeral assignments and, in the joint layer, the independently proposed `9→J` inference. All unproved labels `0123456789JQY` are cleared before assigning any of them. The baseline key and every source observation remain unchanged.

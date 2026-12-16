@@ -1,7 +1,5 @@
 # Recovered-square reuse: final bounded supplement
 
-Authors: **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**.
-
 Six searches fixed the nineteen ordinary-letter cells recovered from page 153,
 while varying every column rank and all other square cells. Page 73 and page
 170 were each searched at widths 18, 19 and 20. Every case completed 500

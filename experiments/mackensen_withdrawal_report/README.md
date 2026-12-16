@@ -1,6 +1,6 @@
 # Mackensen withdrawal report: source edition and ninth-part assembly
 
-Prepared by **icekylinx with AI assistance from OpenAI's GPT6.3 Astra**. Read the
+Prepared by **icekylinx**. Read the
 [full source edition](../../pages/113.md#edition-cases-military-mackensen-withdrawal-report).
 
 This package audits twelve surviving physical parts of the thirteen-part

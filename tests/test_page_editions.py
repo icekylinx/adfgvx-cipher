@@ -19,7 +19,7 @@ class PageEditionTests(unittest.TestCase):
         for directory in ('data', 'pages', 'experiments/example', 'sources', 'docs',
                           'docs/historical-studies', 'topics'):
             (self.root / directory).mkdir(parents=True)
-        for path in ('pages/README.md', 'topics/README.md', 'docs/reading-conventions.md',
+        for path in ('pages/README.md', 'topics/README.md', 'AUTHORS.md', 'docs/reading-conventions.md',
                      'docs/historical-studies/README.md'):
             (self.root / path).write_text('# Index\n')
         (self.root / 'sources/cipher.png').write_bytes(b'fixture-image')
